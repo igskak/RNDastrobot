@@ -1,12 +1,6 @@
 {
   "by_day": [
     {
-      "clicks": 0,
-      "date": "2026-10-30",
-      "impressions": 90,
-      "position": 53.08888888888889
-    },
-    {
       "clicks": 1,
       "date": "2026-10-31",
       "impressions": 85,
@@ -167,22 +161,22 @@
       "date": "2026-11-26",
       "impressions": 151,
       "position": 13.099337748344372
+    },
+    {
+      "clicks": 3,
+      "date": "2026-11-27",
+      "impressions": 168,
+      "position": 15.083333333333334
     }
   ],
   "delta": {
-    "clicks": 48,
-    "ctr": -0.0066,
-    "impressions": 2905,
-    "position": -1.54
+    "clicks": 51,
+    "ctr": -0.0029,
+    "impressions": 2902,
+    "position": -7.74
   },
   "fresh": {
     "by_day": [
-      {
-        "clicks": 3,
-        "date": "2026-11-23",
-        "impressions": 169,
-        "position": 14.727810650887575
-      },
       {
         "clicks": 2,
         "date": "2026-11-24",
@@ -210,64 +204,64 @@
       {
         "clicks": 5,
         "date": "2026-11-28",
-        "impressions": 178,
-        "position": 12.308988764044944
+        "impressions": 180,
+        "position": 12.272222222222222
       },
       {
         "clicks": 0,
         "date": "2026-11-29",
-        "impressions": 29,
-        "position": 16.275862068965516
+        "impressions": 223,
+        "position": 11.327354260089686
+      },
+      {
+        "clicks": 1,
+        "date": "2026-11-30",
+        "impressions": 44,
+        "position": 8.727272727272727
       }
     ],
     "top_pages": [
       {
         "clicks": 3,
-        "impressions": 51,
+        "impressions": 48,
         "page": "https://www.steliara.com/",
-        "position": 22.41176470588235
+        "position": 22.041666666666668
       },
       {
         "clicks": 2,
-        "impressions": 14,
+        "impressions": 18,
         "page": "https://www.steliara.com/astroprocessor",
-        "position": 6
+        "position": 5.944444444444445
       },
       {
         "clicks": 2,
-        "impressions": 79,
+        "impressions": 86,
         "page": "https://www.steliara.com/cloud-astrology-software",
-        "position": 29.417721518987342
+        "position": 29.36046511627907
       },
       {
         "clicks": 2,
-        "impressions": 17,
+        "impressions": 20,
         "page": "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026",
-        "position": 11.647058823529411
+        "position": 10.3
       },
       {
         "clicks": 2,
-        "impressions": 57,
+        "impressions": 72,
         "page": "https://www.steliara.com/moon/new-moon-december-8-2026",
-        "position": 6.2105263157894735
+        "position": 6.361111111111111
       },
       {
         "clicks": 1,
-        "impressions": 52,
-        "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
-        "position": 13.653846153846153
-      },
-      {
-        "clicks": 1,
-        "impressions": 7,
+        "impressions": 9,
         "page": "https://www.steliara.com/astrologer-workspace",
-        "position": 3.857142857142857
+        "position": 4
       },
       {
         "clicks": 1,
-        "impressions": 22,
+        "impressions": 15,
         "page": "https://www.steliara.com/moon/es/luna-llena-24-de-noviembre-de-2026",
-        "position": 13.636363636363637
+        "position": 15.266666666666667
       },
       {
         "clicks": 1,
@@ -277,93 +271,99 @@
       },
       {
         "clicks": 1,
-        "impressions": 48,
-        "page": "https://www.steliara.com/moon/full-moon-november-24-2026",
-        "position": 13.041666666666666
-      },
-      {
-        "clicks": 1,
         "impressions": 23,
         "page": "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026",
-        "position": 7.173913043478261
+        "position": 6.826086956521739
       },
       {
         "clicks": 1,
         "impressions": 13,
         "page": "https://www.steliara.com/zet-online",
-        "position": 8.76923076923077
+        "position": 10.692307692307692
       },
       {
         "clicks": 0,
-        "impressions": 29,
+        "impressions": 48,
+        "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
+        "position": 12.333333333333334
+      },
+      {
+        "clicks": 0,
+        "impressions": 33,
         "page": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
-        "position": 9.379310344827585
-      },
-      {
-        "clicks": 0,
-        "impressions": 3,
-        "page": "https://www.steliara.com/answers/how-astrologers-keep-client-notes",
-        "position": 10.333333333333334
-      },
-      {
-        "clicks": 0,
-        "impressions": 5,
-        "page": "https://www.steliara.com/answers/how-to-move-charts-between-astrology-programs",
-        "position": 6.8
-      },
-      {
-        "clicks": 0,
-        "impressions": 8,
-        "page": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
-        "position": 5.625
-      },
-      {
-        "clicks": 0,
-        "impressions": 17,
-        "page": "https://www.steliara.com/astro-gold-alternative",
-        "position": 6.294117647058823
-      },
-      {
-        "clicks": 0,
-        "impressions": 3,
-        "page": "https://www.steliara.com/astrology-practice-management",
-        "position": 4.333333333333334
-      },
-      {
-        "clicks": 0,
-        "impressions": 6,
-        "page": "https://www.steliara.com/de/pricing.html",
-        "position": 32.16666666666667
-      },
-      {
-        "clicks": 0,
-        "impressions": 11,
-        "page": "https://www.steliara.com/kundli/dasha-calculator",
-        "position": 42.36363636363637
+        "position": 8.969696969696969
       },
       {
         "clicks": 0,
         "impressions": 2,
+        "page": "https://www.steliara.com/answers/how-astrologers-keep-client-notes",
+        "position": 11
+      },
+      {
+        "clicks": 0,
+        "impressions": 9,
+        "page": "https://www.steliara.com/answers/how-to-move-charts-between-astrology-programs",
+        "position": 6
+      },
+      {
+        "clicks": 0,
+        "impressions": 7,
+        "page": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
+        "position": 6.285714285714286
+      },
+      {
+        "clicks": 0,
+        "impressions": 25,
+        "page": "https://www.steliara.com/astro-gold-alternative",
+        "position": 6.52
+      },
+      {
+        "clicks": 0,
+        "impressions": 4,
+        "page": "https://www.steliara.com/astrology-practice-management",
+        "position": 5.5
+      },
+      {
+        "clicks": 0,
+        "impressions": 5,
+        "page": "https://www.steliara.com/de/pricing.html",
+        "position": 27.2
+      },
+      {
+        "clicks": 0,
+        "impressions": 10,
+        "page": "https://www.steliara.com/kundli/dasha-calculator",
+        "position": 40.1
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
         "page": "https://www.steliara.com/kundli/hi/dasha-calculator",
-        "position": 51.5
+        "position": 75
       },
       {
         "clicks": 0,
-        "impressions": 226,
+        "impressions": 300,
         "page": "https://www.steliara.com/moon",
-        "position": 10.486725663716815
+        "position": 10.423333333333334
       },
       {
         "clicks": 0,
-        "impressions": 6,
+        "impressions": 7,
         "page": "https://www.steliara.com/moon/data",
-        "position": 14.5
+        "position": 17
       },
       {
         "clicks": 0,
-        "impressions": 16,
+        "impressions": 1,
+        "page": "https://www.steliara.com/moon/de/neumond-6-februar-2027",
+        "position": 4
+      },
+      {
+        "clicks": 0,
+        "impressions": 20,
         "page": "https://www.steliara.com/moon/de/neumond-9-dezember-2026",
-        "position": 9.6875
+        "position": 10.5
       },
       {
         "clicks": 0,
@@ -373,33 +373,33 @@
       }
     ],
     "window": {
-      "end": "2026-11-29",
-      "start": "2026-11-23"
+      "end": "2026-11-30",
+      "start": "2026-11-24"
     }
   },
   "previous_totals": {
     "clicks": 13,
-    "ctr": 0.0243,
-    "impressions": 534,
-    "position": 17.89
+    "ctr": 0.0211,
+    "impressions": 615,
+    "position": 23.09
   },
   "previous_window": {
-    "end": "2026-10-29",
-    "start": "2026-10-02"
+    "end": "2026-10-30",
+    "start": "2026-10-03"
   },
   "site": "sc-domain:steliara.com",
   "top_pages": [
     {
       "clicks": 8,
-      "impressions": 298,
+      "impressions": 309,
       "page": "https://www.steliara.com/cloud-astrology-software",
-      "position": 19.107382550335572
+      "position": 20.783171521035598
     },
     {
       "clicks": 7,
-      "impressions": 220,
+      "impressions": 215,
       "page": "https://www.steliara.com/solar-fire-alternative",
-      "position": 6.5636363636363635
+      "position": 6.674418604651163
     },
     {
       "clicks": 6,
@@ -408,16 +408,22 @@
       "position": 15.037433155080214
     },
     {
-      "clicks": 4,
-      "impressions": 77,
+      "clicks": 5,
+      "impressions": 82,
       "page": "https://www.steliara.com/astroprocessor",
-      "position": 10.922077922077921
+      "position": 10.853658536585366
+    },
+    {
+      "clicks": 4,
+      "impressions": 107,
+      "page": "https://www.steliara.com/moon/new-moon-december-8-2026",
+      "position": 8.897196261682243
     },
     {
       "clicks": 3,
-      "impressions": 115,
+      "impressions": 121,
       "page": "https://www.steliara.com/",
-      "position": 16.895652173913042
+      "position": 17.140495867768596
     },
     {
       "clicks": 3,
@@ -426,22 +432,16 @@
       "position": 21.128440366972477
     },
     {
-      "clicks": 3,
-      "impressions": 97,
-      "page": "https://www.steliara.com/moon/new-moon-december-8-2026",
-      "position": 8.97938144329897
-    },
-    {
       "clicks": 2,
-      "impressions": 65,
+      "impressions": 66,
       "page": "https://www.steliara.com/kundli/dasha-calculator",
-      "position": 44.07692307692308
+      "position": 45.34848484848485
     },
     {
       "clicks": 2,
-      "impressions": 16,
+      "impressions": 17,
       "page": "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026",
-      "position": 11.9375
+      "position": 11.882352941176471
     },
     {
       "clicks": 2,
@@ -456,34 +456,40 @@
       "position": 11.81651376146789
     },
     {
+      "clicks": 2,
+      "impressions": 45,
+      "page": "https://www.steliara.com/zet-online",
+      "position": 8.177777777777777
+    },
+    {
       "clicks": 1,
-      "impressions": 85,
+      "impressions": 96,
       "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
-      "position": 12.658823529411764
+      "position": 12.4375
     },
     {
       "clicks": 1,
-      "impressions": 57,
+      "impressions": 64,
       "page": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
-      "position": 12.298245614035087
+      "position": 11.859375
     },
     {
       "clicks": 1,
-      "impressions": 12,
+      "impressions": 13,
       "page": "https://www.steliara.com/astrology-practice-management",
-      "position": 3.9166666666666665
+      "position": 4.076923076923077
     },
     {
       "clicks": 1,
-      "impressions": 360,
+      "impressions": 391,
       "page": "https://www.steliara.com/moon",
-      "position": 13.202777777777778
+      "position": 13.051150895140665
     },
     {
       "clicks": 1,
-      "impressions": 43,
+      "impressions": 44,
       "page": "https://www.steliara.com/moon/de/neumond-9-dezember-2026",
-      "position": 8.25581395348837
+      "position": 8.204545454545453
     },
     {
       "clicks": 1,
@@ -493,21 +499,21 @@
     },
     {
       "clicks": 1,
-      "impressions": 59,
+      "impressions": 60,
       "page": "https://www.steliara.com/moon/es/luna-llena-24-de-noviembre-de-2026",
-      "position": 9.474576271186441
+      "position": 9.5
     },
     {
       "clicks": 1,
-      "impressions": 17,
+      "impressions": 18,
       "page": "https://www.steliara.com/moon/fr/pleine-lune-24-novembre-2026",
-      "position": 23.294117647058822
+      "position": 24.5
     },
     {
       "clicks": 1,
-      "impressions": 51,
+      "impressions": 55,
       "page": "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026",
-      "position": 8.03921568627451
+      "position": 8.054545454545455
     },
     {
       "clicks": 1,
@@ -529,15 +535,9 @@
     },
     {
       "clicks": 1,
-      "impressions": 27,
+      "impressions": 29,
       "page": "https://www.steliara.com/moon/pl/now-9-grudnia-2026",
-      "position": 7.185185185185185
-    },
-    {
-      "clicks": 1,
-      "impressions": 31,
-      "page": "https://www.steliara.com/moon/pl/pelnia-24-listopada-2026",
-      "position": 12.419354838709678
+      "position": 7.413793103448276
     }
   ],
   "top_queries": [
@@ -693,14 +693,14 @@
     }
   ],
   "totals": {
-    "clicks": 61,
-    "ctr": 0.0177,
-    "impressions": 3439,
-    "position": 16.35
+    "clicks": 64,
+    "ctr": 0.0182,
+    "impressions": 3517,
+    "position": 15.35
   },
   "window": {
     "days": 28,
-    "end": "2026-11-26",
-    "start": "2026-10-30"
+    "end": "2026-11-27",
+    "start": "2026-10-31"
   }
 }
