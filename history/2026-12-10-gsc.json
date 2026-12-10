@@ -1,0 +1,706 @@
+{
+  "by_day": [
+    {
+      "clicks": 3,
+      "date": "2026-11-10",
+      "impressions": 100,
+      "position": 17.75
+    },
+    {
+      "clicks": 3,
+      "date": "2026-11-11",
+      "impressions": 104,
+      "position": 14.711538461538462
+    },
+    {
+      "clicks": 4,
+      "date": "2026-11-12",
+      "impressions": 107,
+      "position": 9.822429906542055
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-13",
+      "impressions": 93,
+      "position": 15.903225806451612
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-14",
+      "impressions": 102,
+      "position": 18.980392156862745
+    },
+    {
+      "clicks": 2,
+      "date": "2026-11-15",
+      "impressions": 96,
+      "position": 17.375
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-16",
+      "impressions": 118,
+      "position": 12.55084745762712
+    },
+    {
+      "clicks": 3,
+      "date": "2026-11-17",
+      "impressions": 141,
+      "position": 9.99290780141844
+    },
+    {
+      "clicks": 3,
+      "date": "2026-11-18",
+      "impressions": 125,
+      "position": 11
+    },
+    {
+      "clicks": 6,
+      "date": "2026-11-19",
+      "impressions": 153,
+      "position": 11.928104575163399
+    },
+    {
+      "clicks": 4,
+      "date": "2026-11-20",
+      "impressions": 175,
+      "position": 13.645714285714286
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-21",
+      "impressions": 126,
+      "position": 14.73015873015873
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-22",
+      "impressions": 120,
+      "position": 13.475
+    },
+    {
+      "clicks": 3,
+      "date": "2026-11-23",
+      "impressions": 169,
+      "position": 14.727810650887575
+    },
+    {
+      "clicks": 2,
+      "date": "2026-11-24",
+      "impressions": 183,
+      "position": 12.234972677595628
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-25",
+      "impressions": 142,
+      "position": 13.47887323943662
+    },
+    {
+      "clicks": 4,
+      "date": "2026-11-26",
+      "impressions": 151,
+      "position": 13.099337748344372
+    },
+    {
+      "clicks": 3,
+      "date": "2026-11-27",
+      "impressions": 168,
+      "position": 15.083333333333334
+    },
+    {
+      "clicks": 5,
+      "date": "2026-11-28",
+      "impressions": 180,
+      "position": 12.272222222222222
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 224,
+      "position": 11.482142857142858
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-30",
+      "impressions": 223,
+      "position": 9.52914798206278
+    },
+    {
+      "clicks": 3,
+      "date": "2026-12-01",
+      "impressions": 174,
+      "position": 11.189655172413794
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-02",
+      "impressions": 251,
+      "position": 16.482071713147413
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-03",
+      "impressions": 249,
+      "position": 16.164658634538153
+    },
+    {
+      "clicks": 5,
+      "date": "2026-12-04",
+      "impressions": 195,
+      "position": 13.056410256410256
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-05",
+      "impressions": 211,
+      "position": 10.981042654028435
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-06",
+      "impressions": 261,
+      "position": 12.505747126436782
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-07",
+      "impressions": 328,
+      "position": 10.326219512195122
+    }
+  ],
+  "delta": {
+    "clicks": 44,
+    "ctr": -0.0018,
+    "impressions": 3005,
+    "position": -7.63
+  },
+  "fresh": {
+    "by_day": [
+      {
+        "clicks": 5,
+        "date": "2026-12-04",
+        "impressions": 195,
+        "position": 13.056410256410256
+      },
+      {
+        "clicks": 2,
+        "date": "2026-12-05",
+        "impressions": 211,
+        "position": 10.981042654028435
+      },
+      {
+        "clicks": 2,
+        "date": "2026-12-06",
+        "impressions": 261,
+        "position": 12.505747126436782
+      },
+      {
+        "clicks": 4,
+        "date": "2026-12-07",
+        "impressions": 328,
+        "position": 10.326219512195122
+      },
+      {
+        "clicks": 9,
+        "date": "2026-12-08",
+        "impressions": 537,
+        "position": 11.232774674115456
+      },
+      {
+        "clicks": 7,
+        "date": "2026-12-09",
+        "impressions": 569,
+        "position": 10.978910369068542
+      },
+      {
+        "clicks": 5,
+        "date": "2026-12-10",
+        "impressions": 162,
+        "position": 9.512345679012345
+      }
+    ],
+    "top_pages": [
+      {
+        "clicks": 7,
+        "impressions": 225,
+        "page": "https://www.steliara.com/moon/it/luna-nuova-9-dicembre-2026",
+        "position": 7.982222222222222
+      },
+      {
+        "clicks": 4,
+        "impressions": 303,
+        "page": "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026",
+        "position": 10.221122112211221
+      },
+      {
+        "clicks": 3,
+        "impressions": 26,
+        "page": "https://www.steliara.com/zet-online",
+        "position": 5.846153846153846
+      },
+      {
+        "clicks": 2,
+        "impressions": 12,
+        "page": "https://www.steliara.com/",
+        "position": 4.25
+      },
+      {
+        "clicks": 2,
+        "impressions": 45,
+        "page": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
+        "position": 9.733333333333333
+      },
+      {
+        "clicks": 2,
+        "impressions": 47,
+        "page": "https://www.steliara.com/cloud-astrology-software",
+        "position": 27.382978723404257
+      },
+      {
+        "clicks": 2,
+        "impressions": 124,
+        "page": "https://www.steliara.com/moon/new-moon-december-8-2026",
+        "position": 13.080645161290322
+      },
+      {
+        "clicks": 2,
+        "impressions": 60,
+        "page": "https://www.steliara.com/moon/pl/now-9-grudnia-2026",
+        "position": 11.45
+      },
+      {
+        "clicks": 2,
+        "impressions": 16,
+        "page": "https://www.steliara.com/record-astrology-consultations",
+        "position": 6.3125
+      },
+      {
+        "clicks": 1,
+        "impressions": 18,
+        "page": "https://www.steliara.com/answers/how-to-move-charts-between-astrology-programs",
+        "position": 7.888888888888889
+      },
+      {
+        "clicks": 1,
+        "impressions": 203,
+        "page": "https://www.steliara.com/moon/de/neumond-9-dezember-2026",
+        "position": 11.088669950738916
+      },
+      {
+        "clicks": 1,
+        "impressions": 57,
+        "page": "https://www.steliara.com/moon/es/luna-nueva-9-de-diciembre-de-2026",
+        "position": 10.350877192982455
+      },
+      {
+        "clicks": 1,
+        "impressions": 6,
+        "page": "https://www.steliara.com/moon/fr/nouvelle-lune-7-janvier-2027",
+        "position": 11.833333333333334
+      },
+      {
+        "clicks": 1,
+        "impressions": 59,
+        "page": "https://www.steliara.com/moon/fr/pleine-lune-24-decembre-2026",
+        "position": 7.9491525423728815
+      },
+      {
+        "clicks": 1,
+        "impressions": 10,
+        "page": "https://www.steliara.com/moon/full-moon-january-22-2027",
+        "position": 9.2
+      },
+      {
+        "clicks": 1,
+        "impressions": 18,
+        "page": "https://www.steliara.com/pricing.html",
+        "position": 7
+      },
+      {
+        "clicks": 1,
+        "impressions": 46,
+        "page": "https://www.steliara.com/solar-fire-alternative",
+        "position": 11
+      },
+      {
+        "clicks": 0,
+        "impressions": 37,
+        "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
+        "position": 14.243243243243244
+      },
+      {
+        "clicks": 0,
+        "impressions": 2,
+        "page": "https://www.steliara.com/answers/how-astrologers-keep-client-notes",
+        "position": 5.5
+      },
+      {
+        "clicks": 0,
+        "impressions": 6,
+        "page": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
+        "position": 4.833333333333334
+      },
+      {
+        "clicks": 0,
+        "impressions": 22,
+        "page": "https://www.steliara.com/astro-gold-alternative",
+        "position": 9.545454545454545
+      },
+      {
+        "clicks": 0,
+        "impressions": 11,
+        "page": "https://www.steliara.com/astrologer-workspace",
+        "position": 6.636363636363637
+      },
+      {
+        "clicks": 0,
+        "impressions": 6,
+        "page": "https://www.steliara.com/astrology-practice-management",
+        "position": 4.833333333333334
+      },
+      {
+        "clicks": 0,
+        "impressions": 34,
+        "page": "https://www.steliara.com/astroprocessor",
+        "position": 13.058823529411764
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "page": "https://www.steliara.com/astroprocessor-uk",
+        "position": 5
+      }
+    ],
+    "window": {
+      "end": "2026-12-10",
+      "start": "2026-12-04"
+    }
+  },
+  "previous_totals": {
+    "clicks": 29,
+    "ctr": 0.0174,
+    "impressions": 1664,
+    "position": 20.71
+  },
+  "previous_window": {
+    "end": "2026-11-09",
+    "start": "2026-10-13"
+  },
+  "site": "sc-domain:steliara.com",
+  "top_pages": [
+    {
+      "clicks": 7,
+      "impressions": 125,
+      "page": "https://www.steliara.com/",
+      "position": 17.8
+    },
+    {
+      "clicks": 7,
+      "impressions": 237,
+      "page": "https://www.steliara.com/moon/new-moon-december-8-2026",
+      "position": 8.299578059071731
+    },
+    {
+      "clicks": 6,
+      "impressions": 313,
+      "page": "https://www.steliara.com/cloud-astrology-software",
+      "position": 25.30670926517572
+    },
+    {
+      "clicks": 6,
+      "impressions": 127,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026",
+      "position": 10.716535433070867
+    },
+    {
+      "clicks": 6,
+      "impressions": 172,
+      "page": "https://www.steliara.com/moon/it/luna-piena-24-novembre-2026",
+      "position": 16.41860465116279
+    },
+    {
+      "clicks": 6,
+      "impressions": 204,
+      "page": "https://www.steliara.com/solar-fire-alternative",
+      "position": 7.901960784313726
+    },
+    {
+      "clicks": 4,
+      "impressions": 96,
+      "page": "https://www.steliara.com/astroprocessor",
+      "position": 11.260416666666666
+    },
+    {
+      "clicks": 3,
+      "impressions": 125,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-9-dicembre-2026",
+      "position": 7.4
+    },
+    {
+      "clicks": 3,
+      "impressions": 93,
+      "page": "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026",
+      "position": 15.10752688172043
+    },
+    {
+      "clicks": 3,
+      "impressions": 60,
+      "page": "https://www.steliara.com/zet-online",
+      "position": 7.916666666666667
+    },
+    {
+      "clicks": 2,
+      "impressions": 166,
+      "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
+      "position": 13.487951807228916
+    },
+    {
+      "clicks": 2,
+      "impressions": 85,
+      "page": "https://www.steliara.com/moon/full-moon-november-24-2026",
+      "position": 13.847058823529412
+    },
+    {
+      "clicks": 1,
+      "impressions": 112,
+      "page": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
+      "position": 8.830357142857142
+    },
+    {
+      "clicks": 1,
+      "impressions": 32,
+      "page": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
+      "position": 6.21875
+    },
+    {
+      "clicks": 1,
+      "impressions": 21,
+      "page": "https://www.steliara.com/astrologer-workspace",
+      "position": 5
+    },
+    {
+      "clicks": 1,
+      "impressions": 27,
+      "page": "https://www.steliara.com/astrology-practice-management",
+      "position": 16.814814814814817
+    },
+    {
+      "clicks": 1,
+      "impressions": 7,
+      "page": "https://www.steliara.com/astroprocessor-uk",
+      "position": 5.714285714285714
+    },
+    {
+      "clicks": 1,
+      "impressions": 1000,
+      "page": "https://www.steliara.com/moon",
+      "position": 11.764
+    },
+    {
+      "clicks": 1,
+      "impressions": 126,
+      "page": "https://www.steliara.com/moon/de/neumond-9-dezember-2026",
+      "position": 10.69047619047619
+    },
+    {
+      "clicks": 1,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/es/luna-llena-20-de-mayo-de-2027",
+      "position": 8.25
+    },
+    {
+      "clicks": 1,
+      "impressions": 56,
+      "page": "https://www.steliara.com/moon/es/luna-llena-24-de-noviembre-de-2026",
+      "position": 11
+    },
+    {
+      "clicks": 1,
+      "impressions": 17,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-24-novembre-2026",
+      "position": 24.58823529411765
+    },
+    {
+      "clicks": 1,
+      "impressions": 71,
+      "page": "https://www.steliara.com/moon/full-moon-january-22-2027",
+      "position": 8.704225352112676
+    },
+    {
+      "clicks": 1,
+      "impressions": 43,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-9-novembre-2026",
+      "position": 26.162790697674417
+    },
+    {
+      "clicks": 1,
+      "impressions": 10,
+      "page": "https://www.steliara.com/moon/it/planner",
+      "position": 6.4
+    }
+  ],
+  "top_queries": [
+    {
+      "clicks": 1,
+      "impressions": 5,
+      "position": 8.4,
+      "query": "best astrology software for mac"
+    },
+    {
+      "clicks": 1,
+      "impressions": 6,
+      "position": 45,
+      "query": "luna nuova novembre 2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 1,
+      "position": 28,
+      "query": "nouvelle lune du 9 décembre 2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 1,
+      "position": 4,
+      "query": "que lua estamos hoje"
+    },
+    {
+      "clicks": 1,
+      "impressions": 11,
+      "position": 8.454545454545453,
+      "query": "solar fire for mac"
+    },
+    {
+      "clicks": 1,
+      "impressions": 7,
+      "position": 8.857142857142858,
+      "query": "stephilara"
+    },
+    {
+      "clicks": 1,
+      "impressions": 7,
+      "position": 3.5714285714285716,
+      "query": "zet астропроцессор онлайн"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "position": 103.5,
+      "query": "-filetype:pdf (\"09/11/2026\" or \"9 novembre 2026\") and -site:instagram.com -site:facebook.com -site:linkedin.com photovoltaïque or photovoltaique or solaire or agrivoltaïsme or agrivoltaïque or agrivoltaisme or agrivoltaique"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "query": "1 and 2"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "position": 1,
+      "query": "24 november 2026 full moon"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 15,
+      "query": "24 november full moon"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "position": 12.5,
+      "query": "24 novembre 2026 pleine lune"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6,
+      "query": "2hen is the next full moon"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "query": "9 novembre 2026 luna"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "query": "9. dezember 2026"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "position": 14.333333333333334,
+      "query": "agenda lunare 2027"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "query": "apple silicon?"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "query": "aralık dolunay ne zaman"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 17,
+      "query": "astrogold for windows"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 21,
+      "query": "astrogold free"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "position": 5,
+      "query": "astrolium"
+    },
+    {
+      "clicks": 0,
+      "impressions": 6,
+      "position": 8,
+      "query": "astrologerapp.org"
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "position": 43.25,
+      "query": "astrological software for mac"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "position": 25.333333333333332,
+      "query": "astrologie software mac"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 18,
+      "query": "astrologiesoftware"
+    }
+  ],
+  "totals": {
+    "clicks": 73,
+    "ctr": 0.0156,
+    "impressions": 4669,
+    "position": 13.08
+  },
+  "window": {
+    "days": 28,
+    "end": "2026-12-07",
+    "start": "2026-11-10"
+  }
+}
