@@ -77,6 +77,8 @@ body[data-page="index"]::before { content: ""; position: fixed; inset: 0; z-inde
 body[data-page="index"] > .site-header, body[data-page="index"] > .moon-page, body[data-page="index"] > .site-footer { position: relative; z-index: 1; }
 .moon-page > h1 { max-width: 18ch; }
 .moon-page > .lead { margin-bottom: 10px; }
+.moon-answer { max-width: 60ch; margin: 0 0 14px; font-size: 1.12rem; line-height: 1.5; color: var(--text); }
+.moon-answer a { font-weight: 600; }
 .trust { max-width: 58ch; margin: 0 0 28px; color: var(--text-2); font-size: .95rem; }
 .moon-page > h1::before { content: ""; display: block; width: 48px; height: 3px; margin-bottom: 18px; background: var(--moon); }
 .moon-grid { display: grid; gap: 24px; align-items: start; grid-template-areas: "highlight" "primary" "rail"; }

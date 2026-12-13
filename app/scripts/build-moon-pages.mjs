@@ -29,7 +29,7 @@ const outRoot = path.join(frontendRoot, 'moon');
 const ORIGIN = 'https://www.steliara.com';
 const LOCALES = ['en', 'pl', 'de', 'fr', 'it', 'es', 'pt'];
 const PAGES = ['index', 'letter'];
-const ASSET_VERSION = '6';
+const ASSET_VERSION = '7';
 const CALENDAR_PILOT_SLUGS = new Set(['luna-nuova-9-dicembre-2026', 'luna-piena-24-dicembre-2026']);
 
 const TIMEZONES = [
@@ -348,11 +348,44 @@ function faqSection(page) {
       </section>`;
 }
 
+// The hub's first line answers "when is the next full moon" with a date. The build cannot write
+// that date into the page (the output must not depend on the day it is built), so it writes an
+// empty slot and, per language, the finished sentence for every stretch between two lunations;
+// the server fills the slot with the sentence for the current stretch (app/services/moon_hub_page.py).
+const HUB_ANSWER_SLOT = '<p class="moon-answer" id="moon-answer" hidden></p>';
+
+function hubAnswers(locale, catalog, letters, lunations, links) {
+    const lp = catalog.lunationPage;
+    const part = (lun) => {
+        const date = esc(dayLabel(lun.utc, catalog));
+        const href = links.get(lun.utc);
+        return {
+            when: `${href ? `<a href="${href}">${date}</a>` : date}, ${esc(timeLabel(lun.utc, catalog))} (${esc(lp.tzName)})`,
+            sign: `${esc(letters.signs[lun.sign])} ${lun.degree}°`,
+        };
+    };
+    const answers = [];
+    lunations.forEach((lun, index) => {
+        const ahead = lunations.slice(index);
+        const full = ahead.find((l) => l.kind === 'full_moon');
+        const fresh = ahead.find((l) => l.kind === 'new_moon');
+        if (!full || !fresh) return;
+        const f = part(full);
+        const n = part(fresh);
+        answers.push({
+            until: lun.utc,
+            html: fill(esc(catalog.pages.index.answer), { full_when: f.when, full_sign: f.sign, new_when: n.when, new_sign: n.sign }),
+        });
+    });
+    return answers;
+}
+
 function indexMain(locale, catalog, letters, lunations, links) {
     const page = catalog.pages.index;
     const ui = catalog.ui;
     return `<main id="main" class="shell tool moon-page">
       <h1>${esc(page.h1)}</h1>
+      ${HUB_ANSWER_SLOT}
       <p class="lead">${esc(page.lead)}</p>
 ${locale === 'en' ? `      <p><a href="#lunations-title">${esc(catalog.lunationPage.crumbHub)}</a></p>\n` : ''}      <p class="trust">${esc(page.trust)}</p>
       <div class="moon-grid">
@@ -869,6 +902,8 @@ async function main() {
         })),
     };
     outputs.set(path.join(outRoot, 'lunation-pages.json'), `${JSON.stringify(manifest, null, 1)}\n`);
+    const answers = Object.fromEntries(LOCALES.map((l) => [l, hubAnswers(l, catalogs[l], letters[l], lunations, lunationLinks(l, plan))]));
+    outputs.set(path.join(outRoot, 'hub-answers.json'), `${JSON.stringify({ slot: HUB_ANSWER_SLOT, answers }, null, 1)}\n`);
 
     // Pages that are no longer generated (a shorter range, a renamed slug) must not linger.
     const stale = [];
