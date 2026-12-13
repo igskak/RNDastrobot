@@ -3249,7 +3249,7 @@
       "contact": {
         "heading": "Контакти",
         "intro": "З будь-яких питань щодо Умов, конфіденційності чи оплати звертайтеся:",
-        "list": "<ul><li><strong>Пошта підтримки:</strong> <a href=\"mailto:skak.igor@gmail.com\">skak.igor@gmail.com</a></li><li><strong>Сервіс:</strong> Steliara — робочий простір астролога</li><li><strong>Merchant of Record:</strong> Stripe — виступає merchant of record через Stripe Managed Payments (платежі проводить Link, компанія Stripe)</li></ul>",
+        "list": "<ul><li><strong>Пошта підтримки:</strong> <a href=\"mailto:ihor@steliara.com\">ihor@steliara.com</a></li><li><strong>Сервіс:</strong> Steliara — робочий простір астролога</li><li><strong>Merchant of Record:</strong> Stripe — виступає merchant of record через Stripe Managed Payments (платежі проводить Link, компанія Stripe)</li></ul>",
         "operator": "<strong>Оператор (юридична особа):</strong><br>Ihor Skakovskyi — фізична особа-підприємець (OSVČ), зареєстрований у Чеському реєстрі підприємців<br>Ідентифікатор (IČO): 17328691<br>Юридична адреса: Ostrovského 1083/26, 150 00 Prague 5 – Smíchov, Czech Republic<br>Реєструючий орган: Управління з ліцензування, район Прага 5 (Úřad městské části Praha 5)",
         "paddle": "З питань білінгу та оплати ви також можете керувати покупкою та звернутися до підтримки через <a href=\"https://link.com\" target=\"_blank\" rel=\"noopener\">link.com</a> (Stripe Managed Payments / Link)."
       },
