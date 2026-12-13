@@ -1,0 +1,803 @@
+{
+ "slot": "<p class=\"moon-answer\" id=\"moon-answer\" hidden></p>",
+ "answers": {
+  "en": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-november-24-2026\">November 24, 2026</a>, 9:53 AM (Eastern Time), in Gemini 2°. The next new moon is on <a href=\"/moon/new-moon-november-9-2026\">November 9, 2026</a>, 2:02 AM (Eastern Time), in Scorpio 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-november-24-2026\">November 24, 2026</a>, 9:53 AM (Eastern Time), in Gemini 2°. The next new moon is on <a href=\"/moon/new-moon-december-8-2026\">December 8, 2026</a>, 7:51 PM (Eastern Time), in Sagittarius 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-december-23-2026\">December 23, 2026</a>, 8:28 PM (Eastern Time), in Cancer 2°. The next new moon is on <a href=\"/moon/new-moon-december-8-2026\">December 8, 2026</a>, 7:51 PM (Eastern Time), in Sagittarius 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-december-23-2026\">December 23, 2026</a>, 8:28 PM (Eastern Time), in Cancer 2°. The next new moon is on <a href=\"/moon/new-moon-january-7-2027\">January 7, 2027</a>, 3:24 PM (Eastern Time), in Capricorn 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-january-22-2027\">January 22, 2027</a>, 7:17 AM (Eastern Time), in Leo 2°. The next new moon is on <a href=\"/moon/new-moon-january-7-2027\">January 7, 2027</a>, 3:24 PM (Eastern Time), in Capricorn 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-january-22-2027\">January 22, 2027</a>, 7:17 AM (Eastern Time), in Leo 2°. The next new moon is on <a href=\"/moon/new-moon-february-6-2027\">February 6, 2027</a>, 10:56 AM (Eastern Time), in Aquarius 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-february-20-2027\">February 20, 2027</a>, 6:23 PM (Eastern Time), in Virgo 2°. The next new moon is on <a href=\"/moon/new-moon-february-6-2027\">February 6, 2027</a>, 10:56 AM (Eastern Time), in Aquarius 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-february-20-2027\">February 20, 2027</a>, 6:23 PM (Eastern Time), in Virgo 2°. The next new moon is on <a href=\"/moon/new-moon-march-8-2027\">March 8, 2027</a>, 4:29 AM (Eastern Time), in Pisces 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-march-22-2027\">March 22, 2027</a>, 6:43 AM (Eastern Time), in Libra 1°. The next new moon is on <a href=\"/moon/new-moon-march-8-2027\">March 8, 2027</a>, 4:29 AM (Eastern Time), in Pisces 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-march-22-2027\">March 22, 2027</a>, 6:43 AM (Eastern Time), in Libra 1°. The next new moon is on <a href=\"/moon/new-moon-april-6-2027\">April 6, 2027</a>, 7:51 PM (Eastern Time), in Aries 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-april-20-2027\">April 20, 2027</a>, 6:27 PM (Eastern Time), in Scorpio 0°. The next new moon is on <a href=\"/moon/new-moon-april-6-2027\">April 6, 2027</a>, 7:51 PM (Eastern Time), in Aries 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-april-20-2027\">April 20, 2027</a>, 6:27 PM (Eastern Time), in Scorpio 0°. The next new moon is on <a href=\"/moon/new-moon-may-6-2027\">May 6, 2027</a>, 6:58 AM (Eastern Time), in Taurus 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-may-20-2027\">May 20, 2027</a>, 6:59 AM (Eastern Time), in Scorpio 29°. The next new moon is on <a href=\"/moon/new-moon-may-6-2027\">May 6, 2027</a>, 6:58 AM (Eastern Time), in Taurus 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-may-20-2027\">May 20, 2027</a>, 6:59 AM (Eastern Time), in Scorpio 29°. The next new moon is on <a href=\"/moon/new-moon-june-4-2027\">June 4, 2027</a>, 3:40 PM (Eastern Time), in Gemini 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-june-18-2027\">June 18, 2027</a>, 8:44 PM (Eastern Time), in Sagittarius 27°. The next new moon is on <a href=\"/moon/new-moon-june-4-2027\">June 4, 2027</a>, 3:40 PM (Eastern Time), in Gemini 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "The next full moon is on <a href=\"/moon/full-moon-june-18-2027\">June 18, 2027</a>, 8:44 PM (Eastern Time), in Sagittarius 27°. The next new moon is on July 3, 2027, 11:02 PM (Eastern Time), in Cancer 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "The next full moon is on July 18, 2027, 11:44 AM (Eastern Time), in Capricorn 25°. The next new moon is on July 3, 2027, 11:02 PM (Eastern Time), in Cancer 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "The next full moon is on July 18, 2027, 11:44 AM (Eastern Time), in Capricorn 25°. The next new moon is on August 2, 2027, 6:05 AM (Eastern Time), in Leo 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "The next full moon is on August 17, 2027, 3:28 AM (Eastern Time), in Aquarius 24°. The next new moon is on August 2, 2027, 6:05 AM (Eastern Time), in Leo 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "The next full moon is on August 17, 2027, 3:28 AM (Eastern Time), in Aquarius 24°. The next new moon is on August 31, 2027, 1:41 PM (Eastern Time), in Virgo 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "The next full moon is on September 15, 2027, 7:03 PM (Eastern Time), in Pisces 22°. The next new moon is on August 31, 2027, 1:41 PM (Eastern Time), in Virgo 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "The next full moon is on September 15, 2027, 7:03 PM (Eastern Time), in Pisces 22°. The next new moon is on September 29, 2027, 10:36 PM (Eastern Time), in Libra 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "The next full moon is on October 15, 2027, 9:47 AM (Eastern Time), in Aries 21°. The next new moon is on September 29, 2027, 10:36 PM (Eastern Time), in Libra 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "The next full moon is on October 15, 2027, 9:47 AM (Eastern Time), in Aries 21°. The next new moon is on October 29, 2027, 9:36 AM (Eastern Time), in Scorpio 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "The next full moon is on November 13, 2027, 10:25 PM (Eastern Time), in Taurus 21°. The next new moon is on October 29, 2027, 9:36 AM (Eastern Time), in Scorpio 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "The next full moon is on November 13, 2027, 10:25 PM (Eastern Time), in Taurus 21°. The next new moon is on November 27, 2027, 10:24 PM (Eastern Time), in Sagittarius 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "The next full moon is on December 13, 2027, 11:08 AM (Eastern Time), in Gemini 21°. The next new moon is on November 27, 2027, 10:24 PM (Eastern Time), in Sagittarius 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "The next full moon is on December 13, 2027, 11:08 AM (Eastern Time), in Gemini 21°. The next new moon is on December 27, 2027, 3:12 PM (Eastern Time), in Capricorn 5°."
+   }
+  ],
+  "pl": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-24-listopada-2026\">24 listopada 2026</a>, 15:53 (czas polski), Bliźnięta 2°. Najbliższy nów: <a href=\"/moon/pl/now-9-listopada-2026\">9 listopada 2026</a>, 08:02 (czas polski), Skorpion 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-24-listopada-2026\">24 listopada 2026</a>, 15:53 (czas polski), Bliźnięta 2°. Najbliższy nów: <a href=\"/moon/pl/now-9-grudnia-2026\">9 grudnia 2026</a>, 01:51 (czas polski), Strzelec 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-24-grudnia-2026\">24 grudnia 2026</a>, 02:28 (czas polski), Rak 2°. Najbliższy nów: <a href=\"/moon/pl/now-9-grudnia-2026\">9 grudnia 2026</a>, 01:51 (czas polski), Strzelec 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-24-grudnia-2026\">24 grudnia 2026</a>, 02:28 (czas polski), Rak 2°. Najbliższy nów: <a href=\"/moon/pl/now-7-stycznia-2027\">7 stycznia 2027</a>, 21:24 (czas polski), Koziorożec 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-22-stycznia-2027\">22 stycznia 2027</a>, 13:17 (czas polski), Lew 2°. Najbliższy nów: <a href=\"/moon/pl/now-7-stycznia-2027\">7 stycznia 2027</a>, 21:24 (czas polski), Koziorożec 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-22-stycznia-2027\">22 stycznia 2027</a>, 13:17 (czas polski), Lew 2°. Najbliższy nów: <a href=\"/moon/pl/now-6-lutego-2027\">6 lutego 2027</a>, 16:56 (czas polski), Wodnik 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-21-lutego-2027\">21 lutego 2027</a>, 00:23 (czas polski), Panna 2°. Najbliższy nów: <a href=\"/moon/pl/now-6-lutego-2027\">6 lutego 2027</a>, 16:56 (czas polski), Wodnik 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-21-lutego-2027\">21 lutego 2027</a>, 00:23 (czas polski), Panna 2°. Najbliższy nów: <a href=\"/moon/pl/now-8-marca-2027\">8 marca 2027</a>, 10:29 (czas polski), Ryby 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-22-marca-2027\">22 marca 2027</a>, 11:43 (czas polski), Waga 1°. Najbliższy nów: <a href=\"/moon/pl/now-8-marca-2027\">8 marca 2027</a>, 10:29 (czas polski), Ryby 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-22-marca-2027\">22 marca 2027</a>, 11:43 (czas polski), Waga 1°. Najbliższy nów: <a href=\"/moon/pl/now-7-kwietnia-2027\">7 kwietnia 2027</a>, 01:51 (czas polski), Baran 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-21-kwietnia-2027\">21 kwietnia 2027</a>, 00:27 (czas polski), Skorpion 0°. Najbliższy nów: <a href=\"/moon/pl/now-7-kwietnia-2027\">7 kwietnia 2027</a>, 01:51 (czas polski), Baran 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-21-kwietnia-2027\">21 kwietnia 2027</a>, 00:27 (czas polski), Skorpion 0°. Najbliższy nów: <a href=\"/moon/pl/now-6-maja-2027\">6 maja 2027</a>, 12:58 (czas polski), Byk 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-20-maja-2027\">20 maja 2027</a>, 12:59 (czas polski), Skorpion 29°. Najbliższy nów: <a href=\"/moon/pl/now-6-maja-2027\">6 maja 2027</a>, 12:58 (czas polski), Byk 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-20-maja-2027\">20 maja 2027</a>, 12:59 (czas polski), Skorpion 29°. Najbliższy nów: <a href=\"/moon/pl/now-4-czerwca-2027\">4 czerwca 2027</a>, 21:40 (czas polski), Bliźnięta 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-19-czerwca-2027\">19 czerwca 2027</a>, 02:44 (czas polski), Strzelec 27°. Najbliższy nów: <a href=\"/moon/pl/now-4-czerwca-2027\">4 czerwca 2027</a>, 21:40 (czas polski), Bliźnięta 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "Najbliższa pełnia: <a href=\"/moon/pl/pelnia-19-czerwca-2027\">19 czerwca 2027</a>, 02:44 (czas polski), Strzelec 27°. Najbliższy nów: 4 lipca 2027, 05:02 (czas polski), Rak 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "Najbliższa pełnia: 18 lipca 2027, 17:44 (czas polski), Koziorożec 25°. Najbliższy nów: 4 lipca 2027, 05:02 (czas polski), Rak 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "Najbliższa pełnia: 18 lipca 2027, 17:44 (czas polski), Koziorożec 25°. Najbliższy nów: 2 sierpnia 2027, 12:05 (czas polski), Lew 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "Najbliższa pełnia: 17 sierpnia 2027, 09:28 (czas polski), Wodnik 24°. Najbliższy nów: 2 sierpnia 2027, 12:05 (czas polski), Lew 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "Najbliższa pełnia: 17 sierpnia 2027, 09:28 (czas polski), Wodnik 24°. Najbliższy nów: 31 sierpnia 2027, 19:41 (czas polski), Panna 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "Najbliższa pełnia: 16 września 2027, 01:03 (czas polski), Ryby 22°. Najbliższy nów: 31 sierpnia 2027, 19:41 (czas polski), Panna 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "Najbliższa pełnia: 16 września 2027, 01:03 (czas polski), Ryby 22°. Najbliższy nów: 30 września 2027, 04:36 (czas polski), Waga 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "Najbliższa pełnia: 15 października 2027, 15:47 (czas polski), Baran 21°. Najbliższy nów: 30 września 2027, 04:36 (czas polski), Waga 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "Najbliższa pełnia: 15 października 2027, 15:47 (czas polski), Baran 21°. Najbliższy nów: 29 października 2027, 15:36 (czas polski), Skorpion 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "Najbliższa pełnia: 14 listopada 2027, 04:25 (czas polski), Byk 21°. Najbliższy nów: 29 października 2027, 15:36 (czas polski), Skorpion 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "Najbliższa pełnia: 14 listopada 2027, 04:25 (czas polski), Byk 21°. Najbliższy nów: 28 listopada 2027, 04:24 (czas polski), Strzelec 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "Najbliższa pełnia: 13 grudnia 2027, 17:08 (czas polski), Bliźnięta 21°. Najbliższy nów: 28 listopada 2027, 04:24 (czas polski), Strzelec 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "Najbliższa pełnia: 13 grudnia 2027, 17:08 (czas polski), Bliźnięta 21°. Najbliższy nów: 27 grudnia 2027, 21:12 (czas polski), Koziorożec 5°."
+   }
+  ],
+  "de": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-24-november-2026\">24. November 2026</a>, 15:53 Uhr (Berliner Zeit), Zwillinge 2°. Nächster Neumond: <a href=\"/moon/de/neumond-9-november-2026\">9. November 2026</a>, 08:02 Uhr (Berliner Zeit), Skorpion 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-24-november-2026\">24. November 2026</a>, 15:53 Uhr (Berliner Zeit), Zwillinge 2°. Nächster Neumond: <a href=\"/moon/de/neumond-9-dezember-2026\">9. Dezember 2026</a>, 01:51 Uhr (Berliner Zeit), Schütze 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-24-dezember-2026\">24. Dezember 2026</a>, 02:28 Uhr (Berliner Zeit), Krebs 2°. Nächster Neumond: <a href=\"/moon/de/neumond-9-dezember-2026\">9. Dezember 2026</a>, 01:51 Uhr (Berliner Zeit), Schütze 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-24-dezember-2026\">24. Dezember 2026</a>, 02:28 Uhr (Berliner Zeit), Krebs 2°. Nächster Neumond: <a href=\"/moon/de/neumond-7-januar-2027\">7. Januar 2027</a>, 21:24 Uhr (Berliner Zeit), Steinbock 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-22-januar-2027\">22. Januar 2027</a>, 13:17 Uhr (Berliner Zeit), Löwe 2°. Nächster Neumond: <a href=\"/moon/de/neumond-7-januar-2027\">7. Januar 2027</a>, 21:24 Uhr (Berliner Zeit), Steinbock 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-22-januar-2027\">22. Januar 2027</a>, 13:17 Uhr (Berliner Zeit), Löwe 2°. Nächster Neumond: <a href=\"/moon/de/neumond-6-februar-2027\">6. Februar 2027</a>, 16:56 Uhr (Berliner Zeit), Wassermann 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-21-februar-2027\">21. Februar 2027</a>, 00:23 Uhr (Berliner Zeit), Jungfrau 2°. Nächster Neumond: <a href=\"/moon/de/neumond-6-februar-2027\">6. Februar 2027</a>, 16:56 Uhr (Berliner Zeit), Wassermann 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-21-februar-2027\">21. Februar 2027</a>, 00:23 Uhr (Berliner Zeit), Jungfrau 2°. Nächster Neumond: <a href=\"/moon/de/neumond-8-marz-2027\">8. März 2027</a>, 10:29 Uhr (Berliner Zeit), Fische 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-22-marz-2027\">22. März 2027</a>, 11:43 Uhr (Berliner Zeit), Waage 1°. Nächster Neumond: <a href=\"/moon/de/neumond-8-marz-2027\">8. März 2027</a>, 10:29 Uhr (Berliner Zeit), Fische 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-22-marz-2027\">22. März 2027</a>, 11:43 Uhr (Berliner Zeit), Waage 1°. Nächster Neumond: <a href=\"/moon/de/neumond-7-april-2027\">7. April 2027</a>, 01:51 Uhr (Berliner Zeit), Widder 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-21-april-2027\">21. April 2027</a>, 00:27 Uhr (Berliner Zeit), Skorpion 0°. Nächster Neumond: <a href=\"/moon/de/neumond-7-april-2027\">7. April 2027</a>, 01:51 Uhr (Berliner Zeit), Widder 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-21-april-2027\">21. April 2027</a>, 00:27 Uhr (Berliner Zeit), Skorpion 0°. Nächster Neumond: <a href=\"/moon/de/neumond-6-mai-2027\">6. Mai 2027</a>, 12:58 Uhr (Berliner Zeit), Stier 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-20-mai-2027\">20. Mai 2027</a>, 12:59 Uhr (Berliner Zeit), Skorpion 29°. Nächster Neumond: <a href=\"/moon/de/neumond-6-mai-2027\">6. Mai 2027</a>, 12:58 Uhr (Berliner Zeit), Stier 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-20-mai-2027\">20. Mai 2027</a>, 12:59 Uhr (Berliner Zeit), Skorpion 29°. Nächster Neumond: <a href=\"/moon/de/neumond-4-juni-2027\">4. Juni 2027</a>, 21:40 Uhr (Berliner Zeit), Zwillinge 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-19-juni-2027\">19. Juni 2027</a>, 02:44 Uhr (Berliner Zeit), Schütze 27°. Nächster Neumond: <a href=\"/moon/de/neumond-4-juni-2027\">4. Juni 2027</a>, 21:40 Uhr (Berliner Zeit), Zwillinge 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "Nächster Vollmond: <a href=\"/moon/de/vollmond-19-juni-2027\">19. Juni 2027</a>, 02:44 Uhr (Berliner Zeit), Schütze 27°. Nächster Neumond: 4. Juli 2027, 05:02 Uhr (Berliner Zeit), Krebs 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "Nächster Vollmond: 18. Juli 2027, 17:44 Uhr (Berliner Zeit), Steinbock 25°. Nächster Neumond: 4. Juli 2027, 05:02 Uhr (Berliner Zeit), Krebs 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "Nächster Vollmond: 18. Juli 2027, 17:44 Uhr (Berliner Zeit), Steinbock 25°. Nächster Neumond: 2. August 2027, 12:05 Uhr (Berliner Zeit), Löwe 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "Nächster Vollmond: 17. August 2027, 09:28 Uhr (Berliner Zeit), Wassermann 24°. Nächster Neumond: 2. August 2027, 12:05 Uhr (Berliner Zeit), Löwe 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "Nächster Vollmond: 17. August 2027, 09:28 Uhr (Berliner Zeit), Wassermann 24°. Nächster Neumond: 31. August 2027, 19:41 Uhr (Berliner Zeit), Jungfrau 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "Nächster Vollmond: 16. September 2027, 01:03 Uhr (Berliner Zeit), Fische 22°. Nächster Neumond: 31. August 2027, 19:41 Uhr (Berliner Zeit), Jungfrau 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "Nächster Vollmond: 16. September 2027, 01:03 Uhr (Berliner Zeit), Fische 22°. Nächster Neumond: 30. September 2027, 04:36 Uhr (Berliner Zeit), Waage 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "Nächster Vollmond: 15. Oktober 2027, 15:47 Uhr (Berliner Zeit), Widder 21°. Nächster Neumond: 30. September 2027, 04:36 Uhr (Berliner Zeit), Waage 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "Nächster Vollmond: 15. Oktober 2027, 15:47 Uhr (Berliner Zeit), Widder 21°. Nächster Neumond: 29. Oktober 2027, 15:36 Uhr (Berliner Zeit), Skorpion 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "Nächster Vollmond: 14. November 2027, 04:25 Uhr (Berliner Zeit), Stier 21°. Nächster Neumond: 29. Oktober 2027, 15:36 Uhr (Berliner Zeit), Skorpion 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "Nächster Vollmond: 14. November 2027, 04:25 Uhr (Berliner Zeit), Stier 21°. Nächster Neumond: 28. November 2027, 04:24 Uhr (Berliner Zeit), Schütze 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "Nächster Vollmond: 13. Dezember 2027, 17:08 Uhr (Berliner Zeit), Zwillinge 21°. Nächster Neumond: 28. November 2027, 04:24 Uhr (Berliner Zeit), Schütze 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "Nächster Vollmond: 13. Dezember 2027, 17:08 Uhr (Berliner Zeit), Zwillinge 21°. Nächster Neumond: 27. Dezember 2027, 21:12 Uhr (Berliner Zeit), Steinbock 5°."
+   }
+  ],
+  "fr": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-24-novembre-2026\">24 novembre 2026</a>, 15:53 (heure de Paris), Gémeaux 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-9-novembre-2026\">9 novembre 2026</a>, 08:02 (heure de Paris), Scorpion 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-24-novembre-2026\">24 novembre 2026</a>, 15:53 (heure de Paris), Gémeaux 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-9-decembre-2026\">9 décembre 2026</a>, 01:51 (heure de Paris), Sagittaire 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-24-decembre-2026\">24 décembre 2026</a>, 02:28 (heure de Paris), Cancer 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-9-decembre-2026\">9 décembre 2026</a>, 01:51 (heure de Paris), Sagittaire 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-24-decembre-2026\">24 décembre 2026</a>, 02:28 (heure de Paris), Cancer 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-7-janvier-2027\">7 janvier 2027</a>, 21:24 (heure de Paris), Capricorne 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-22-janvier-2027\">22 janvier 2027</a>, 13:17 (heure de Paris), Lion 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-7-janvier-2027\">7 janvier 2027</a>, 21:24 (heure de Paris), Capricorne 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-22-janvier-2027\">22 janvier 2027</a>, 13:17 (heure de Paris), Lion 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-6-fevrier-2027\">6 février 2027</a>, 16:56 (heure de Paris), Verseau 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-21-fevrier-2027\">21 février 2027</a>, 00:23 (heure de Paris), Vierge 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-6-fevrier-2027\">6 février 2027</a>, 16:56 (heure de Paris), Verseau 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-21-fevrier-2027\">21 février 2027</a>, 00:23 (heure de Paris), Vierge 2°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-8-mars-2027\">8 mars 2027</a>, 10:29 (heure de Paris), Poissons 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-22-mars-2027\">22 mars 2027</a>, 11:43 (heure de Paris), Balance 1°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-8-mars-2027\">8 mars 2027</a>, 10:29 (heure de Paris), Poissons 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-22-mars-2027\">22 mars 2027</a>, 11:43 (heure de Paris), Balance 1°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-7-avril-2027\">7 avril 2027</a>, 01:51 (heure de Paris), Bélier 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-21-avril-2027\">21 avril 2027</a>, 00:27 (heure de Paris), Scorpion 0°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-7-avril-2027\">7 avril 2027</a>, 01:51 (heure de Paris), Bélier 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-21-avril-2027\">21 avril 2027</a>, 00:27 (heure de Paris), Scorpion 0°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-6-mai-2027\">6 mai 2027</a>, 12:58 (heure de Paris), Taureau 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-20-mai-2027\">20 mai 2027</a>, 12:59 (heure de Paris), Scorpion 29°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-6-mai-2027\">6 mai 2027</a>, 12:58 (heure de Paris), Taureau 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-20-mai-2027\">20 mai 2027</a>, 12:59 (heure de Paris), Scorpion 29°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-4-juin-2027\">4 juin 2027</a>, 21:40 (heure de Paris), Gémeaux 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-19-juin-2027\">19 juin 2027</a>, 02:44 (heure de Paris), Sagittaire 27°. Prochaine nouvelle lune : <a href=\"/moon/fr/nouvelle-lune-4-juin-2027\">4 juin 2027</a>, 21:40 (heure de Paris), Gémeaux 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "Prochaine pleine lune : <a href=\"/moon/fr/pleine-lune-19-juin-2027\">19 juin 2027</a>, 02:44 (heure de Paris), Sagittaire 27°. Prochaine nouvelle lune : 4 juillet 2027, 05:02 (heure de Paris), Cancer 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "Prochaine pleine lune : 18 juillet 2027, 17:44 (heure de Paris), Capricorne 25°. Prochaine nouvelle lune : 4 juillet 2027, 05:02 (heure de Paris), Cancer 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "Prochaine pleine lune : 18 juillet 2027, 17:44 (heure de Paris), Capricorne 25°. Prochaine nouvelle lune : 2 août 2027, 12:05 (heure de Paris), Lion 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "Prochaine pleine lune : 17 août 2027, 09:28 (heure de Paris), Verseau 24°. Prochaine nouvelle lune : 2 août 2027, 12:05 (heure de Paris), Lion 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "Prochaine pleine lune : 17 août 2027, 09:28 (heure de Paris), Verseau 24°. Prochaine nouvelle lune : 31 août 2027, 19:41 (heure de Paris), Vierge 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "Prochaine pleine lune : 16 septembre 2027, 01:03 (heure de Paris), Poissons 22°. Prochaine nouvelle lune : 31 août 2027, 19:41 (heure de Paris), Vierge 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "Prochaine pleine lune : 16 septembre 2027, 01:03 (heure de Paris), Poissons 22°. Prochaine nouvelle lune : 30 septembre 2027, 04:36 (heure de Paris), Balance 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "Prochaine pleine lune : 15 octobre 2027, 15:47 (heure de Paris), Bélier 21°. Prochaine nouvelle lune : 30 septembre 2027, 04:36 (heure de Paris), Balance 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "Prochaine pleine lune : 15 octobre 2027, 15:47 (heure de Paris), Bélier 21°. Prochaine nouvelle lune : 29 octobre 2027, 15:36 (heure de Paris), Scorpion 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "Prochaine pleine lune : 14 novembre 2027, 04:25 (heure de Paris), Taureau 21°. Prochaine nouvelle lune : 29 octobre 2027, 15:36 (heure de Paris), Scorpion 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "Prochaine pleine lune : 14 novembre 2027, 04:25 (heure de Paris), Taureau 21°. Prochaine nouvelle lune : 28 novembre 2027, 04:24 (heure de Paris), Sagittaire 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "Prochaine pleine lune : 13 décembre 2027, 17:08 (heure de Paris), Gémeaux 21°. Prochaine nouvelle lune : 28 novembre 2027, 04:24 (heure de Paris), Sagittaire 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "Prochaine pleine lune : 13 décembre 2027, 17:08 (heure de Paris), Gémeaux 21°. Prochaine nouvelle lune : 27 décembre 2027, 21:12 (heure de Paris), Capricorne 5°."
+   }
+  ],
+  "it": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-24-novembre-2026\">24 novembre 2026</a>, 15:53 (ora di Roma), Gemelli 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-9-novembre-2026\">9 novembre 2026</a>, 08:02 (ora di Roma), Scorpione 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-24-novembre-2026\">24 novembre 2026</a>, 15:53 (ora di Roma), Gemelli 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-9-dicembre-2026\">9 dicembre 2026</a>, 01:51 (ora di Roma), Sagittario 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-24-dicembre-2026\">24 dicembre 2026</a>, 02:28 (ora di Roma), Cancro 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-9-dicembre-2026\">9 dicembre 2026</a>, 01:51 (ora di Roma), Sagittario 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-24-dicembre-2026\">24 dicembre 2026</a>, 02:28 (ora di Roma), Cancro 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-7-gennaio-2027\">7 gennaio 2027</a>, 21:24 (ora di Roma), Capricorno 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-22-gennaio-2027\">22 gennaio 2027</a>, 13:17 (ora di Roma), Leone 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-7-gennaio-2027\">7 gennaio 2027</a>, 21:24 (ora di Roma), Capricorno 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-22-gennaio-2027\">22 gennaio 2027</a>, 13:17 (ora di Roma), Leone 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-6-febbraio-2027\">6 febbraio 2027</a>, 16:56 (ora di Roma), Acquario 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-21-febbraio-2027\">21 febbraio 2027</a>, 00:23 (ora di Roma), Vergine 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-6-febbraio-2027\">6 febbraio 2027</a>, 16:56 (ora di Roma), Acquario 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-21-febbraio-2027\">21 febbraio 2027</a>, 00:23 (ora di Roma), Vergine 2°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-8-marzo-2027\">8 marzo 2027</a>, 10:29 (ora di Roma), Pesci 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-22-marzo-2027\">22 marzo 2027</a>, 11:43 (ora di Roma), Bilancia 1°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-8-marzo-2027\">8 marzo 2027</a>, 10:29 (ora di Roma), Pesci 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-22-marzo-2027\">22 marzo 2027</a>, 11:43 (ora di Roma), Bilancia 1°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-7-aprile-2027\">7 aprile 2027</a>, 01:51 (ora di Roma), Ariete 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-21-aprile-2027\">21 aprile 2027</a>, 00:27 (ora di Roma), Scorpione 0°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-7-aprile-2027\">7 aprile 2027</a>, 01:51 (ora di Roma), Ariete 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-21-aprile-2027\">21 aprile 2027</a>, 00:27 (ora di Roma), Scorpione 0°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-6-maggio-2027\">6 maggio 2027</a>, 12:58 (ora di Roma), Toro 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-20-maggio-2027\">20 maggio 2027</a>, 12:59 (ora di Roma), Scorpione 29°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-6-maggio-2027\">6 maggio 2027</a>, 12:58 (ora di Roma), Toro 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-20-maggio-2027\">20 maggio 2027</a>, 12:59 (ora di Roma), Scorpione 29°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-4-giugno-2027\">4 giugno 2027</a>, 21:40 (ora di Roma), Gemelli 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-19-giugno-2027\">19 giugno 2027</a>, 02:44 (ora di Roma), Sagittario 27°. Prossima luna nuova: <a href=\"/moon/it/luna-nuova-4-giugno-2027\">4 giugno 2027</a>, 21:40 (ora di Roma), Gemelli 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "Prossima luna piena: <a href=\"/moon/it/luna-piena-19-giugno-2027\">19 giugno 2027</a>, 02:44 (ora di Roma), Sagittario 27°. Prossima luna nuova: 4 luglio 2027, 05:02 (ora di Roma), Cancro 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "Prossima luna piena: 18 luglio 2027, 17:44 (ora di Roma), Capricorno 25°. Prossima luna nuova: 4 luglio 2027, 05:02 (ora di Roma), Cancro 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "Prossima luna piena: 18 luglio 2027, 17:44 (ora di Roma), Capricorno 25°. Prossima luna nuova: 2 agosto 2027, 12:05 (ora di Roma), Leone 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "Prossima luna piena: 17 agosto 2027, 09:28 (ora di Roma), Acquario 24°. Prossima luna nuova: 2 agosto 2027, 12:05 (ora di Roma), Leone 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "Prossima luna piena: 17 agosto 2027, 09:28 (ora di Roma), Acquario 24°. Prossima luna nuova: 31 agosto 2027, 19:41 (ora di Roma), Vergine 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "Prossima luna piena: 16 settembre 2027, 01:03 (ora di Roma), Pesci 22°. Prossima luna nuova: 31 agosto 2027, 19:41 (ora di Roma), Vergine 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "Prossima luna piena: 16 settembre 2027, 01:03 (ora di Roma), Pesci 22°. Prossima luna nuova: 30 settembre 2027, 04:36 (ora di Roma), Bilancia 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "Prossima luna piena: 15 ottobre 2027, 15:47 (ora di Roma), Ariete 21°. Prossima luna nuova: 30 settembre 2027, 04:36 (ora di Roma), Bilancia 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "Prossima luna piena: 15 ottobre 2027, 15:47 (ora di Roma), Ariete 21°. Prossima luna nuova: 29 ottobre 2027, 15:36 (ora di Roma), Scorpione 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "Prossima luna piena: 14 novembre 2027, 04:25 (ora di Roma), Toro 21°. Prossima luna nuova: 29 ottobre 2027, 15:36 (ora di Roma), Scorpione 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "Prossima luna piena: 14 novembre 2027, 04:25 (ora di Roma), Toro 21°. Prossima luna nuova: 28 novembre 2027, 04:24 (ora di Roma), Sagittario 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "Prossima luna piena: 13 dicembre 2027, 17:08 (ora di Roma), Gemelli 21°. Prossima luna nuova: 28 novembre 2027, 04:24 (ora di Roma), Sagittario 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "Prossima luna piena: 13 dicembre 2027, 17:08 (ora di Roma), Gemelli 21°. Prossima luna nuova: 27 dicembre 2027, 21:12 (ora di Roma), Capricorno 5°."
+   }
+  ],
+  "es": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-24-de-noviembre-de-2026\">24 de noviembre de 2026</a>, 15:53 (hora de Madrid), Géminis 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-9-de-noviembre-de-2026\">9 de noviembre de 2026</a>, 08:02 (hora de Madrid), Escorpio 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-24-de-noviembre-de-2026\">24 de noviembre de 2026</a>, 15:53 (hora de Madrid), Géminis 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-9-de-diciembre-de-2026\">9 de diciembre de 2026</a>, 01:51 (hora de Madrid), Sagitario 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-24-de-diciembre-de-2026\">24 de diciembre de 2026</a>, 02:28 (hora de Madrid), Cáncer 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-9-de-diciembre-de-2026\">9 de diciembre de 2026</a>, 01:51 (hora de Madrid), Sagitario 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-24-de-diciembre-de-2026\">24 de diciembre de 2026</a>, 02:28 (hora de Madrid), Cáncer 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-7-de-enero-de-2027\">7 de enero de 2027</a>, 21:24 (hora de Madrid), Capricornio 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-22-de-enero-de-2027\">22 de enero de 2027</a>, 13:17 (hora de Madrid), Leo 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-7-de-enero-de-2027\">7 de enero de 2027</a>, 21:24 (hora de Madrid), Capricornio 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-22-de-enero-de-2027\">22 de enero de 2027</a>, 13:17 (hora de Madrid), Leo 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-6-de-febrero-de-2027\">6 de febrero de 2027</a>, 16:56 (hora de Madrid), Acuario 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-21-de-febrero-de-2027\">21 de febrero de 2027</a>, 00:23 (hora de Madrid), Virgo 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-6-de-febrero-de-2027\">6 de febrero de 2027</a>, 16:56 (hora de Madrid), Acuario 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-21-de-febrero-de-2027\">21 de febrero de 2027</a>, 00:23 (hora de Madrid), Virgo 2°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-8-de-marzo-de-2027\">8 de marzo de 2027</a>, 10:29 (hora de Madrid), Piscis 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-22-de-marzo-de-2027\">22 de marzo de 2027</a>, 11:43 (hora de Madrid), Libra 1°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-8-de-marzo-de-2027\">8 de marzo de 2027</a>, 10:29 (hora de Madrid), Piscis 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-22-de-marzo-de-2027\">22 de marzo de 2027</a>, 11:43 (hora de Madrid), Libra 1°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-7-de-abril-de-2027\">7 de abril de 2027</a>, 01:51 (hora de Madrid), Aries 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-21-de-abril-de-2027\">21 de abril de 2027</a>, 00:27 (hora de Madrid), Escorpio 0°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-7-de-abril-de-2027\">7 de abril de 2027</a>, 01:51 (hora de Madrid), Aries 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-21-de-abril-de-2027\">21 de abril de 2027</a>, 00:27 (hora de Madrid), Escorpio 0°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-6-de-mayo-de-2027\">6 de mayo de 2027</a>, 12:58 (hora de Madrid), Tauro 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-20-de-mayo-de-2027\">20 de mayo de 2027</a>, 12:59 (hora de Madrid), Escorpio 29°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-6-de-mayo-de-2027\">6 de mayo de 2027</a>, 12:58 (hora de Madrid), Tauro 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-20-de-mayo-de-2027\">20 de mayo de 2027</a>, 12:59 (hora de Madrid), Escorpio 29°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-4-de-junio-de-2027\">4 de junio de 2027</a>, 21:40 (hora de Madrid), Géminis 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-19-de-junio-de-2027\">19 de junio de 2027</a>, 02:44 (hora de Madrid), Sagitario 27°. Próxima luna nueva: <a href=\"/moon/es/luna-nueva-4-de-junio-de-2027\">4 de junio de 2027</a>, 21:40 (hora de Madrid), Géminis 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "Próxima luna llena: <a href=\"/moon/es/luna-llena-19-de-junio-de-2027\">19 de junio de 2027</a>, 02:44 (hora de Madrid), Sagitario 27°. Próxima luna nueva: 4 de julio de 2027, 05:02 (hora de Madrid), Cáncer 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "Próxima luna llena: 18 de julio de 2027, 17:44 (hora de Madrid), Capricornio 25°. Próxima luna nueva: 4 de julio de 2027, 05:02 (hora de Madrid), Cáncer 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "Próxima luna llena: 18 de julio de 2027, 17:44 (hora de Madrid), Capricornio 25°. Próxima luna nueva: 2 de agosto de 2027, 12:05 (hora de Madrid), Leo 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "Próxima luna llena: 17 de agosto de 2027, 09:28 (hora de Madrid), Acuario 24°. Próxima luna nueva: 2 de agosto de 2027, 12:05 (hora de Madrid), Leo 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "Próxima luna llena: 17 de agosto de 2027, 09:28 (hora de Madrid), Acuario 24°. Próxima luna nueva: 31 de agosto de 2027, 19:41 (hora de Madrid), Virgo 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "Próxima luna llena: 16 de septiembre de 2027, 01:03 (hora de Madrid), Piscis 22°. Próxima luna nueva: 31 de agosto de 2027, 19:41 (hora de Madrid), Virgo 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "Próxima luna llena: 16 de septiembre de 2027, 01:03 (hora de Madrid), Piscis 22°. Próxima luna nueva: 30 de septiembre de 2027, 04:36 (hora de Madrid), Libra 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "Próxima luna llena: 15 de octubre de 2027, 15:47 (hora de Madrid), Aries 21°. Próxima luna nueva: 30 de septiembre de 2027, 04:36 (hora de Madrid), Libra 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "Próxima luna llena: 15 de octubre de 2027, 15:47 (hora de Madrid), Aries 21°. Próxima luna nueva: 29 de octubre de 2027, 15:36 (hora de Madrid), Escorpio 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "Próxima luna llena: 14 de noviembre de 2027, 04:25 (hora de Madrid), Tauro 21°. Próxima luna nueva: 29 de octubre de 2027, 15:36 (hora de Madrid), Escorpio 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "Próxima luna llena: 14 de noviembre de 2027, 04:25 (hora de Madrid), Tauro 21°. Próxima luna nueva: 28 de noviembre de 2027, 04:24 (hora de Madrid), Sagitario 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "Próxima luna llena: 13 de diciembre de 2027, 17:08 (hora de Madrid), Géminis 21°. Próxima luna nueva: 28 de noviembre de 2027, 04:24 (hora de Madrid), Sagitario 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "Próxima luna llena: 13 de diciembre de 2027, 17:08 (hora de Madrid), Géminis 21°. Próxima luna nueva: 27 de diciembre de 2027, 21:12 (hora de Madrid), Capricornio 5°."
+   }
+  ],
+  "pt": [
+   {
+    "until": "2026-11-09T07:02:07Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-24-de-novembro-de-2026\">24 de novembro de 2026</a>, 11:53 (horário de Brasília), Gêmeos 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-9-de-novembro-de-2026\">9 de novembro de 2026</a>, 04:02 (horário de Brasília), Escorpião 16°."
+   },
+   {
+    "until": "2026-11-24T14:53:34Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-24-de-novembro-de-2026\">24 de novembro de 2026</a>, 11:53 (horário de Brasília), Gêmeos 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-8-de-dezembro-de-2026\">8 de dezembro de 2026</a>, 21:51 (horário de Brasília), Sagitário 16°."
+   },
+   {
+    "until": "2026-12-09T00:51:51Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-23-de-dezembro-de-2026\">23 de dezembro de 2026</a>, 22:28 (horário de Brasília), Câncer 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-8-de-dezembro-de-2026\">8 de dezembro de 2026</a>, 21:51 (horário de Brasília), Sagitário 16°."
+   },
+   {
+    "until": "2026-12-24T01:28:14Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-23-de-dezembro-de-2026\">23 de dezembro de 2026</a>, 22:28 (horário de Brasília), Câncer 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-7-de-janeiro-de-2027\">7 de janeiro de 2027</a>, 17:24 (horário de Brasília), Capricórnio 17°."
+   },
+   {
+    "until": "2027-01-07T20:24:23Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-22-de-janeiro-de-2027\">22 de janeiro de 2027</a>, 09:17 (horário de Brasília), Leão 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-7-de-janeiro-de-2027\">7 de janeiro de 2027</a>, 17:24 (horário de Brasília), Capricórnio 17°."
+   },
+   {
+    "until": "2027-01-22T12:17:23Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-22-de-janeiro-de-2027\">22 de janeiro de 2027</a>, 09:17 (horário de Brasília), Leão 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-6-de-fevereiro-de-2027\">6 de fevereiro de 2027</a>, 12:56 (horário de Brasília), Aquário 17°."
+   },
+   {
+    "until": "2027-02-06T15:56:07Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-20-de-fevereiro-de-2027\">20 de fevereiro de 2027</a>, 20:23 (horário de Brasília), Virgem 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-6-de-fevereiro-de-2027\">6 de fevereiro de 2027</a>, 12:56 (horário de Brasília), Aquário 17°."
+   },
+   {
+    "until": "2027-02-20T23:23:39Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-20-de-fevereiro-de-2027\">20 de fevereiro de 2027</a>, 20:23 (horário de Brasília), Virgem 2°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-8-de-marco-de-2027\">8 de março de 2027</a>, 06:29 (horário de Brasília), Peixes 17°."
+   },
+   {
+    "until": "2027-03-08T09:29:29Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-22-de-marco-de-2027\">22 de março de 2027</a>, 07:43 (horário de Brasília), Libra 1°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-8-de-marco-de-2027\">8 de março de 2027</a>, 06:29 (horário de Brasília), Peixes 17°."
+   },
+   {
+    "until": "2027-03-22T10:43:48Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-22-de-marco-de-2027\">22 de março de 2027</a>, 07:43 (horário de Brasília), Libra 1°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-6-de-abril-de-2027\">6 de abril de 2027</a>, 20:51 (horário de Brasília), Áries 16°."
+   },
+   {
+    "until": "2027-04-06T23:51:10Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-20-de-abril-de-2027\">20 de abril de 2027</a>, 19:27 (horário de Brasília), Escorpião 0°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-6-de-abril-de-2027\">6 de abril de 2027</a>, 20:51 (horário de Brasília), Áries 16°."
+   },
+   {
+    "until": "2027-04-20T22:27:09Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-20-de-abril-de-2027\">20 de abril de 2027</a>, 19:27 (horário de Brasília), Escorpião 0°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-6-de-maio-de-2027\">6 de maio de 2027</a>, 07:58 (horário de Brasília), Touro 15°."
+   },
+   {
+    "until": "2027-05-06T10:58:38Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-20-de-maio-de-2027\">20 de maio de 2027</a>, 07:59 (horário de Brasília), Escorpião 29°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-6-de-maio-de-2027\">6 de maio de 2027</a>, 07:58 (horário de Brasília), Touro 15°."
+   },
+   {
+    "until": "2027-05-20T10:59:01Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-20-de-maio-de-2027\">20 de maio de 2027</a>, 07:59 (horário de Brasília), Escorpião 29°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-4-de-junho-de-2027\">4 de junho de 2027</a>, 16:40 (horário de Brasília), Gêmeos 13°."
+   },
+   {
+    "until": "2027-06-04T19:40:21Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-18-de-junho-de-2027\">18 de junho de 2027</a>, 21:44 (horário de Brasília), Sagitário 27°. Próxima lua nova: <a href=\"/moon/pt/lua-nova-4-de-junho-de-2027\">4 de junho de 2027</a>, 16:40 (horário de Brasília), Gêmeos 13°."
+   },
+   {
+    "until": "2027-06-19T00:44:21Z",
+    "html": "Próxima lua cheia: <a href=\"/moon/pt/lua-cheia-18-de-junho-de-2027\">18 de junho de 2027</a>, 21:44 (horário de Brasília), Sagitário 27°. Próxima lua nova: 4 de julho de 2027, 00:02 (horário de Brasília), Câncer 11°."
+   },
+   {
+    "until": "2027-07-04T03:02:05Z",
+    "html": "Próxima lua cheia: 18 de julho de 2027, 12:44 (horário de Brasília), Capricórnio 25°. Próxima lua nova: 4 de julho de 2027, 00:02 (horário de Brasília), Câncer 11°."
+   },
+   {
+    "until": "2027-07-18T15:44:56Z",
+    "html": "Próxima lua cheia: 18 de julho de 2027, 12:44 (horário de Brasília), Capricórnio 25°. Próxima lua nova: 2 de agosto de 2027, 07:05 (horário de Brasília), Leão 9°."
+   },
+   {
+    "until": "2027-08-02T10:05:14Z",
+    "html": "Próxima lua cheia: 17 de agosto de 2027, 04:28 (horário de Brasília), Aquário 24°. Próxima lua nova: 2 de agosto de 2027, 07:05 (horário de Brasília), Leão 9°."
+   },
+   {
+    "until": "2027-08-17T07:28:42Z",
+    "html": "Próxima lua cheia: 17 de agosto de 2027, 04:28 (horário de Brasília), Aquário 24°. Próxima lua nova: 31 de agosto de 2027, 14:41 (horário de Brasília), Virgem 8°."
+   },
+   {
+    "until": "2027-08-31T17:41:11Z",
+    "html": "Próxima lua cheia: 15 de setembro de 2027, 20:03 (horário de Brasília), Peixes 22°. Próxima lua nova: 31 de agosto de 2027, 14:41 (horário de Brasília), Virgem 8°."
+   },
+   {
+    "until": "2027-09-15T23:03:31Z",
+    "html": "Próxima lua cheia: 15 de setembro de 2027, 20:03 (horário de Brasília), Peixes 22°. Próxima lua nova: 29 de setembro de 2027, 23:36 (horário de Brasília), Libra 6°."
+   },
+   {
+    "until": "2027-09-30T02:36:05Z",
+    "html": "Próxima lua cheia: 15 de outubro de 2027, 10:47 (horário de Brasília), Áries 21°. Próxima lua nova: 29 de setembro de 2027, 23:36 (horário de Brasília), Libra 6°."
+   },
+   {
+    "until": "2027-10-15T13:47:01Z",
+    "html": "Próxima lua cheia: 15 de outubro de 2027, 10:47 (horário de Brasília), Áries 21°. Próxima lua nova: 29 de outubro de 2027, 10:36 (horário de Brasília), Escorpião 5°."
+   },
+   {
+    "until": "2027-10-29T13:36:34Z",
+    "html": "Próxima lua cheia: 14 de novembro de 2027, 00:25 (horário de Brasília), Touro 21°. Próxima lua nova: 29 de outubro de 2027, 10:36 (horário de Brasília), Escorpião 5°."
+   },
+   {
+    "until": "2027-11-14T03:25:56Z",
+    "html": "Próxima lua cheia: 14 de novembro de 2027, 00:25 (horário de Brasília), Touro 21°. Próxima lua nova: 28 de novembro de 2027, 00:24 (horário de Brasília), Sagitário 5°."
+   },
+   {
+    "until": "2027-11-28T03:24:26Z",
+    "html": "Próxima lua cheia: 13 de dezembro de 2027, 13:08 (horário de Brasília), Gêmeos 21°. Próxima lua nova: 28 de novembro de 2027, 00:24 (horário de Brasília), Sagitário 5°."
+   },
+   {
+    "until": "2027-12-13T16:08:48Z",
+    "html": "Próxima lua cheia: 13 de dezembro de 2027, 13:08 (horário de Brasília), Gêmeos 21°. Próxima lua nova: 27 de dezembro de 2027, 17:12 (horário de Brasília), Capricórnio 5°."
+   }
+  ]
+ }
+}

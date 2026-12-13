@@ -9,7 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.middleware.gzip import GZipMiddleware
 from fastapi.staticfiles import StaticFiles
 from starlette.concurrency import run_in_threadpool
-from fastapi.responses import FileResponse, RedirectResponse, Response
+from fastapi.responses import FileResponse, HTMLResponse, RedirectResponse, Response
 import json
 import os
 import re
@@ -17,6 +17,7 @@ import sys
 import threading
 import time
 import logging
+from datetime import datetime, timezone
 from typing import List, Optional
 from urllib.parse import urlencode, urlsplit
 from dotenv import load_dotenv
@@ -44,6 +45,7 @@ from app.services.processing_pipeline import recover_stuck_sessions
 from app.database.connection import get_db
 from app.services import campaign_visits, vedic_service
 from app.services.vedic_content import reviewed_locales as kundli_reviewed_locales
+from app.services.moon_hub_page import render_hub as moon_render_hub
 from app.services.moon_journal_service import (
     LOCALES as MOON_LOCALES,
     page_path as moon_page_path,
@@ -561,6 +563,17 @@ def _moon_lunation_pages() -> tuple:
     except (OSError, ValueError, KeyError, TypeError):
         logging.getLogger(__name__).warning("moon lunation pages manifest is missing or unreadable")
         return ()
+
+
+@lru_cache(maxsize=1)
+def _moon_hub_answers() -> Optional[dict]:
+    """Per language, the hub's "next full moon" sentence for each stretch between lunations (build-moon-pages.mjs)."""
+    try:
+        with open(os.path.join(FRONTEND_PATH, "moon", "hub-answers.json"), encoding="utf-8") as handle:
+            return json.load(handle)
+    except (OSError, ValueError):
+        logging.getLogger(__name__).warning("moon hub answers are missing or unreadable")
+        return None
 
 
 # path -> the whole language set of that lunation page; the slug is what the route accepts.
@@ -1150,7 +1163,10 @@ def _moon_document(request: Request, locale: str, page: str):
     if page not in _MOON_PAGES and not is_lunation:
         raise HTTPException(status_code=404, detail="Page not found")
     folder = "moon" if locale == "en" else f"moon/{locale}"
-    response = _serve_frontend_page(f"{folder}/{page}.html")
+    if page == "index":
+        response = _moon_hub_response(f"{folder}/index.html", locale)
+    else:
+        response = _serve_frontend_page(f"{folder}/{page}.html")
     headers = request.headers
     moon_track_page_view(
         locale,
@@ -1163,6 +1179,16 @@ def _moon_document(request: Request, locale: str, page: str):
         from_page=_moon_referrer_kind(headers.get("referer"), headers.get("host")),
     )
     return response
+
+
+def _moon_hub_response(filename: str, locale: str) -> HTMLResponse:
+    page_path = os.path.join(FRONTEND_PATH, filename)
+    try:
+        with open(page_path, encoding="utf-8") as handle:
+            html = handle.read()
+    except OSError:
+        raise HTTPException(status_code=404, detail="Page not found")
+    return HTMLResponse(moon_render_hub(html, locale, _moon_hub_answers(), datetime.now(timezone.utc)))
 
 
 def _moon_referrer_kind(referer: Optional[str], host: Optional[str]) -> Optional[str]:

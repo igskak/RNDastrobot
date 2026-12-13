@@ -1,6 +1,7 @@
 """The public moon pages: routing, indexing, hreflang, on-page SEO facts and the copy."""
 import json
 import os
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
@@ -10,6 +11,7 @@ os.environ.setdefault("DATABASE_URL", "sqlite+pysqlite:///./_moon_pages_test.db"
 
 from app.api.main import app  # noqa: E402
 from app.services import b2c_safety_policy as safety  # noqa: E402
+from app.services.moon_hub_page import render_hub  # noqa: E402
 from app.services.moon_journal_service import LOCALES  # noqa: E402
 from app.tests.test_kundli_pages import Facts  # noqa: E402
 
@@ -160,10 +162,12 @@ def test_lunation_pages_link_to_their_neighbours_and_every_other_lunation(client
             assert others <= links, (path, others - links)
 
 
-def test_the_calculator_pages_link_to_the_lunation_pages(client):
+def test_the_calculator_pages_link_to_the_lunation_pages_still_ahead(client):
+    # Past lunations leave the hub's table; their pages stay linked from every other lunation page.
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for locale in LOCALES:
         links = set(_facts(client, INDEX[locale])[1].links)
-        assert {page["paths"][locale] for page in MANIFEST["pages"]} <= links, locale
+        assert {page["paths"][locale] for page in MANIFEST["pages"] if page["utc"] > now} <= links, locale
 
 
 def test_lunation_pages_are_in_the_sitemap_with_the_whole_language_set(client):
@@ -297,3 +301,62 @@ def test_public_pages_carry_the_usage_signal_and_private_ones_do_not(client):
         assert "/js/moon-seen.js?v=" in client.get(path).text, path
     for locale in LOCALES:
         assert "moon-seen" not in client.get(LETTER[locale]).text, locale
+
+
+# --- the hub answers "when is the next full moon?" in its first line -------------------------------
+
+HUB_ANSWERS = json.loads((SRC.parent / "moon" / "hub-answers.json").read_text(encoding="utf-8"))
+
+
+def _stamp(moment):
+    return moment.strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+@pytest.mark.parametrize("locale", LOCALES)
+def test_the_hub_names_the_next_full_and_new_moon_right_under_the_heading(client, locale):
+    html = client.get(INDEX[locale]).text
+    now = _stamp(datetime.now(timezone.utc))
+    full = next(lun for lun in LUNATIONS if lun["kind"] == "full_moon" and lun["utc"] > now)
+    fresh = next(lun for lun in LUNATIONS if lun["kind"] == "new_moon" and lun["utc"] > now)
+    assert HUB_ANSWERS["slot"] not in html
+    start = html.index('<p class="moon-answer" id="moon-answer">')
+    assert html.index("</h1>") < start < html.index('class="lead"')
+    answer = html[start:html.index("</p>", start)]
+    pages = {page["utc"]: page["paths"][locale] for page in MANIFEST["pages"]}
+    for lun in (full, fresh):
+        if lun["utc"] in pages:
+            assert f'href="{pages[lun["utc"]]}"' in answer, (locale, lun["utc"])
+    assert answer.index(f"{full['degree']}°") < answer.index(f"{fresh['degree']}°")
+
+
+@pytest.mark.parametrize("locale", LOCALES)
+def test_the_hub_table_starts_at_the_next_lunation(client, locale):
+    html = client.get(INDEX[locale]).text
+    now = _stamp(datetime.now(timezone.utc))
+    rows = [lun["utc"] for lun in LUNATIONS if lun["utc"] > now]
+    assert html.count('<tr data-utc="') == len(rows)
+    assert html[html.index('<tr data-utc="'):].startswith(f'<tr data-utc="{rows[0]}">')
+
+
+def test_every_catalog_answer_names_both_moons():
+    for locale in LOCALES:
+        answer = CATALOGS[locale]["pages"]["index"]["answer"]
+        for key in ("{full_when}", "{full_sign}", "{new_when}", "{new_sign}"):
+            assert answer.count(key) == 1, (locale, key)
+        assert answer.index("{full_when}") < answer.index("{new_when}")
+
+
+def test_hub_rendering_follows_the_clock():
+    html = (SRC.parent / "moon" / "index.html").read_text(encoding="utf-8")
+    first, second = LUNATIONS[0]["utc"], LUNATIONS[1]["utc"]
+    before = render_hub(html, "en", HUB_ANSWERS, datetime(2026, 11, 1, tzinfo=timezone.utc))
+    assert before.count('<tr data-utc="') == len(LUNATIONS)
+    assert HUB_ANSWERS["answers"]["en"][0]["html"] in before
+    just_after = datetime.fromisoformat(first.replace("Z", "+00:00")) + timedelta(seconds=1)
+    after = render_hub(html, "en", HUB_ANSWERS, just_after)
+    assert f'<tr data-utc="{first}">' not in after and f'<tr data-utc="{second}">' in after
+    assert HUB_ANSWERS["answers"]["en"][1]["html"] in after
+    # Past the end of the table the page is served as built rather than with an empty calendar.
+    late = render_hub(html, "en", HUB_ANSWERS, datetime(2030, 1, 1, tzinfo=timezone.utc))
+    assert late == html
+    assert render_hub(html, "en", None, just_after) == html

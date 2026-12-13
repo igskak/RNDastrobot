@@ -22,6 +22,7 @@
    "title": "When Is the Next Full Moon? Dates & Times | Steliara",
    "description": "Find the exact date and time of the next full moon and new moon in our 2026–2027 calendar. See where each falls in your birth chart and get free journal prompts.",
    "h1": "When is the next full moon?",
+   "answer": "The next full moon is on {full_when}, in {full_sign}. The next new moon is on {new_when}, in {new_sign}.",
    "lead": "Find the exact dates and times of new and full moons in the 2026–2027 calendar. See where each one falls in your birth chart and get free prompts for your journal.",
    "trust": "Calculated with the Swiss Ephemeris, the astronomical engine behind professional astrology software. Free, no account needed.",
    "tableTitle": "New and full moons from November 2026 to December 2027",
