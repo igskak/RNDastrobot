@@ -98,6 +98,14 @@ def _db_setup(monkeypatch):
         table.create(bind=engine, checkfirst=True)
 
     monkeypatch.setattr(auth_dependencies, "RATE_LIMIT_MAX_PER_IP", 50)
+    # The real code carries the conference's deadline, which passes. These tests
+    # are about how a live promo behaves, so keep it live whatever today is; the
+    # expiry test below moves the deadline into the past on its own.
+    monkeypatch.setitem(
+        signup_promos.SIGNUP_PROMOS,
+        PROMO_CODE,
+        replace(signup_promos.SIGNUP_PROMOS[PROMO_CODE], valid_until=utcnow() + timedelta(days=30)),
+    )
     app.dependency_overrides[get_db] = _override_get_db
     yield
     app.dependency_overrides.clear()
