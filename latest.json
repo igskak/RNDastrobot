@@ -26,7 +26,7 @@
     }
   },
   "base": "https://www.steliara.com",
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "errors": 0,
   "findings": [],
   "pages": {
@@ -256,7 +256,7 @@
     },
     "https://www.steliara.com/de/terms.html": {
       "body_words": 1572,
-      "bytes": 23016,
+      "bytes": 23012,
       "canonical": "https://www.steliara.com/de/terms.html",
       "description_length": 99,
       "empty_i18n_nodes": 0,
@@ -381,8 +381,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon": {
-      "body_words": 1761,
-      "bytes": 37134,
+      "body_words": 1757,
+      "bytes": 36053,
       "canonical": "https://www.steliara.com/moon",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -409,8 +409,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de": {
-      "body_words": 1617,
-      "bytes": 38782,
+      "body_words": 1606,
+      "bytes": 37664,
       "canonical": "https://www.steliara.com/moon/de",
       "description_length": 155,
       "empty_i18n_nodes": 0,
@@ -661,8 +661,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/es": {
-      "body_words": 1746,
-      "bytes": 38211,
+      "body_words": 1738,
+      "bytes": 37061,
       "canonical": "https://www.steliara.com/moon/es",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -913,8 +913,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr": {
-      "body_words": 1819,
-      "bytes": 39267,
+      "body_words": 1812,
+      "bytes": 38133,
       "canonical": "https://www.steliara.com/moon/fr",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -1277,8 +1277,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it": {
-      "body_words": 1697,
-      "bytes": 37962,
+      "body_words": 1688,
+      "bytes": 36832,
       "canonical": "https://www.steliara.com/moon/it",
       "description_length": 162,
       "empty_i18n_nodes": 0,
@@ -1641,8 +1641,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/pl": {
-      "body_words": 1471,
-      "bytes": 38583,
+      "body_words": 1461,
+      "bytes": 37400,
       "canonical": "https://www.steliara.com/moon/pl",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -1907,8 +1907,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/pt": {
-      "body_words": 1775,
-      "bytes": 38232,
+      "body_words": 1767,
+      "bytes": 37115,
       "canonical": "https://www.steliara.com/moon/pt",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -2216,7 +2216,7 @@
     },
     "https://www.steliara.com/ru/terms.html": {
       "body_words": 1413,
-      "bytes": 29565,
+      "bytes": 29561,
       "canonical": "https://www.steliara.com/ru/terms.html",
       "description_length": 106,
       "empty_i18n_nodes": 0,
@@ -2244,7 +2244,7 @@
     },
     "https://www.steliara.com/terms.html": {
       "body_words": 1591,
-      "bytes": 20639,
+      "bytes": 20635,
       "canonical": "https://www.steliara.com/terms.html",
       "description_length": 76,
       "empty_i18n_nodes": 0,
@@ -2286,7 +2286,7 @@
     },
     "https://www.steliara.com/uk/terms.html": {
       "body_words": 1397,
-      "bytes": 28866,
+      "bytes": 28862,
       "canonical": "https://www.steliara.com/uk/terms.html",
       "description_length": 105,
       "empty_i18n_nodes": 0,
