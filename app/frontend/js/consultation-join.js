@@ -181,8 +181,17 @@
             state.localStream = null;
         }
 
-        hide(refs.joinLobby);
-        show(refs.callShell);
+        try {
+            await connectGuest();
+        } catch (_) {
+            state.room?.disconnect();
+            hide(refs.callShell);
+            hide(refs.joinLobby);
+            showError(t('page.call.error.connectionTitle'), t('page.call.error.connectFailed'));
+        }
+    }
+
+    async function connectGuest() {
 
         const room = new LivekitClient.Room({
             adaptiveStream: true,
@@ -221,6 +230,8 @@
         }
 
         bindCallControls();
+        hide(refs.joinLobby);
+        show(refs.callShell);
     }
 
     // -------------------------------------------------------------------------
@@ -343,6 +354,7 @@
             state.room = null;
         }
         clearInterval(state.callTimerHandle);
+        if (!state.callStartTime) return;
         hide(refs.callShell);
         show(refs.callEndedScreen);
     }
@@ -413,6 +425,7 @@
     }
 
     function onRoomDisconnected() {
+        if (!state.callStartTime) return;
         hide(refs.callShell);
         show(refs.callEndedScreen);
     }

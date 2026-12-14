@@ -401,7 +401,8 @@ def _build_angles_and_points(ds: ChartDataset) -> Dict:
         }
         for p in (chart.get("special_points") or {}).values()
     ]
-    return {"angles": angles, "points": points}
+    # Include placements so even an ambiguous "where" lookup can locate luminaries.
+    return {"angles": angles, "points": points, "planets": ds.facet("dignities")["planets"]}
 
 
 def _build_planet_roles(ds: ChartDataset) -> Dict:

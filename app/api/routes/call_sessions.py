@@ -8,7 +8,7 @@ import hashlib
 import os
 import secrets
 from datetime import datetime, timedelta, timezone
-from typing import Optional
+from typing import Literal, Optional
 from uuid import UUID
 
 from fastapi import APIRouter, BackgroundTasks, Depends, Header, HTTPException, Query, Request, status
@@ -261,8 +261,9 @@ def get_astrologer_token(
     assert_feature_enabled(auth.astrologer, FEATURE_CALLS, plan_code=auth.effective_plan_code)
     cs = _ensure_session_access(db, auth, session_id)
 
-    if cs.call_status == "failed":
-        raise HTTPException(status_code=400, detail="Call session has failed")
+    close_abandoned_call_sessions(db, [cs])
+    if cs.call_status not in ("created", "active"):
+        raise HTTPException(status_code=410, detail="This call has ended")
 
     if not livekit_service.is_configured():
         raise HTTPException(status_code=503, detail="Video call service not configured")
@@ -276,18 +277,47 @@ def get_astrologer_token(
         display_name=display_name,
     )
 
-    # Mark as active on first token fetch
-    if cs.call_status == "created":
-        cs.call_status = "active"
-        cs.started_at = _utcnow()
-        db.commit()
-
     return {
         "token": token,
         "livekit_url": os.getenv("LIVEKIT_URL", ""),
         "room_name": cs.livekit_room_name,
         "call_status": cs.call_status,
     }
+
+
+class ConnectionReport(BaseModel):
+    outcome: Literal["connected", "token", "sdk", "signal", "timeout", "media", "cancelled", "confirm"]
+
+
+@router.post("/{session_id}/connection")
+def report_connection(
+    session_id: UUID, payload: ConnectionReport, request: Request,
+    db: Session = Depends(get_db), auth: AuthContext = Depends(require_auth),
+):
+    """Only a ready host starts the clock. Never store raw SDK errors or URLs."""
+    cs = _ensure_session_access(db, auth, session_id)
+    close_abandoned_call_sessions(db, [cs])
+    connected = payload.outcome == "connected"
+    if connected and cs.call_status == "active":
+        return {"call_status": "active"}
+    if cs.call_status != "created":
+        raise HTTPException(status_code=409, detail="Call is no longer pending")
+    now = _utcnow()
+    values = ({"call_status": "active", "started_at": now} if connected else
+              {"call_status": "ended", "ended_at": now})
+    changed = db.query(CallSession).filter(
+        CallSession.id == session_id, CallSession.call_status == "created",
+    ).update(values, synchronize_session=False)
+    if not changed:
+        raise HTTPException(status_code=409, detail="Call state changed")
+    db.commit()
+    create_audit_event(
+        db, request, actor_id=auth.astrologer.id,
+        action=f"call_session.connection.{payload.outcome}",
+        resource_type="call_session", resource_id=str(session_id),
+        result="success" if connected else "failure",
+    )
+    return {"call_status": values["call_status"]}
 
 
 @router.post("/{session_id}/consent", summary="Record astrologer recording consent")
@@ -647,7 +677,7 @@ def client_join(payload: ClientJoinRequest, db: Session = Depends(get_db)):
     if cs.client_join_token_expires_at and cs.client_join_token_expires_at < now:
         raise HTTPException(status_code=410, detail="Call link has expired")
 
-    if cs.call_status in ("completed", "failed"):
+    if cs.call_status not in ("created", "active"):
         raise HTTPException(status_code=410, detail="This call has ended")
 
     if not livekit_service.is_configured():

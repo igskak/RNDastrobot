@@ -1365,9 +1365,6 @@ async function startCallSession() {
             throw new Error(d.message || d.detail || t('page.clients.detail.callStartFailed'));
         }
         const session = await res.json();
-        if (typeof window.AstroAnalytics?.track === 'function') {
-            window.AstroAnalytics.track('consultation_started', {});
-        }
         const joinParam = session.join_url ? `&join_url=${encodeURIComponent(session.join_url)}` : '';
         window.location.href = `/consultation-call.html?session_id=${session.id}&person_id=${personId}${primaryChartId ? `&chart_id=${primaryChartId}` : ''}${joinParam}`;
     } catch (err) {

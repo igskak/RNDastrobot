@@ -1,11 +1,8 @@
 """Lifecycle rules for call sessions that nobody finished.
 
-A session turns "active" as soon as the call page fetches the astrologer's
-LiveKit token. LiveKit only creates the room when someone actually connects, so
-when the astrologer opens the call page and leaves before connecting there is
-no room, no ``room_finished`` webhook, and the session stays "created"/"active"
-forever. Once the client's join link has expired nobody can join any more, so a
-session without a recording is over by then and is closed as "ended".
+Token issuance leaves a session pending until the host confirms connection.
+If the browser disappears before reporting the outcome, the join link expiry
+provides a fallback for sessions without recordings.
 """
 from datetime import datetime, timezone
 from typing import Iterable, Optional

@@ -18,6 +18,8 @@
         chartId: null,
         joinUrl: null,
         room: null,
+        stage: 'token',
+        leaving: false,
         micEnabled: true,
         camEnabled: true,
         screenSharing: false,
@@ -102,14 +104,42 @@
             return;
         }
 
+        window.addEventListener('pagehide', () => {
+            if (state.leaving) return;
+            state.leaving = true;
+            if (state.stage === 'ready') finishSession();
+            else reportConnection('cancelled').catch(() => {});
+            state.room?.disconnect();
+        }, { once: true });
         try {
             await connectToRoom();
         } catch (err) {
+            if (state.leaving) return;
+            state.leaving = true;
+            const reason = state.stage === 'signal' && /timed? ?out/i.test(err.message)
+                ? 'timeout' : state.stage;
+            reportConnection(reason).catch(() => {});
+            state.room?.disconnect();
+            hide(refs.callShell);
             showError(
-                err.message || t('page.call.error.connectFailed'),
+                state.stage === 'media' ? t('page.call.error.media') : t('page.call.error.connectFailed'),
                 err.callErrorTitle || t('page.call.error.connectionTitle'),
             );
         }
+    }
+
+    async function reportConnection(outcome) {
+        const res = await apiFetch(`${API_BASE}/call-sessions/${state.sessionId}/connection`, {
+            method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ outcome }),
+        });
+        if (!res.ok) throw new Error(t('page.call.error.connectFailed'));
+    }
+
+    function finishSession() {
+        return apiFetch(`${API_BASE}/call-sessions/${state.sessionId}/end`, {
+            method: 'POST', keepalive: true,
+        }).catch(() => null);
     }
 
     async function connectToRoom() {
@@ -125,16 +155,8 @@
         }
         const data = await res.json();
 
-        hide(refs.pageLoader);
-        show(refs.callShell);
-
-        state.callStartTime = Date.now();
-        state.callTimerHandle = setInterval(updateCallTimer, 1000);
-
-        // Fetch session details for client name
-        fetchSessionDetails();
-
-        // Connect via LiveKit
+        if (state.leaving) return;
+        state.stage = 'sdk';
         const room = new LivekitClient.Room({
             adaptiveStream: true,
             dynacast: true,
@@ -152,12 +174,25 @@
         room.on(LivekitClient.RoomEvent.Disconnected, onRoomDisconnected);
         room.on(LivekitClient.RoomEvent.DataReceived, onDataReceived);
 
+        state.stage = 'signal';
         await room.connect(data.livekit_url, data.token);
+        if (state.leaving) return room.disconnect();
+        state.stage = 'media';
 
         // Publish local tracks
         await room.localParticipant.enableCameraAndMicrophone();
+        if (state.leaving) return room.disconnect();
         attachLocalVideo();
-
+        state.stage = 'confirm';
+        await reportConnection('connected');
+        if (state.leaving) return finishSession();
+        state.stage = 'ready';
+        state.callStartTime = Date.now();
+        state.callTimerHandle = setInterval(updateCallTimer, 1000);
+        fetchSessionDetails();
+        hide(refs.pageLoader);
+        show(refs.callShell);
+        window.AstroAnalytics?.track?.('consultation_started', {});
         setStatus(t('page.call.status.inCall'));
         bindControls();
     }
@@ -428,9 +463,8 @@
         if (state.recording) await stopRecording();
         if (state.screenSharing) await stopScreenShare();
 
-        try {
-            await apiFetch(`${API_BASE}/call-sessions/${state.sessionId}/end`, { method: 'POST' });
-        } catch (_) { /* ignore */ }
+        state.leaving = true;
+        await finishSession();
 
         if (state.room) {
             await state.room.disconnect();
@@ -486,7 +520,14 @@
     }
 
     function onRoomDisconnected() {
-        setStatus(t('page.call.status.ended'));
+        if (state.leaving || state.stage !== 'ready') return;
+        state.leaving = true;
+        clearInterval(state.callTimerHandle);
+        clearInterval(state.recTimerHandle);
+        clearInterval(state.consentPollHandle);
+        finishSession();
+        hide(refs.callShell);
+        showError(t('page.call.error.connectFailed'));
     }
 
     function onDataReceived(data) {

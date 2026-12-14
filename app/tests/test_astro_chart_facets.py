@@ -225,3 +225,19 @@ def test_injection_in_sort_and_group_by_is_rejected():
 def test_unknown_table_is_rejected():
     assert analyze(_FakeDataset(_chart()), {
         "op": "count", "over": "sqlite_master"})["error"] == "bad_table"
+
+
+def test_moon_available_even_on_points_lookup():
+    chart = _chart()
+    chart["planets"].append({"name": "Moon", "house": 12, "sign": "Scorpio"})
+    rows = _FakeDataset(chart).facet("angles_and_points")["planets"]
+    moon = next(p for p in rows if p["name"] == "Moon")
+    assert (moon["sign"], moon["house"]) == ("Scorpio", 12)
+
+
+def test_empty_reply_gets_localized_question():
+    from app.services.astro_assistant_service import AstroAssistantService
+    _, reply, _ = AstroAssistantService(None)._finalize_reply(
+        raw_reply=" ", messages=[{"role": "user", "content": "Ah."}],
+        actions=[], client=None, convo=[], usage=None, tool_results=[], locale="en")
+    assert "chart" in reply

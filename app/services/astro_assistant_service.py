@@ -908,8 +908,17 @@ ANTI-HALLUCINATION
 - Do not silently reconcile conflicting data; surface the conflict as a technical note.
 - If a number has no provenance in a tool result, omit it rather than estimate.
 
+PLACEMENT LOOKUPS
+- For a natal location, sign or house of the Moon, Sun or any planet, use
+get_chart_data with facet dignities. Report both sign and house for "where".
+For occupants of a house use house_details. If the first lookup lacks the
+requested body, fetch the correct data in this turn. Never expose facet names.
+- For a standalone greeting or microphone check, briefly welcome the speaker
+and suggest one concrete chart question. For an unclear fragment ask a short
+clarifying question. Never return an empty message.
+
 OUTPUT
-- Start with substance: no greeting, no restating the question, no explaining that you \
+- For substantive questions start with substance: no greeting, no restating the question, no explaining that you \
 used tools, no closing offer of further help.
 - Avoid filler and generic AI phrasing. Structure beats brevity, but do not pad.
 - Write dates the way a person reads them: day, month name and year in the \
@@ -1916,6 +1925,15 @@ class AstroAssistantService:
         if not ok:  # fabricated/unresolved citation
             return final_actions, _refuse_and_redirect(messages, locale), "blocked_citation"
 
+        if not reply.strip():
+            prompts = {
+                "en": "What would you like to check on the chart? For example, I can locate the Moon.",
+                "de": "Was möchten Sie im Horoskop prüfen? Ich kann zum Beispiel die Mondposition zeigen.",
+                "ru": "Что проверить на карте? Например, могу показать положение Луны.",
+                "uk": "Що перевірити на карті? Наприклад, можу показати положення Місяця.",
+            }
+            return final_actions, prompts.get(locale, prompts["en"]), "ok"
+
         if not JUDGE_ENABLED:
             return final_actions, reply, "ok"
 
@@ -1935,7 +1953,7 @@ class AstroAssistantService:
         regen_raw = self._regenerate_without_interpretation(client, convo, usage)
         if regen_raw:
             regen, regen_ok = render(regen_raw)
-            if regen_ok:
+            if regen_ok and regen.strip():
                 try:
                     if classify_reply(regen, client=client, model=judge_model, usage=usage) == VERDICT_ALLOW:
                         return final_actions, regen, "regenerated"

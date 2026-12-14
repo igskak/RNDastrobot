@@ -1,9 +1,4 @@
-"""Abandoned call sessions get closed when the astrologer looks at them.
-
-A session turns "active" when the call page fetches the astrologer's token, but
-LiveKit only creates the room (and later sends ``room_finished``) once somebody
-connects. Opening the call page and leaving left sessions "active" forever.
-"""
+"""Host connection reports and abandoned call expiry."""
 import os
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
@@ -42,7 +37,7 @@ def _db_and_overrides(monkeypatch):
     monkeypatch.setattr(cs_route, "assert_feature_enabled", lambda *args, **kwargs: None)
     app.dependency_overrides[get_db] = make_get_db_override(SessionFactory)
     app.dependency_overrides[require_auth] = lambda: AuthContext(
-        astrologer=SimpleNamespace(id=ASTROLOGER_ID, plan_code="trial"),
+        astrologer=SimpleNamespace(id=ASTROLOGER_ID, plan_code="trial", first_name="Test", last_name="Host"),
         session=SimpleNamespace(session_id="test"),
     )
     yield
@@ -124,3 +119,27 @@ def test_get_closes_an_expired_open_session():
     assert response.status_code == 200
     assert response.json()["call_status"] == "ended"
     assert _load(session_id).call_status == "ended"
+
+
+def test_host_token_is_not_a_connection(monkeypatch):
+    client = TestClient(app)
+    monkeypatch.setattr(cs_route.livekit_service, "is_configured", lambda: True)
+    monkeypatch.setattr(cs_route.livekit_service, "generate_astrologer_token", lambda **kw: "test")
+    sid = _seed("created", timedelta(hours=1))
+    base = f"/api/v1/call-sessions/{sid}"
+    assert client.post(base + "/token").json()["call_status"] == "created"
+    assert _load(sid).started_at is None
+    assert client.post(base + "/connection", json={"outcome": "connected"}).status_code == 200
+    assert _load(sid).started_at and _load(sid).call_status == "active"
+    assert client.post(base + "/connection", json={"outcome": "timeout"}).status_code == 409
+
+
+def test_signal_timeout_closes_pending_session():
+    sid = _seed("created", timedelta(hours=1))
+    base = f"/api/v1/call-sessions/{sid}"
+    client = TestClient(app)
+    assert client.post(base + "/connection", json={"outcome": "timeout"}).status_code == 200
+    cs = _load(sid)
+    assert cs.call_status == "ended" and cs.ended_at and cs.started_at is None
+    assert client.post(base + "/token").status_code == 410
+    assert client.post(base + "/connection", json={"outcome": "connected"}).status_code == 409
