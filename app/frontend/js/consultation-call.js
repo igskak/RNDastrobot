@@ -356,6 +356,7 @@
     // Recording + consent
     // -------------------------------------------------------------------------
     function openConsentModal() {
+        refs.btnConsentAgree.disabled = false;
         refs.consentWaitNote.hidden = true;
         show(refs.consentModal);
     }
@@ -405,7 +406,7 @@
             const res = await apiFetch(`${API_BASE}/call-sessions/${state.sessionId}`);
             if (!res.ok) return;
             const cs = await res.json();
-            if (cs.client_consent_at) {
+            if (cs.client_consent_at && state.consentPollHandle) {
                 clearInterval(state.consentPollHandle);
                 state.consentPollHandle = null;
                 closeConsentModal();
@@ -426,14 +427,20 @@
             updateRecordingUI(true);
             state.recTimerHandle = setInterval(updateRecTimer, 1000);
         } catch (err) {
-            console.error('Start recording error:', err);
+            setStatus(t('page.call.error.recording'));
         }
     }
 
     async function stopRecording() {
         try {
-            await apiFetch(`${API_BASE}/call-sessions/${state.sessionId}/stop-recording`, { method: 'POST' });
-        } catch (_) { /* ignore */ }
+            const res = await apiFetch(`${API_BASE}/call-sessions/${state.sessionId}/stop-recording`, { method: 'POST' });
+            if (!res.ok) throw new Error();
+        } catch (_) {
+            setStatus(t('page.call.error.recording'));
+            return;
+        }
+        // A session owns a single recording. Never imply that a stopped
+        // egress can be restarted with the previous consent.
         state.recording = false;
         if (state.recTimerHandle) { clearInterval(state.recTimerHandle); state.recTimerHandle = null; }
         updateRecordingUI(false);
@@ -441,14 +448,14 @@
 
     function updateRecordingUI(active) {
         refs.callRecIndicator.hidden = !active;
-        refs.btnRecord.hidden = active;
+        refs.btnRecord.hidden = active || state.recStartTime !== null;
         refs.btnStopRecord.hidden = !active;
         // Notify client via data channel
         if (state.room) {
             const msg = JSON.stringify({ type: active ? 'recording_started' : 'recording_stopped' });
             state.room.localParticipant.publishData(
                 new TextEncoder().encode(msg),
-                LivekitClient.DataPacket_Kind.RELIABLE,
+                { reliable: true },
             );
         }
     }
@@ -533,7 +540,10 @@
     function onDataReceived(data) {
         try {
             const msg = JSON.parse(new TextDecoder().decode(data));
-            if (msg.type === 'consent_given') {
+            if (msg.type === 'consent_declined') {
+                closeConsentModal();
+                setStatus(t('page.call.error.declined'));
+            } else if (msg.type === 'consent_given') {
                 state.clientConsented = true;
                 if (state.consentGiven && state.consentPollHandle) {
                     clearInterval(state.consentPollHandle);

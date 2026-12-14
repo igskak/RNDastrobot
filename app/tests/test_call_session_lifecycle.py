@@ -143,3 +143,18 @@ def test_signal_timeout_closes_pending_session():
     assert cs.call_status == "ended" and cs.ended_at and cs.started_at is None
     assert client.post(base + "/token").status_code == 410
     assert client.post(base + "/connection", json={"outcome": "connected"}).status_code == 409
+
+
+def test_end_during_transcription_keeps_processing_and_closes_room(monkeypatch):
+    cleaned = []
+
+    async def cleanup(name):
+        cleaned.append(name)
+
+    monkeypatch.setattr(cs_route, "_cleanup_room", cleanup)
+    sid = _seed("processing", timedelta(hours=1), started_at=_now() - timedelta(minutes=5))
+    client = TestClient(app)
+    for _ in range(2):
+        response = client.post(f"/api/v1/call-sessions/{sid}/end")
+        assert response.json()["call_status"] == "processing"
+    assert _load(sid).ended_at and len(cleaned) == 1

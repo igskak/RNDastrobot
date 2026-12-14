@@ -481,6 +481,9 @@
             setGa4Consent(false);
             return;
         }
+        // Leave undecided visitors opted out. Ask on a non-call page so the
+        // banner cannot cover recording, consent or hang-up controls.
+        if (document.getElementById('callShell')) return;
         renderConsentBanner(ph);              // undecided -> ask
     }
 

@@ -363,8 +363,8 @@ async def start_recording(
     assert_feature_enabled(auth.astrologer, FEATURE_RECORDING, plan_code=auth.effective_plan_code)
     cs = _ensure_session_access(db, auth, session_id)
 
-    if cs.recording_started_at:
-        return {"message": "Recording already started", "egress_id": cs.livekit_egress_id}
+    if cs.call_status != "active" or cs.recording_started_at:
+        raise HTTPException(status_code=409, detail="This session cannot start a new recording")
 
     if not cs.astrologer_consent_at:
         raise HTTPException(status_code=400, detail="Astrologer recording consent required first")
@@ -446,11 +446,13 @@ async def end_call(
     assert_feature_enabled(auth.astrologer, FEATURE_CALLS, plan_code=auth.effective_plan_code)
     cs = _ensure_session_access(db, auth, session_id)
 
-    if cs.call_status in ("ended", "processing", "completed", "failed"):
+    if cs.ended_at or cs.call_status == "ended":
         return {"message": "Call already ended", "call_status": cs.call_status}
 
     now = _utcnow()
-    cs.call_status = "ended"
+    # Recording processing may already have started while the room was open.
+    if cs.call_status in ("active", "created"):
+        cs.call_status = "ended"
     cs.ended_at = now
     if cs.started_at:
         cs.duration_seconds = int((now - cs.started_at).total_seconds())

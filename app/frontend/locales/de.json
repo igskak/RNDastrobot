@@ -3295,6 +3295,8 @@
         "body": "Dieses Gespräch konnte nicht geladen werden.",
         "noSession": "Es wurde kein Gespräch angegeben. Starten Sie das Gespräch bitte über die Profilseite.",
         "tokenFailed": "Die Zugangsfreigabe für das Gespräch konnte nicht abgerufen werden.",
+        "declined": "Aufnahme abgelehnt",
+        "recording": "Anfrage fehlgeschlagen. Prüfen Sie die Aufnahmeanzeige.",
         "media": "Prüfen Sie die Kamera- und Mikrofonberechtigungen und versuchen Sie es erneut.",
         "connectFailed": "Keine Verbindung. Kehren Sie zur Praxis zurück und versuchen Sie es erneut.",
         "back": "Zurück zur Praxis"

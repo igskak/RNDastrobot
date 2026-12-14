@@ -3300,6 +3300,8 @@
         "body": "Unable to load this call session.",
         "noSession": "No call session specified. Please start the call from the profile page.",
         "tokenFailed": "Could not get call token",
+        "declined": "Recording declined",
+        "recording": "Recording request failed. Check the recording indicator.",
         "media": "Check camera and microphone permissions and try again.",
         "connectFailed": "The call could not connect. Return to your practice and try again.",
         "back": "Back to practice"

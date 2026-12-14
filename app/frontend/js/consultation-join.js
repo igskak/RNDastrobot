@@ -354,7 +354,6 @@
             state.room = null;
         }
         clearInterval(state.callTimerHandle);
-        if (!state.callStartTime) return;
         hide(refs.callShell);
         show(refs.callEndedScreen);
     }
@@ -377,8 +376,12 @@
     async function acceptConsent() {
         hide(refs.consentModal);
         try {
-            await fetch(`${API_BASE}/call-sessions/join/${state.rawToken}/consent`, { method: 'POST' });
-        } catch (_) { /* ignore */ }
+            const res = await fetch(`${API_BASE}/call-sessions/join/${state.rawToken}/consent`, { method: 'POST' });
+            if (!res.ok) throw new Error();
+        } catch (_) {
+            show(refs.consentModal);
+            return;
+        }
         // Signal astrologer
         if (state.room) {
             const msg = JSON.stringify({ type: 'consent_given' });
@@ -426,6 +429,7 @@
 
     function onRoomDisconnected() {
         if (!state.callStartTime) return;
+        clearInterval(state.callTimerHandle);
         hide(refs.callShell);
         show(refs.callEndedScreen);
     }
