@@ -4,6 +4,7 @@ from __future__ import annotations
 import logging
 import os
 import re
+import time
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, Optional
 
@@ -687,6 +688,15 @@ def register(
 ):
     email = payload.email.lower().strip()
     enforce_auth_rate_limit(db, request, action="auth.register", email=email)
+    request.state.registration_started = time.perf_counter()
+    password_hash = hash_password(payload.password)
+    result = _register_account(db, request, payload, email, password_hash)
+    # Release the connection before the response timing middleware waits.
+    db.commit()
+    return result
+
+
+def _register_account(db: Session, request: Request, payload: RegisterRequest, email: str, password_hash: str):
 
     astrologer = db.query(Astrologer).filter(Astrologer.email == email).first()
     if astrologer is not None:
@@ -708,7 +718,7 @@ def register(
         first_name=payload.first_name,
         last_name=payload.last_name,
         preferred_locale=payload.locale,
-        password_hash=hash_password(payload.password),
+        password_hash=password_hash,
         auth_provider="local",
         is_active=True,
         email_verified_at=utcnow(),

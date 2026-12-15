@@ -250,10 +250,14 @@ def _failed_auth_count(db: Session, *, ip: Optional[str], email: Optional[str], 
         db.query(func.count(AuditEvent.id))
         .filter(
             AuditEvent.action == action,
-            AuditEvent.result == "failure",
             AuditEvent.created_at >= since,
         )
     )
+    # A different lockout threshold for duplicates would reveal account existence.
+    if action == "auth.register":
+        # The independent IP limit already covers the whole network.
+        return query.filter(AuditEvent.resource_id == email).scalar() or 0
+    query = query.filter(AuditEvent.result == "failure")
     if ip and email:
         query = query.filter(or_(AuditEvent.ip == ip, AuditEvent.resource_id == email))
     elif ip:

@@ -6,6 +6,8 @@ from typing import Any, Optional
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
+
+from app.api.security_headers import DEFAULT_HEADERS
 from loguru import logger
 
 from app.i18n.context import get_current_locale
@@ -73,4 +75,4 @@ def register_error_handlers(app: FastAPI) -> None:
             locale=locale,
             detail=str(exc),
         )
-        return JSONResponse(status_code=500, content=payload)
+        return JSONResponse(status_code=500, content=payload, headers=DEFAULT_HEADERS)

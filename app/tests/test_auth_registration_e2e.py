@@ -147,3 +147,43 @@ def test_login_omits_mismatched_cookie_domain(monkeypatch):
     assert "astrobot_session=" in set_cookie
     assert "Domain=www.steliara.com" not in set_cookie
     assert "Secure" in set_cookie
+
+
+def test_registration_timing_and_lockout(monkeypatch):
+    from time import monotonic, sleep
+    from app.api.main import REGISTER_MIN_SECONDS
+
+    monkeypatch.setattr(auth_dependencies, "LOCKOUT_MAX_FAILURES", 2)
+    original_limit = auth_route.enforce_auth_rate_limit
+
+    def slow_limit(*args, **kwargs):
+        sleep(0.15)
+        return original_limit(*args, **kwargs)
+
+    monkeypatch.setattr(auth_route, "enforce_auth_rate_limit", slow_limit)
+    payload = {"email": "timing@example.com", "password": "StrongPass123"}
+    with TestClient(app) as client:
+        responses = []
+        for _ in range(2):
+            start = monotonic()
+            response = client.post("/api/v1/auth/register", json=payload)
+            assert response.status_code == 200
+            assert monotonic() - start >= REGISTER_MIN_SECONDS + 0.15
+            assert "server-timing" not in response.headers
+            responses.append(response.json())
+        assert responses[0] == responses[1]
+        assert client.post("/api/v1/auth/register", json=payload).status_code == 429
+        payload["email"] = "other@example.com"
+        assert client.post("/api/v1/auth/register", json=payload).status_code == 200
+
+
+def test_security_headers_on_pages_api_and_errors():
+    with TestClient(app) as client:
+        for path in ("/login.html", "/health", "/api/v1/users", "/missing-test-page"):
+            headers = client.get(path).headers
+            assert headers["x-frame-options"] == "DENY"
+            assert headers["strict-transport-security"] == "max-age=31536000"
+            assert "frame-ancestors 'none'" in headers["content-security-policy"]
+            if path == "/login.html":
+                script = headers["content-security-policy"].split("script-src ")[1].split(";")[0]
+                assert "sha256-" in script and "unsafe-inline" not in script
