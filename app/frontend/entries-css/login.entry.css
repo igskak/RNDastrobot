@@ -150,6 +150,7 @@
     display: none;
 }
 
+.field-grid[hidden],
 .auth-view[hidden] {
     display: none;
 }

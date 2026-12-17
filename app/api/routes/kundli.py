@@ -8,15 +8,17 @@ from __future__ import annotations
 from datetime import datetime, timezone
 from typing import Any, Dict, NoReturn
 
-from fastapi import APIRouter, Depends, HTTPException, Request, status
+from fastapi import Response, APIRouter, Depends, HTTPException, Request, status
 from loguru import logger
 from sqlalchemy.orm import Session
 
+from app.analytics.posthog import capture_anonymous
 from app.api.rate_limit import rate_limited
 from app.database.connection import get_db
 from app.models.kundli import (
     CheckoutRequest,
     KundliBirth,
+    KundliSeenRequest,
     MatchingRequest,
     SingleToolRequest,
     TokenRequest,
@@ -55,6 +57,12 @@ def _safe_report(build) -> Dict[str, Any]:
         # A block failed the safety law: show nothing rather than something unreviewed.
         logger.error("Kundli report blocked by the safety filter: {}", exc)
         _fail(status.HTTP_500_INTERNAL_SERVER_ERROR, "INTERNAL_ERROR", "report_blocked")
+
+
+@router.post("/seen", status_code=204, dependencies=[Depends(rate_limited("kundli-seen", 90, 60))])
+def kundli_seen(payload: KundliSeenRequest) -> Response:
+    capture_anonymous(f"kundli.{payload.event}", {"tool": payload.tool, "locale": payload.locale})
+    return Response(status_code=204)
 
 
 @router.get("/config", summary="Which paid features are switched on")
@@ -106,6 +114,9 @@ def kundli_checkout(payload: CheckoutRequest, request: Request, db: Session = De
         url = billing.create_checkout(db, payload, fallback_base_url=str(request.base_url))
     except vedic.VedicInputError as exc:
         _fail(status.HTTP_422_UNPROCESSABLE_ENTITY, "VALIDATION_ERROR", str(exc))
+    capture_anonymous("kundli.checkout_created", {
+        "locale": reports.normalize_locale(payload.locale), "cadence": payload.cadence,
+    })
     return {"checkout_url": url}
 
 

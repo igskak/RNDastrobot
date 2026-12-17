@@ -659,7 +659,7 @@ function render(locale, slug, catalogs, letters, lunations, links) {
   ${footer(catalog)}
   <script type="application/json" id="moon-i18n">${JSON.stringify(i18n(catalog)).replace(/</g, '\\u003c')}</script>
   <script src="/js/${script}.js?v=${ASSET_VERSION}" defer></script>
-${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}" defer></script>\n` : ''}</body>
+${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}-signup" defer></script>\n` : ''}</body>
 </html>
 `;
 }

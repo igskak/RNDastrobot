@@ -296,3 +296,14 @@ def test_delete_foreign_chart_is_forbidden():
         response = client.delete(f"/api/v1/charts/{foreign_chart_id}")
 
     assert response.status_code == 403
+
+
+def test_first_chart_tags_are_scoped_to_the_current_account():
+    owner = _create_astrologer()
+    other = _create_astrologer("other@example.com")
+    _create_chart(other, title="Private", tags=["other"])
+    app.dependency_overrides[require_auth] = lambda: _auth_override(owner)
+    with TestClient(app) as client:
+        assert client.get("/api/v1/charts/tags").json() == []
+        _create_chart(owner, title="First", tags=["work", "Family", "work"])
+        assert client.get("/api/v1/charts/tags").json() == ["Family", "work"]

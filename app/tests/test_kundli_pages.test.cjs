@@ -152,7 +152,12 @@ test('the Hindi page uses the Hindi catalog', async () => {
 
 test('matching page asks for two people and posts both', async () => {
     let body = null;
+    let seen;
     const dom = makeDom('kundli-matching.html', (url, init) => {
+        if (url.endsWith('/seen')) {
+            seen = JSON.parse(init.body);
+            return json(204, {});
+        }
         body = JSON.parse(init.body);
         return json(200, {
             report: { greeting: null, headline: 'ok', data: { total: 27, max: 36, koota: [{ label: 'Varna', points: 1, max: 1, text: 'fine' }] } },
@@ -166,6 +171,7 @@ test('matching page asks for two people and posts both', async () => {
     doc.getElementById('bride-unknown').dispatchEvent(new dom.window.Event('change'));
     doc.getElementById('tool-form').dispatchEvent(new dom.window.Event('submit', { cancelable: true, bubbles: true }));
     await tick();
+    assert.deepEqual(seen, {event: 'result_shown', tool: 'matching', locale: 'en'});
     assert.equal(body.groom.date, '1990-05-17');
     assert.equal(body.bride.time, null);
     assert.match(doc.getElementById('result').textContent, /27 out of 36/);

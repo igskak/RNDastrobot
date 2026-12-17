@@ -10,6 +10,19 @@
     var tool = body.getAttribute('data-tool');
     var locale = body.getAttribute('data-locale') === 'hi' ? 'hi' : 'en';
     var ui = JSON.parse(document.getElementById('kundli-i18n').textContent);
+    var counted = {};
+    function countOnce(event) {
+        if (counted[event]) return;
+        counted[event] = true;
+        try {
+            fetch(API + '/seen', {
+                method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer',
+                headers: { 'Content-Type': 'application/json' }, keepalive: true,
+                body: JSON.stringify({ event: event, tool: tool, locale: locale })
+            }).catch(function () {});
+        } catch (_) { /* A missing counter must never interrupt a calculation. */ }
+    }
+
     var ENDPOINT = { dasha: '/dasha', 'sade-sati': '/sade-sati', matching: '/matching' };
 
     function t(key, vars) {
@@ -303,6 +316,7 @@
                 if (link) result.appendChild(el('p', {}, el('a', { href: link.getAttribute('href'), text: t('matchingNext') })));
             }
             result.hidden = false;
+            countOnce('result_shown');
             result.focus();
         }).catch(function (error) {
             showMessage(formError, errorMessage(error));
@@ -312,6 +326,12 @@
     /* ---- optional paid forecast ---- */
     var upsell = document.getElementById('upsell');
     var configPromise = null;
+    var offerObserver = window.IntersectionObserver && new IntersectionObserver(function (entries) {
+        if (entries.some(function (entry) { return entry.isIntersecting; })) {
+            offerObserver.disconnect();
+            countOnce('offer_seen');
+        }
+    });
 
     function loadConfig() {
         if (!configPromise) {
@@ -330,6 +350,7 @@
                 if (label && price) label.textContent = t(cadence === 'weekly' ? 'cadenceWeekly' : 'cadenceBiweekly') + ' (' + price + ')';
             });
             upsell.hidden = false;
+            if (offerObserver) offerObserver.observe(upsell);
             if (!result.querySelector('a[href="#upsell"]')) {
                 result.appendChild(el('p', {}, el('a', { href: '#upsell', text: t('upsellTitle') })));
             }

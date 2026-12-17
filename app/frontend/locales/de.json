@@ -1593,7 +1593,9 @@
         "total": "Insgesamt: {total}"
       },
       "createFirstCard": "Erstes Horoskop anlegen",
+      "emptyCharts": "Beginnen Sie mit einem Geburtshoroskop",
       "empty": "Noch keine Profile",
+      "emptyHintCharts": "Geben Sie einen Titel, Geburtsdatum, Uhrzeit und Ort ein. Für eine Übung können Sie die Option ohne Profil wählen.",
       "emptyHint": "Beginnen Sie mit Ihrem ersten Horoskop. So entsteht ein Arbeitsbereich, in dem Sie bei der nächsten Beratung schnell wieder anknüpfen können.",
       "errors": {
         "chartNotFound": "Horoskopdaten nicht gefunden",
@@ -2832,6 +2834,9 @@
         "requestNewLink": "Neuen Link anfordern",
         "createAccount": "Konto erstellen",
         "creatingAccount": "Konto wird erstellt …",
+        "practice": "Ich berate Klienten",
+        "study": "Ich lerne Astrologie",
+        "changePractice": "Auswahl ändern",
         "goToRegister": "Konto erstellen",
         "noAccount": "Noch kein Konto?",
         "haveAccount": "Schon ein Konto?",
@@ -2921,6 +2926,7 @@
         },
         "register": {
           "title": "Konto erstellen",
+          "rolePrompt": "Steliara unterstützt Beratung und Ausbildung in Astrologie. Wie möchten Sie Steliara nutzen?",
           "subtitle": "Registrieren Sie sich mit E-Mail-Adresse und Passwort, um Steliara für Ihre astrologische Arbeit zu nutzen."
         },
         "verifyCheckEmail": {

@@ -545,6 +545,18 @@ async function bootstrapPage(i18nReady) {
     // Первый осмысленный рендер готов (таблица/пустое состояние) — снимаем лоадер
     // здесь, а не на DOMContentLoaded, чтобы не обнажать полупустую страницу.
     window.AstroAPI?.hidePageLoader?.();
+    const url = new URL(window.location.href);
+    const firstChart = url.searchParams.get('firstChart');
+    if (firstChart === 'study' || firstChart === 'client') {
+        url.searchParams.delete('firstChart');
+        window.history.replaceState(window.history.state, '', url.pathname + url.search + url.hash);
+        if (!state.charts.length && !state.people.length && !isSavedChartLimitReached()
+            && (await chartsResponse).ok && (await personsResponse).ok
+            && !url.searchParams.has('editChart') && !url.searchParams.has('linkChart')) {
+            openNewChartDialog();
+            if (firstChart === 'study') setNewChartProfileMode('none');
+        }
+    }
     await openRequestedChartRepair();
     await initClientsOnboarding();
     scheduleSecondaryPanels();
@@ -914,7 +926,14 @@ function syncLibraryChrome() {
 
     const isChartsView = state.libraryView === 'charts';
     const newBtnKey = isChartsView ? 'page.clients.newChart.btnLabel' : 'page.clients.newCard';
-    const emptyBtnKey = isChartsView ? 'page.clients.newChart.btnLabel' : 'page.clients.createFirstCard';
+    for (const [selector, key] of [['.state-title', 'empty'], ['.state-copy', 'emptyHint']]) {
+        const node = refs.emptyState?.querySelector(selector);
+        if (node) {
+            node.dataset.i18n = 'page.clients.' + key + (isChartsView ? 'Charts' : '');
+            node.textContent = t(node.dataset.i18n);
+        }
+    }
+    const emptyBtnKey = isChartsView ? 'page.clients.createFirstCard' : 'page.clients.newCard';
     if (refs.newItemBtnLabel) {
         refs.newItemBtnLabel.dataset.i18n = newBtnKey;
         refs.newItemBtnLabel.textContent = t(newBtnKey);
@@ -3274,7 +3293,8 @@ function openNewChartDialog() {
     refs.newChartDialog.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
     bindNewChartAutocomplete();
-    refs.newChartDay?.focus();
+    refs.newChartTitle?.focus();
+    window.AstroAnalytics?.track?.('chart_form_opened');
 }
 
 function setNewChartNowStatus(message, tone = '') {
@@ -3595,8 +3615,11 @@ async function submitNewChart() {
             const err = await res.json().catch(() => ({}));
             throw new Error(err.detail || t('common.errorGeneric'));
         }
+        // A saved chart owns the new profile even if opening the workspace fails.
+        createdPersonId = null;
         const chart = await res.json();
         const chartId = chart.chart_id || chart.user_id;
+        window.AstroAnalytics?.track?.('chart_saved', { profile_mode: profileMode });
         closeNewChartDialog();
         if (chartId) {
             if (window.AstroOnboarding?.isEligible?.()) {

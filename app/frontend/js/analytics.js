@@ -233,7 +233,6 @@
                 ph.register({ screen: screen, app_env: cfg.appEnv || 'production' });
                 var locale = currentLocale();
                 if (locale) ph.register({ locale: locale });
-                captureAttribution(ph);   // first-touch utm/referrer (PH3)
                 applyConsent(ph);         // opt-in if already granted, else banner (PH4)
                 bootstrapIdentity();
             } catch (e) { /* analytics must never break the app */ }
@@ -364,6 +363,16 @@
                 return;
             }
             var params = new URLSearchParams(window.location.search || '');
+            // Consent can arrive one page later. Recover campaign keys only
+            // from the browser's same-origin referrer, without writing any
+            // marketing storage before consent or retaining a raw query.
+            var source = document.referrer ? new URL(document.referrer) : null;
+            var landing = window.location.pathname || '/';
+            if (source && source.origin === window.location.origin &&
+                ATTRIBUTION_PARAM_KEYS.some(function (key) { return source.searchParams.get(key); })) {
+                params = source.searchParams;
+                landing = source.pathname;
+            }
             var attr = {};
             // utm_* + Google Ads click ids (gclid/gbraid/wbraid). The click ids
             // must be captured on the FIRST landing: they're gone from the URL
@@ -372,9 +381,11 @@
             ATTRIBUTION_PARAM_KEYS
                 .forEach(function (k) { if (params.get(k)) attr[k] = params.get(k); });
 
-            var ref = document.referrer || '';
-            if (ref && ref.indexOf(window.location.origin) !== 0) attr.referrer = ref;
-            attr.landing_path = window.location.pathname || '/';
+            if (source && /^https?:$/.test(source.protocol) &&
+                source.origin !== window.location.origin && source.hostname !== 'accounts.google.com') {
+                attr.referrer = source.origin;
+            }
+            attr.landing_path = landing;
 
             // Only persist if there's a real signal (campaign, ad click, or
             // external referrer) — never overwrite a first-touch on later visits.
@@ -470,6 +481,7 @@
     function applyConsent(ph) {
         var state = getConsent();
         if (state === 'granted') {
+            captureAttribution(ph);
             safe(function () { ph.opt_in_capturing(); });
             startSessionReplay(ph);
             setGa4Consent(true);
@@ -545,6 +557,7 @@
             var decline = mkBtn(c.decline, false);
             accept.addEventListener('click', function () {
                 setConsent('granted');
+                captureAttribution(ph);
                 safe(function () { ph.opt_in_capturing(); });
                 startSessionReplay(ph);
                 setGa4Consent(true);
