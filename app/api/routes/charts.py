@@ -300,6 +300,17 @@ def list_chart_tags(
     Person tags are included so family-style tags (applied only to people) show
     up in the chart picker filter even though no chart carries them directly.
     """
+    if db.bind and db.bind.dialect.name == "sqlite":
+        # SQLite does not provide PostgreSQL's jsonb_array_elements_text.
+        tags = {
+            tag
+            for model in (User, Person)
+            for (values,) in db.query(model.tags).filter(model.astrologer_id == auth.astrologer.id)
+            for tag in (values or [])
+            if isinstance(tag, str) and tag.strip()
+        }
+        return sorted(tags, key=str.casefold)
+
     rows = db.execute(
         text(
             """
