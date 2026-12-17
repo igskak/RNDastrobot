@@ -441,3 +441,13 @@ def test_digest_endpoint_runs_with_the_secret(client, db_factory, paid_env, monk
 def test_digest_endpoint_is_off_when_no_secret_is_configured(client, monkeypatch):
     monkeypatch.delenv("KUNDLI_CRON_SECRET", raising=False)
     assert client.post("/api/v1/kundli/internal/send-digests", headers={"X-Kundli-Cron": ""}).status_code == 404
+
+
+def test_kundli_funnel_counts_only_fixed_dimensions(client, monkeypatch):
+    events = []
+    monkeypatch.setattr("app.api.routes.kundli.capture_anonymous", lambda *args: events.append(args))
+    body = {"tool": "dasha", "locale": "hi", "event": "offer_seen"}
+    assert client.post("/api/v1/kundli/seen", json={**body, "birth": BIRTH}).status_code == 204
+    for field in body:
+        assert client.post("/api/v1/kundli/seen", json={**body, field: "unexpected"}).status_code == 422
+    assert events == [("kundli.offer_seen", {"tool": "dasha", "locale": "hi"})]

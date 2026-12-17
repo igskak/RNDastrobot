@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import re
 from datetime import date as date_type
-from typing import Optional
+from typing import Literal, Optional
 
 from pydantic import BaseModel, Field, field_validator
 
@@ -12,6 +12,12 @@ from app.utils.timezones import resolve_zoneinfo
 
 _TIME = re.compile(r"^([01]\d|2[0-3]):([0-5]\d)$")
 EMAIL_PATTERN = re.compile(r"^[^@\s]{1,64}@[^@\s]{1,255}\.[^@\s]{2,}$")
+
+
+class KundliSeenRequest(BaseModel):
+    event: Literal["result_shown", "offer_seen"]
+    tool: Literal["dasha", "sade-sati", "matching"]
+    locale: Literal["en", "hi"]
 
 
 class KundliBirth(BaseModel):

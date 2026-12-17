@@ -23,6 +23,17 @@
         } catch (e) { /* counting must never get in the way of the page */ }
     }
 
+    var signup = document.getElementById('signup-form');
+    if (signup && window.IntersectionObserver) {
+        var observer = new IntersectionObserver(function (entries) {
+            if (entries.some(function (entry) { return entry.isIntersecting; })) {
+                observer.disconnect();
+                send('signup_seen');
+            }
+        });
+        observer.observe(signup);
+    }
+
     var armed = false;
     function onInput() {
         if (armed) return;
