@@ -1598,7 +1598,9 @@
         "total": "Total: {total}"
       },
       "createFirstCard": "Create first chart",
+      "emptyCharts": "Start with a birth chart",
       "empty": "No profiles yet",
+      "emptyHintCharts": "Name the chart, then enter the birth date, time and place. For a practice chart, choose the option without a profile.",
       "emptyHint": "Start with your first chart and build a practice space that is easy to revisit for future readings.",
       "errors": {
         "chartNotFound": "Chart data not found",
@@ -2837,6 +2839,9 @@
         "requestNewLink": "Request a new link",
         "createAccount": "Create account",
         "creatingAccount": "Creating account...",
+        "practice": "I work with clients",
+        "study": "I study astrology",
+        "changePractice": "Change my choice",
         "goToRegister": "Create account",
         "noAccount": "Don't have an account?",
         "haveAccount": "Already have an account?",
@@ -2926,6 +2931,7 @@
         },
         "register": {
           "title": "Create your account",
+          "rolePrompt": "Steliara is for client work and astrology study. Choose how you will use it.",
           "subtitle": "Sign up with email and password to start using Steliara as an astrologer."
         },
         "verifyCheckEmail": {

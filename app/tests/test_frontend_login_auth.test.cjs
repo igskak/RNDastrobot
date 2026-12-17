@@ -832,3 +832,84 @@ test('the promo field and its messages exist in every catalog', () => {
         assert.ok(page.promo.invalid, `${locale} invalid`);
     }
 });
+
+for (const role of ['student', 'practitioner']) {
+    test('registration continues through password auth for ' + role, async () => {
+        const { JSDOM } = require('jsdom');
+        const dom = new JSDOM(fs.readFileSync(path.join(__dirname, '../frontend/login.html'), 'utf8'),
+            {url:'https://example.test/login.html?mode=register'});
+        const {document, location, history} = dom.window;
+        const requests = [];
+        let destination;
+        await installLocale('en');
+        try {
+            const app = AstroLogin.createAuthApp({
+                document, location, history, supabaseFactory: {},
+                getCurrentAstrologer: async () => null,
+                redirect: url => { destination = url; },
+                fetchFn: async (url, options) => {
+                    if (options.method === 'POST') requests.push([url, JSON.parse(options.body)]);
+                    return {ok: !(url.endsWith('/login') && role === 'practitioner'), json: async () => ({})};
+                },
+            });
+            await app.init();
+            const form = document.getElementById('registerForm');
+            assert.equal(form.hidden, true);
+            document.querySelector('[data-practice=student]').click();
+            document.getElementById('changePractice').click();
+            assert.equal(form.hidden, true);
+            document.querySelector('[data-practice="' + role + '"]').click();
+            assert.equal(form.hidden, false);
+            document.getElementById('registerEmail').value = 'demo@example.com';
+            for (const id of ['registerPassword','registerPasswordConfirm']) {
+                document.getElementById(id).value = 'DemoTrial123!';
+            }
+            document.getElementById('registerSubmit').click();
+            await new Promise(resolve => setImmediate(resolve));
+            assert.deepEqual(requests.map(([url]) => url.split('/').pop()), ['register','login']);
+            assert.deepEqual(requests[1][1], {email:'demo@example.com',password:'DemoTrial123!'});
+            assert.equal(document.getElementById('registerPassword').value, '');
+            if (role === 'student') assert.equal(destination, '/?firstChart=study');
+            else {
+                assert.equal(destination, undefined);
+                assert.equal(app.state.view, 'login');
+            }
+        } finally {
+            dom.window.close();
+            delete global.FrontendI18n;
+        }
+    });
+}
+
+test('first touch requires consent and excludes the Google authorization origin', () => {
+    const { JSDOM } = require('jsdom');
+    const source = fs.readFileSync(path.join(__dirname, '../frontend/js/analytics.js'), 'utf8');
+    function load(referrer, consent, query = '', previous = '') {
+        const dom = new JSDOM('<body><script></script></body>', {
+            url: 'https://example.test/login.html' + query, referrer, runScripts: 'outside-only',
+        });
+        try {
+            const w = dom.window;
+            if (previous) w.document.cookie = previous;
+            if (consent) w.localStorage.setItem('steliara_consent', consent);
+            w.__RUNTIME_CONFIG__ = {posthogKey: 'test'};
+            let ready;
+            w.posthog = {__SV: 1, init(_, options) {ready = options.loaded;}, register() {}};
+            w.eval(source);
+            ready(w.posthog);
+            return w.document.cookie;
+        } finally { dom.window.close(); }
+    }
+    const oauth = 'https://accounts.google.com/';
+    const ref = 'https://www.google.com/search?q=private';
+    for (const consent of [null, 'denied']) assert.equal(load(ref, consent), '');
+    assert.equal(load(oauth, 'granted'), '');
+    const delayed = load('https://example.test/cloud?utm_source=school&private=secret', 'granted');
+    assert.deepEqual(JSON.parse(decodeURIComponent(delayed.split('=')[1])),
+        {utm_source: 'school', landing_path: '/cloud'});
+    const cookie = load(ref, 'granted', '?utm_source=school');
+    const saved = JSON.parse(decodeURIComponent(cookie.split('=')[1]));
+    assert.equal(saved.referrer, 'https://www.google.com');
+    assert.equal(saved.utm_source, 'school');
+    assert.equal(load(oauth, 'granted', '', cookie), cookie);
+});
