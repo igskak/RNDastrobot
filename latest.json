@@ -26,7 +26,7 @@
     }
   },
   "base": "https://www.steliara.com",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "errors": 0,
   "findings": [],
   "pages": {
@@ -213,12 +213,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/cloud-astrology-software": {
-      "body_words": 2329,
-      "bytes": 30579,
+      "body_words": 2322,
+      "bytes": 30541,
       "canonical": "https://www.steliara.com/cloud-astrology-software",
       "description_length": 135,
       "empty_i18n_nodes": 0,
-      "h1": "Cloud astrology software built for a practice, not just a chart",
+      "h1": "Cloud astrology software for client consultations",
       "hreflang_count": 0,
       "jsonld_blocks": 3,
       "status": 200,
@@ -284,7 +284,7 @@
     },
     "https://www.steliara.com/kundli/dasha-calculator": {
       "body_words": 601,
-      "bytes": 16145,
+      "bytes": 16152,
       "canonical": "https://www.steliara.com/kundli/dasha-calculator",
       "description_length": 148,
       "empty_i18n_nodes": 0,
@@ -312,7 +312,7 @@
     },
     "https://www.steliara.com/kundli/hi/dasha-calculator": {
       "body_words": 607,
-      "bytes": 26400,
+      "bytes": 26407,
       "canonical": "https://www.steliara.com/kundli/hi/dasha-calculator",
       "description_length": 138,
       "empty_i18n_nodes": 0,
@@ -326,7 +326,7 @@
     },
     "https://www.steliara.com/kundli/hi/kundli-matching": {
       "body_words": 456,
-      "bytes": 25292,
+      "bytes": 25299,
       "canonical": "https://www.steliara.com/kundli/hi/kundli-matching",
       "description_length": 130,
       "empty_i18n_nodes": 0,
@@ -340,7 +340,7 @@
     },
     "https://www.steliara.com/kundli/hi/sade-sati-calculator": {
       "body_words": 573,
-      "bytes": 25506,
+      "bytes": 25513,
       "canonical": "https://www.steliara.com/kundli/hi/sade-sati-calculator",
       "description_length": 140,
       "empty_i18n_nodes": 0,
@@ -354,7 +354,7 @@
     },
     "https://www.steliara.com/kundli/kundli-matching": {
       "body_words": 417,
-      "bytes": 16107,
+      "bytes": 16114,
       "canonical": "https://www.steliara.com/kundli/kundli-matching",
       "description_length": 150,
       "empty_i18n_nodes": 0,
@@ -368,7 +368,7 @@
     },
     "https://www.steliara.com/kundli/sade-sati-calculator": {
       "body_words": 581,
-      "bytes": 15757,
+      "bytes": 15764,
       "canonical": "https://www.steliara.com/kundli/sade-sati-calculator",
       "description_length": 142,
       "empty_i18n_nodes": 0,
@@ -382,7 +382,7 @@
     },
     "https://www.steliara.com/moon": {
       "body_words": 1757,
-      "bytes": 36053,
+      "bytes": 36060,
       "canonical": "https://www.steliara.com/moon",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -410,7 +410,7 @@
     },
     "https://www.steliara.com/moon/de": {
       "body_words": 1606,
-      "bytes": 37664,
+      "bytes": 37671,
       "canonical": "https://www.steliara.com/moon/de",
       "description_length": 155,
       "empty_i18n_nodes": 0,
@@ -662,7 +662,7 @@
     },
     "https://www.steliara.com/moon/es": {
       "body_words": 1738,
-      "bytes": 37061,
+      "bytes": 37068,
       "canonical": "https://www.steliara.com/moon/es",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -914,7 +914,7 @@
     },
     "https://www.steliara.com/moon/fr": {
       "body_words": 1812,
-      "bytes": 38133,
+      "bytes": 38140,
       "canonical": "https://www.steliara.com/moon/fr",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -1278,7 +1278,7 @@
     },
     "https://www.steliara.com/moon/it": {
       "body_words": 1688,
-      "bytes": 36832,
+      "bytes": 36839,
       "canonical": "https://www.steliara.com/moon/it",
       "description_length": 162,
       "empty_i18n_nodes": 0,
@@ -1642,7 +1642,7 @@
     },
     "https://www.steliara.com/moon/pl": {
       "body_words": 1461,
-      "bytes": 37400,
+      "bytes": 37407,
       "canonical": "https://www.steliara.com/moon/pl",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -1908,7 +1908,7 @@
     },
     "https://www.steliara.com/moon/pt": {
       "body_words": 1767,
-      "bytes": 37115,
+      "bytes": 37122,
       "canonical": "https://www.steliara.com/moon/pt",
       "description_length": 157,
       "empty_i18n_nodes": 0,
