@@ -192,19 +192,19 @@ function faq(page) {
 function weeklyExample(example) {
     const days = example.days.map((day) => `<li><span class="when">${esc(day.label)}</span> ${esc(day.text)}</li>`).join('');
     return `
-        <article class="example">
-          <p class="example-label">${esc(example.title)}</p>
+        <details class="example result-details">
+          <summary>${esc(example.title)}</summary>
           <p class="hint">${esc(example.note)}</p>
           <p>${esc(example.lead)}</p>
           <ul class="example-days">${days}</ul>
           <h3>${esc(example.practiceTitle)}</h3>
           <p>${esc(example.practice)}</p>
-        </article>`;
+        </details>`;
 }
 
 function upsell(ui, example) {
     return `
-      <section id="upsell" class="card upsell" hidden aria-labelledby="upsell-title">
+      <section id="upsell" tabindex="-1" class="card upsell" hidden aria-labelledby="upsell-title">
         <h2 id="upsell-title">${esc(ui.upsellTitle)}</h2>
         <p>${esc(ui.upsellText)}</p>${weeklyExample(example)}
         <p class="hint">${esc(ui.upsellFree)}</p>
@@ -293,7 +293,7 @@ function render(locale, slug, catalog) {
 
     const needsScript = tool !== 'hub' && tool !== 'thanks';
     const script = needsScript
-        ? `\n  <script type="application/json" id="kundli-i18n">${JSON.stringify(catalog.ui).replace(/</g, '\\u003c')}</script>\n  <script src="/js/${tool === 'report' ? 'kundli-report' : 'kundli-tool'}.js?v=${ASSET_VERSION}${tool === 'report' ? '' : '-events'}" defer></script>`
+        ? `\n  <script type="application/json" id="kundli-i18n">${JSON.stringify(catalog.ui).replace(/</g, '\\u003c')}</script>\n  <script src="/js/${tool === 'report' ? 'kundli-report' : 'kundli-tool'}.js?v=${ASSET_VERSION}${tool === 'report' ? '' : '-offer'}" defer></script>`
         : '';
     return `${head(locale, slug, catalog)}
 <body data-tool="${tool}" data-locale="${locale}">

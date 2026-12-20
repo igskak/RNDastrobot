@@ -111,6 +111,11 @@ test('the paid block appears only when the server enables it for this language',
     await tick();
     const doc = dom.window.document;
     assert.equal(doc.getElementById('upsell').hidden, false);
+    assert.ok(doc.querySelector('#result .headline + p a[href="#upsell"]'));
+    const sample = doc.querySelector('#upsell details.example');
+    assert.equal(sample.open, false);
+    assert.ok(sample.querySelector('summary').textContent.trim());
+    assert.equal(doc.getElementById('up-consent').checked, false);
     assert.match(doc.querySelector('[data-price="weekly"]').textContent, /\$3 a week/);
 });
 
