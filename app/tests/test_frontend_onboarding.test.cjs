@@ -218,3 +218,32 @@ test('settings import does not reactivate dismissed onboarding', async () => {
     assert.equal(state.import_offer, 'completed');
     assert.deepEqual(Array.from(state.completed_steps), []);
 });
+
+test('forecast follow-up waits for notes and opens only the active chart without sending its ID', () => {
+    const forecast = fs.readFileSync(path.join(__dirname, '../frontend/js/forecast-new.js'), 'utf8');
+    const code = forecast.slice(forecast.indexOf('function addFollowUpAction('),
+        forecast.indexOf('function ensureForecastOnboardingDock('));
+    const actions = [];
+    const window = { AstroAnalytics: { track: (...args) => actions.push(JSON.stringify(args)) } };
+    const state = { userId: 'private-id' };
+    const buttons = [];
+    const footer = { querySelector: () => buttons[0], prepend: button => buttons.push(button) };
+    const dock = { querySelector: () => footer };
+    const document = { createElement: () => ({ dataset: {}, addEventListener(event, fn) { this[event] = fn; } }) };
+    const add = vm.runInNewContext(code + '\naddFollowUpAction', { window, state, document, t: key => key });
+    add(dock);
+    assert.equal(buttons.length, 0);
+    window.chatWidget = {
+        noteInput: {}, notesTarget: () => ({ chartId: 'other' }),
+        setNotesSource: source => actions.push(source), openPanel: options => actions.push(options.view),
+    };
+    add(dock);
+    add(dock);
+    assert.equal(buttons.length, 1);
+    assert.equal(buttons[0].dataset.i18n, 'page.onboarding.dock.followUp');
+    buttons[0].click();
+    assert.deepEqual(actions, []);
+    window.chatWidget.notesTarget = () => ({ chartId: state.userId });
+    buttons[0].click();
+    assert.deepEqual(actions, ['astrologer', 'notes', '["follow_up_notes_opened",{"source":"forecast_dock"}]']);
+});

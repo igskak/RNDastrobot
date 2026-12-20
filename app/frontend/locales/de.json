@@ -259,6 +259,7 @@
         "later": "Dies ist später unter Einstellungen → Horoskope importieren möglich."
       },
       "dock": {
+        "followUp": "Frage für den nächsten Termin notieren",
         "title": "Erste Schritte",
         "collapse": "Einführung einklappen",
         "expand": "Einführung ausklappen",

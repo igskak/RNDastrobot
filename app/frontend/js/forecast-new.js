@@ -5207,6 +5207,10 @@
         document.addEventListener(window.AstroOnboarding.CHANGE_EVENT, (event) => {
             renderForecastOnboarding(event.detail);
         });
+        document.addEventListener('steliara:chat-ready', () => {
+            const dock = document.getElementById('onboardingDock');
+            if (dock) addFollowUpAction(dock);
+        });
         document.addEventListener('steliara:onboarding-forecast-ready', () => {
             const current = window.AstroOnboarding?.getState?.();
             if (!current?.eligible || current.completed_steps?.includes('forecast_ready')) return;
@@ -5250,6 +5254,25 @@
             syncWheelViewButtons();
         }
         renderForecastOnboarding(onboardingState);
+    }
+
+    function addFollowUpAction(dock) {
+        const chat = window.chatWidget;
+        const footer = dock.querySelector('.onboarding-dock-footer');
+        if (!footer || !chat?.noteInput || !state.userId || footer.querySelector('[data-follow-up]')) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'onboarding-secondary';
+        button.dataset.followUp = '';
+        button.dataset.i18n = 'page.onboarding.dock.followUp';
+        button.textContent = t('page.onboarding.dock.followUp');
+        button.addEventListener('click', () => {
+            if (String(chat.notesTarget()?.chartId) !== String(state.userId)) return;
+            chat.setNotesSource('astrologer');
+            chat.openPanel({ view: 'notes' });
+            window.AstroAnalytics?.track?.('follow_up_notes_opened', { source: 'forecast_dock' });
+        });
+        footer.prepend(button);
     }
 
     function ensureForecastOnboardingDock() {
@@ -5384,7 +5407,10 @@
 
     function showOnboardingCoachmark({ kind, titleKey, textKey, primaryKey, anchor, onPrimary }) {
         document.getElementById('onboardingCoachmark')?.remove();
-        document.getElementById('onboardingDock')?.classList.add('is-collapsed');
+        const dock = document.getElementById('onboardingDock');
+        const toggle = dock?.querySelector('.onboarding-dock-toggle');
+        const wasExpanded = dock && !dock.classList.contains('is-collapsed');
+        if (wasExpanded) toggle?.click();
         const card = document.createElement('aside');
         card.id = 'onboardingCoachmark';
         card.className = 'onboarding-coachmark';
@@ -5403,6 +5429,7 @@
         card.querySelector('.onboarding-coachmark-close')?.addEventListener('click', () => {
             window.AstroOnboarding?.trackLearning?.('onboarding_hint_skipped', { hint: kind });
             card.remove();
+            if (wasExpanded && dock.classList.contains('is-collapsed')) toggle?.click();
         });
         card.querySelector('[data-onboarding-dismiss]')?.addEventListener('click', () => {
             card.remove();
@@ -5445,6 +5472,7 @@
             return;
         }
         const dock = ensureForecastOnboardingDock();
+        addFollowUpAction(dock);
         const completed = new Set(onboardingState.completed_steps || []);
         dock.style.setProperty('--onboarding-progress', `${Math.round((completed.size / 3) * 100)}%`);
         dock.querySelectorAll('[data-step]').forEach((item) => {
