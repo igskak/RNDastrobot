@@ -951,6 +951,13 @@ function setTranslatedHeading(element, key) {
 }
 
 function renderUsers() {
+    const trialPlans = document.getElementById('trialPlansLink');
+    if (trialPlans) {
+        const showPlans = state.charts.length > 0 && currentAstrologer?.plan_code === 'trial'
+            && !currentAstrologer.billing?.subscription;
+        trialPlans.hidden = !showPlans;
+        trialPlans.classList.toggle('hidden', !showPlans);
+    }
     const filtered = filterUsers(state.users, state.searchTerm, state.activeTag, state.activeProfileId);
     const sorted = sortUsers(filtered, state.sortBy);
     state.filteredUsers = sorted;

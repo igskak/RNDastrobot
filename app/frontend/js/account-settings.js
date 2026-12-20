@@ -171,6 +171,17 @@
         if (billingStatus) {
             billingStatus.textContent = getBillingStatusLabel(me);
         }
+        const compare = document.getElementById('accountPlanCompareBtn');
+        if (compare) {
+            const available = ['trial', 'expired'].includes(planCode)
+                && !me?.billing?.subscription && !!window.AstroPlan?.showUpgradeModal;
+            compare.hidden = !available;
+            compare.classList.toggle('hidden', !available);
+            compare.onclick = available ? () => {
+                window.AstroPlan.showUpgradeModal({ reason: 'compare', astrologer: me });
+                window.AstroAnalytics?.track?.('plan_comparison_opened', { source: 'billing_settings' });
+            } : null;
+        }
         if (portalBtn) {
             const hasSubscription = !!me?.billing?.subscription;
             portalBtn.classList.toggle('hidden', !hasSubscription);
@@ -1687,7 +1698,8 @@
                 nextTab.focus();
             });
         });
-        setActiveSettingsTab(activeSettingsTab);
+        // Billing stays hidden until renderAccountPlan resolves the account's plan.
+        if (activeSettingsTab !== 'billing') setActiveSettingsTab(activeSettingsTab);
 
         // Dirty-state tracking: any control change re-evaluates the save bar.
         document.addEventListener('input', refreshDirtyState);

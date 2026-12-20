@@ -214,6 +214,8 @@ select:focus-visible,
 
 .clients-card-actions {
     grid-area: actions;
+    gap: 8px;
+    flex-wrap: wrap;
     display: flex;
     justify-content: flex-end;
     align-items: center;
