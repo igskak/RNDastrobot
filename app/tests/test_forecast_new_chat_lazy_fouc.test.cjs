@@ -13,10 +13,12 @@ test('forecast-new keeps lazy chat markup out of the first paint', () => {
     const html = read('frontend/forecast-new.html');
     const css = read('frontend/css/forecast-new.css');
 
+    const widget = html.match(/<section id="chatWidget"[^>]*data-chat-lazy[^>]*>([\s\S]*?)<\/section>/);
+    assert.ok(widget);
+    assert.match(widget[1], /id="chatNotesTab"/);
     for (const id of [
         'chatToggle',
         'chatVoiceCommand',
-        'chatNotesToggle',
         'chatVoiceMiniStatus',
         'chatWidget',
     ]) {

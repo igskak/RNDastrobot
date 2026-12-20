@@ -814,6 +814,7 @@
           "consultations": "Beratungen und der Beratungsverlauf sind in den Tarifen für die Beratungspraxis enthalten.",
           "assistant": "Der Horoskopassistent ist in den Tarifen für die Beratungspraxis enthalten.",
           "transcription": "Sprachsteuerung und Transkription sind im Pro-Tarif enthalten.",
+          "compare": "Monatliche Preise vor Steuern — Standard $24, Pro $39.",
           "trial_ended": "Ihre kostenlose Testphase ist beendet. Wählen Sie einen Tarif, um weiterhin Horoskope und Profile anzulegen sowie Gespräche und den Chat zu nutzen. Ihre gespeicherten Daten können Sie weiterhin ansehen."
         },
         "choosePlan": "Zu {plan} wechseln",

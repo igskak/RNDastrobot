@@ -202,8 +202,13 @@ test('Pricing CTAs and Terms anchors keep their navigation contracts while using
     const terms = read('terms.html');
 
     assert.match(pricing, /id="monthlyBtn" class="active ui-segmented__item"/);
-    assert.match(pricing, /href="login\.html"[^>]*page\.pricing\.plans\.practitioner\.cta/);
-    assert.match(pricing, /href="login\.html"[^>]*page\.pricing\.plans\.studio\.cta/);
+    for (const prefix of ['', 'de/', 'ru/', 'uk/']) {
+        const html = read(prefix + 'pricing.html');
+        for (const tier of ['practitioner', 'studio']) {
+            assert.ok(html.includes('href="/' + prefix + 'login.html?mode=register" data-i18n="page.pricing.plans.' + tier + '.cta"'));
+        }
+        assert.ok(html.includes('href="/' + prefix + 'login.html"'));
+    }
     assert.doesNotMatch(pricing, /linear-gradient/);
     for (const anchor of ['terms', 'privacy', 'refund', 'contact']) {
         assert.match(terms, new RegExp(`href="#${anchor}"`));

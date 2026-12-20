@@ -951,6 +951,14 @@ function setTranslatedHeading(element, key) {
 }
 
 function renderUsers() {
+    const trialPlans = document.getElementById('trialPlansLink');
+    if (trialPlans) {
+        const subscription = currentAstrologer?.billing?.subscription;
+        const showPlans = state.charts.length > 0 && currentAstrologer?.plan_code === 'trial'
+            && (!subscription || ['expired', 'canceled', 'cancelled'].includes(subscription.status));
+        trialPlans.hidden = !showPlans;
+        trialPlans.classList.toggle('hidden', !showPlans);
+    }
     const filtered = filterUsers(state.users, state.searchTerm, state.activeTag, state.activeProfileId);
     const sorted = sortUsers(filtered, state.sortBy);
     state.filteredUsers = sorted;
