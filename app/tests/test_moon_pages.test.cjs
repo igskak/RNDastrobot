@@ -64,6 +64,9 @@ test('calculator renders lunations as text and opens the signup', async () => {
     assert.equal(result.querySelector('img'), null);
     assert.equal(dom.window.__pwned, undefined);
     assert.equal(doc.getElementById('signup').hidden, false);
+    const link = doc.querySelector('#result h2 + p a[href="#signup"]');
+    assert.equal(link.textContent, JSON.parse(doc.querySelector('#moon-i18n').textContent).offerLink);
+    assert.equal(doc.getElementById('signup-consent').checked, false);
 });
 
 test('calculator asks for a date before calling the server', async () => {

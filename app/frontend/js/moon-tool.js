@@ -381,6 +381,7 @@
         post('/chart', payload).then(function (data) {
             result.textContent = '';
             result.appendChild(el('h2', { text: t('resultTitle') }));
+            result.appendChild(el('p', {}, el('a', { class: 'btn ghost', href: '#signup', text: ui.offerLink || t('signupTitle') })));
             data.lunations.forEach(function (lun) { result.appendChild(lunationNode(lun)); });
             if (data.lunations.length) result.appendChild(el('p', { class: 'note', text: data.lunations[0].frame_note }));
             result.hidden = false;

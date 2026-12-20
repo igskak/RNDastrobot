@@ -401,7 +401,7 @@ ${locale === 'en' ? `      <p><a href="#lunations-title">${esc(catalog.lunationP
             <noscript><p class="error">${esc(ui.noscript)}</p></noscript>
           </form>
           <section id="result" class="result" aria-live="polite" tabindex="-1" hidden></section>
-          <section id="signup" class="card signup" hidden aria-labelledby="signup-title">
+          <section id="signup" tabindex="-1" class="card signup" hidden aria-labelledby="signup-title">
             <h2 id="signup-title">${esc(ui.signupTitle)}</h2>
             <p>${esc(ui.signupText)}</p>
             <form id="signup-form" novalidate>
@@ -658,7 +658,7 @@ function render(locale, slug, catalogs, letters, lunations, links) {
   ${main}
   ${footer(catalog)}
   <script type="application/json" id="moon-i18n">${JSON.stringify(i18n(catalog)).replace(/</g, '\\u003c')}</script>
-  <script src="/js/${script}.js?v=${ASSET_VERSION}" defer></script>
+  <script src="/js/${script}.js?v=${ASSET_VERSION}${slug === 'index' ? '-letters' : ''}" defer></script>
 ${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}-signup" defer></script>\n` : ''}</body>
 </html>
 `;
