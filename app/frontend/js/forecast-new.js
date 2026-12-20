@@ -5264,6 +5264,7 @@
         button.type = 'button';
         button.className = 'onboarding-secondary';
         button.dataset.followUp = '';
+        button.dataset.i18n = 'page.onboarding.dock.followUp';
         button.textContent = t('page.onboarding.dock.followUp');
         button.addEventListener('click', () => {
             if (String(chat.notesTarget()?.chartId) !== String(state.userId)) return;
@@ -5406,7 +5407,10 @@
 
     function showOnboardingCoachmark({ kind, titleKey, textKey, primaryKey, anchor, onPrimary }) {
         document.getElementById('onboardingCoachmark')?.remove();
-        document.getElementById('onboardingDock')?.classList.add('is-collapsed');
+        const dock = document.getElementById('onboardingDock');
+        const toggle = dock?.querySelector('.onboarding-dock-toggle');
+        const wasExpanded = dock && !dock.classList.contains('is-collapsed');
+        if (wasExpanded) toggle?.click();
         const card = document.createElement('aside');
         card.id = 'onboardingCoachmark';
         card.className = 'onboarding-coachmark';
@@ -5425,6 +5429,7 @@
         card.querySelector('.onboarding-coachmark-close')?.addEventListener('click', () => {
             window.AstroOnboarding?.trackLearning?.('onboarding_hint_skipped', { hint: kind });
             card.remove();
+            if (wasExpanded && dock.classList.contains('is-collapsed')) toggle?.click();
         });
         card.querySelector('[data-onboarding-dismiss]')?.addEventListener('click', () => {
             card.remove();

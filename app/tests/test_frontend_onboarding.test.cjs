@@ -240,6 +240,7 @@ test('forecast follow-up waits for notes and opens only the active chart without
     add(dock);
     add(dock);
     assert.equal(buttons.length, 1);
+    assert.equal(buttons[0].dataset.i18n, 'page.onboarding.dock.followUp');
     buttons[0].click();
     assert.deepEqual(actions, []);
     window.chatWidget.notesTarget = () => ({ chartId: state.userId });
