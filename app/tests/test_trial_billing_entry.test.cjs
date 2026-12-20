@@ -27,6 +27,12 @@ test('billing gives trial users a plan choice without initiating a transaction',
         compare.onclick();
         assert.equal(choices.at(-1), 'compare');
     }
+    for (const status of ['expired', 'canceled', 'cancelled']) {
+        draw({ plan_code: 'expired', billing: { subscription: { status } } });
+        assert.equal(compare.hidden, false);
+        draw({ plan_code: 'pro', billing: { subscription: { status } } });
+        assert.equal(compare.hidden, true);
+    }
     for (const me of [{ plan_code: 'trial', billing: { subscription: {} } }, { plan_code: 'pro' }, { plan_code: 'standard' }]) {
         draw(me);
         assert.equal(compare.hidden, true);

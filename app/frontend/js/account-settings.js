@@ -173,8 +173,11 @@
         }
         const compare = document.getElementById('accountPlanCompareBtn');
         if (compare) {
+            // Effective paid plans already include canceled subscriptions with time remaining.
+            const subscription = me?.billing?.subscription;
+            const canSubscribe = !subscription || ['expired', 'canceled', 'cancelled'].includes(subscription.status);
             const available = ['trial', 'expired'].includes(planCode)
-                && !me?.billing?.subscription && !!window.AstroPlan?.showUpgradeModal;
+                && canSubscribe && !!window.AstroPlan?.showUpgradeModal;
             compare.hidden = !available;
             compare.classList.toggle('hidden', !available);
             compare.onclick = available ? () => {
