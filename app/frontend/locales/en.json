@@ -259,6 +259,7 @@
         "later": "You can do this later in Settings → Import charts."
       },
       "dock": {
+        "followUp": "Note a question for the next session",
         "title": "Getting started",
         "collapse": "Collapse introduction",
         "expand": "Expand introduction",

@@ -5207,6 +5207,10 @@
         document.addEventListener(window.AstroOnboarding.CHANGE_EVENT, (event) => {
             renderForecastOnboarding(event.detail);
         });
+        document.addEventListener('steliara:chat-ready', () => {
+            const dock = document.getElementById('onboardingDock');
+            if (dock) addFollowUpAction(dock);
+        });
         document.addEventListener('steliara:onboarding-forecast-ready', () => {
             const current = window.AstroOnboarding?.getState?.();
             if (!current?.eligible || current.completed_steps?.includes('forecast_ready')) return;
@@ -5250,6 +5254,24 @@
             syncWheelViewButtons();
         }
         renderForecastOnboarding(onboardingState);
+    }
+
+    function addFollowUpAction(dock) {
+        const chat = window.chatWidget;
+        const footer = dock.querySelector('.onboarding-dock-footer');
+        if (!footer || !chat?.noteInput || !state.userId || footer.querySelector('[data-follow-up]')) return;
+        const button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'onboarding-secondary';
+        button.dataset.followUp = '';
+        button.textContent = t('page.onboarding.dock.followUp');
+        button.addEventListener('click', () => {
+            if (String(chat.notesTarget()?.chartId) !== String(state.userId)) return;
+            chat.setNotesSource('astrologer');
+            chat.openPanel({ view: 'notes' });
+            window.AstroAnalytics?.track?.('follow_up_notes_opened', { source: 'forecast_dock' });
+        });
+        footer.prepend(button);
     }
 
     function ensureForecastOnboardingDock() {
@@ -5445,6 +5467,7 @@
             return;
         }
         const dock = ensureForecastOnboardingDock();
+        addFollowUpAction(dock);
         const completed = new Set(onboardingState.completed_steps || []);
         dock.style.setProperty('--onboarding-progress', `${Math.round((completed.size / 3) * 100)}%`);
         dock.querySelectorAll('[data-step]').forEach((item) => {

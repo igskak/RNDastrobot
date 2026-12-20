@@ -2047,6 +2047,7 @@ async function initChatWidget() {
         return;
     }
     window.chatWidget = new ChatWidget(astrologer);
+    document.dispatchEvent(new CustomEvent('steliara:chat-ready'));
     if (window.AstroOnboarding?.CHANGE_EVENT) {
         document.addEventListener(window.AstroOnboarding.CHANGE_EVENT, () => {
             if (window.chatWidget?.history?.length === 0 && !window.chatWidget?.isLoading) {
