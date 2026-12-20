@@ -352,7 +352,8 @@
             upsell.hidden = false;
             if (offerObserver) offerObserver.observe(upsell);
             if (!result.querySelector('a[href="#upsell"]')) {
-                result.appendChild(el('p', {}, el('a', { href: '#upsell', text: t('upsellTitle') })));
+                var link = el('a', { class: 'btn ghost', href: '#upsell', text: ui.offerLink || t('upsellTitle') });
+                result.querySelector('.headline').after(el('p', {}, link));
             }
         });
     }
