@@ -26,7 +26,7 @@
     }
   },
   "base": "https://www.steliara.com",
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "errors": 0,
   "findings": [],
   "pages": {
@@ -46,7 +46,7 @@
     },
     "https://www.steliara.com/answers/best-astrology-software-for-mac": {
       "body_words": 1302,
-      "bytes": 17703,
+      "bytes": 17747,
       "canonical": "https://www.steliara.com/answers/best-astrology-software-for-mac",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -60,7 +60,7 @@
     },
     "https://www.steliara.com/answers/best-astrology-software-for-professional-practice": {
       "body_words": 1552,
-      "bytes": 21060,
+      "bytes": 21109,
       "canonical": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
       "description_length": 153,
       "empty_i18n_nodes": 0,
@@ -130,7 +130,7 @@
     },
     "https://www.steliara.com/answers/what-software-do-professional-astrologers-use": {
       "body_words": 1405,
-      "bytes": 20691,
+      "bytes": 20741,
       "canonical": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
       "description_length": 153,
       "empty_i18n_nodes": 0,
@@ -157,12 +157,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/astrologer-workspace": {
-      "body_words": 570,
-      "bytes": 13895,
+      "body_words": 567,
+      "bytes": 13873,
       "canonical": "https://www.steliara.com/astrologer-workspace",
       "description_length": 163,
       "empty_i18n_nodes": 0,
-      "h1": "More than charts and a client list",
+      "h1": "A workspace for astrology consultations",
       "hreflang_count": 0,
       "jsonld_blocks": 3,
       "status": 200,
@@ -171,12 +171,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/astrology-practice-management": {
-      "body_words": 829,
-      "bytes": 17233,
+      "body_words": 830,
+      "bytes": 17250,
       "canonical": "https://www.steliara.com/astrology-practice-management",
       "description_length": 156,
       "empty_i18n_nodes": 0,
-      "h1": "Run your whole astrology practice in one place",
+      "h1": "Astrology practice management for returning clients",
       "hreflang_count": 0,
       "jsonld_blocks": 3,
       "status": 200,
@@ -185,12 +185,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/astroprocessor": {
-      "body_words": 2156,
-      "bytes": 45574,
+      "body_words": 2149,
+      "bytes": 45537,
       "canonical": "https://www.steliara.com/astroprocessor",
       "description_length": 145,
       "empty_i18n_nodes": 0,
-      "h1": "Астропроцессор: какой выбрать для практики",
+      "h1": "Астропроцессор для практикующего астролога",
       "hreflang_count": 2,
       "jsonld_blocks": 3,
       "status": 200,
@@ -199,12 +199,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/astroprocessor-uk": {
-      "body_words": 2136,
-      "bytes": 45185,
+      "body_words": 2131,
+      "bytes": 45176,
       "canonical": "https://www.steliara.com/astroprocessor-uk",
       "description_length": 144,
       "empty_i18n_nodes": 0,
-      "h1": "Астропроцесор: який вибрати для практики",
+      "h1": "Астропроцесор для астролога, який консультує",
       "hreflang_count": 2,
       "jsonld_blocks": 3,
       "status": 200,
@@ -213,8 +213,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/cloud-astrology-software": {
-      "body_words": 2322,
-      "bytes": 30541,
+      "body_words": 2403,
+      "bytes": 31253,
       "canonical": "https://www.steliara.com/cloud-astrology-software",
       "description_length": 135,
       "empty_i18n_nodes": 0,
@@ -284,7 +284,7 @@
     },
     "https://www.steliara.com/kundli/dasha-calculator": {
       "body_words": 601,
-      "bytes": 16152,
+      "bytes": 16214,
       "canonical": "https://www.steliara.com/kundli/dasha-calculator",
       "description_length": 148,
       "empty_i18n_nodes": 0,
@@ -312,7 +312,7 @@
     },
     "https://www.steliara.com/kundli/hi/dasha-calculator": {
       "body_words": 607,
-      "bytes": 26407,
+      "bytes": 26544,
       "canonical": "https://www.steliara.com/kundli/hi/dasha-calculator",
       "description_length": 138,
       "empty_i18n_nodes": 0,
@@ -326,7 +326,7 @@
     },
     "https://www.steliara.com/kundli/hi/kundli-matching": {
       "body_words": 456,
-      "bytes": 25299,
+      "bytes": 25417,
       "canonical": "https://www.steliara.com/kundli/hi/kundli-matching",
       "description_length": 130,
       "empty_i18n_nodes": 0,
@@ -340,7 +340,7 @@
     },
     "https://www.steliara.com/kundli/hi/sade-sati-calculator": {
       "body_words": 573,
-      "bytes": 25513,
+      "bytes": 25650,
       "canonical": "https://www.steliara.com/kundli/hi/sade-sati-calculator",
       "description_length": 140,
       "empty_i18n_nodes": 0,
@@ -354,7 +354,7 @@
     },
     "https://www.steliara.com/kundli/kundli-matching": {
       "body_words": 417,
-      "bytes": 16114,
+      "bytes": 16157,
       "canonical": "https://www.steliara.com/kundli/kundli-matching",
       "description_length": 150,
       "empty_i18n_nodes": 0,
@@ -368,7 +368,7 @@
     },
     "https://www.steliara.com/kundli/sade-sati-calculator": {
       "body_words": 581,
-      "bytes": 15764,
+      "bytes": 15826,
       "canonical": "https://www.steliara.com/kundli/sade-sati-calculator",
       "description_length": 142,
       "empty_i18n_nodes": 0,
@@ -382,7 +382,7 @@
     },
     "https://www.steliara.com/moon": {
       "body_words": 1757,
-      "bytes": 36060,
+      "bytes": 36127,
       "canonical": "https://www.steliara.com/moon",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -410,7 +410,7 @@
     },
     "https://www.steliara.com/moon/de": {
       "body_words": 1606,
-      "bytes": 37671,
+      "bytes": 37740,
       "canonical": "https://www.steliara.com/moon/de",
       "description_length": 155,
       "empty_i18n_nodes": 0,
@@ -536,7 +536,7 @@
     },
     "https://www.steliara.com/moon/de/planner": {
       "body_words": 638,
-      "bytes": 23382,
+      "bytes": 23429,
       "canonical": "https://www.steliara.com/moon/de/planner",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -662,7 +662,7 @@
     },
     "https://www.steliara.com/moon/es": {
       "body_words": 1738,
-      "bytes": 37068,
+      "bytes": 37149,
       "canonical": "https://www.steliara.com/moon/es",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -900,7 +900,7 @@
     },
     "https://www.steliara.com/moon/es/planner": {
       "body_words": 693,
-      "bytes": 23119,
+      "bytes": 23178,
       "canonical": "https://www.steliara.com/moon/es/planner",
       "description_length": 156,
       "empty_i18n_nodes": 0,
@@ -914,7 +914,7 @@
     },
     "https://www.steliara.com/moon/fr": {
       "body_words": 1812,
-      "bytes": 38140,
+      "bytes": 38227,
       "canonical": "https://www.steliara.com/moon/fr",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -1040,7 +1040,7 @@
     },
     "https://www.steliara.com/moon/fr/planner": {
       "body_words": 704,
-      "bytes": 23579,
+      "bytes": 23644,
       "canonical": "https://www.steliara.com/moon/fr/planner",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -1278,7 +1278,7 @@
     },
     "https://www.steliara.com/moon/it": {
       "body_words": 1688,
-      "bytes": 36839,
+      "bytes": 36919,
       "canonical": "https://www.steliara.com/moon/it",
       "description_length": 162,
       "empty_i18n_nodes": 0,
@@ -1516,7 +1516,7 @@
     },
     "https://www.steliara.com/moon/it/planner": {
       "body_words": 689,
-      "bytes": 23163,
+      "bytes": 23221,
       "canonical": "https://www.steliara.com/moon/it/planner",
       "description_length": 154,
       "empty_i18n_nodes": 0,
@@ -1642,7 +1642,7 @@
     },
     "https://www.steliara.com/moon/pl": {
       "body_words": 1461,
-      "bytes": 37407,
+      "bytes": 37491,
       "canonical": "https://www.steliara.com/moon/pl",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -1880,7 +1880,7 @@
     },
     "https://www.steliara.com/moon/pl/planner": {
       "body_words": 612,
-      "bytes": 23390,
+      "bytes": 23452,
       "canonical": "https://www.steliara.com/moon/pl/planner",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -1894,7 +1894,7 @@
     },
     "https://www.steliara.com/moon/planner": {
       "body_words": 705,
-      "bytes": 22739,
+      "bytes": 22784,
       "canonical": "https://www.steliara.com/moon/planner",
       "description_length": 147,
       "empty_i18n_nodes": 0,
@@ -1908,7 +1908,7 @@
     },
     "https://www.steliara.com/moon/pt": {
       "body_words": 1767,
-      "bytes": 37122,
+      "bytes": 37200,
       "canonical": "https://www.steliara.com/moon/pt",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -2146,7 +2146,7 @@
     },
     "https://www.steliara.com/moon/pt/planner": {
       "body_words": 704,
-      "bytes": 23327,
+      "bytes": 23383,
       "canonical": "https://www.steliara.com/moon/pt/planner",
       "description_length": 162,
       "empty_i18n_nodes": 0,
@@ -2173,12 +2173,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/record-astrology-consultations": {
-      "body_words": 1687,
-      "bytes": 25417,
+      "body_words": 1689,
+      "bytes": 25433,
       "canonical": "https://www.steliara.com/record-astrology-consultations",
       "description_length": 163,
       "empty_i18n_nodes": 0,
-      "h1": "Astrology software that records your consultations",
+      "h1": "Record astrology consultations with client consent",
       "hreflang_count": 0,
       "jsonld_blocks": 3,
       "status": 200,
@@ -2229,8 +2229,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/solar-fire-alternative": {
-      "body_words": 2386,
-      "bytes": 31110,
+      "body_words": 2388,
+      "bytes": 31121,
       "canonical": "https://www.steliara.com/solar-fire-alternative",
       "description_length": 162,
       "empty_i18n_nodes": 0,
@@ -2299,12 +2299,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/zet-online": {
-      "body_words": 1759,
-      "bytes": 38952,
+      "body_words": 1758,
+      "bytes": 38933,
       "canonical": "https://www.steliara.com/zet-online",
       "description_length": 161,
       "empty_i18n_nodes": 0,
-      "h1": "ZET онлайн: что это значит на практике",
+      "h1": "ZET онлайн и работа с картами в браузере",
       "hreflang_count": 2,
       "jsonld_blocks": 3,
       "status": 200,
@@ -2313,12 +2313,12 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/zet-online-uk": {
-      "body_words": 1742,
-      "bytes": 38803,
+      "body_words": 1740,
+      "bytes": 38780,
       "canonical": "https://www.steliara.com/zet-online-uk",
       "description_length": 151,
       "empty_i18n_nodes": 0,
-      "h1": "ZET онлайн: що це означає на практиці",
+      "h1": "ZET онлайн і робота з картами у браузері",
       "hreflang_count": 2,
       "jsonld_blocks": 3,
       "status": 200,
