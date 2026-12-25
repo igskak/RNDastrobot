@@ -913,3 +913,23 @@ test('first touch requires consent and excludes the Google authorization origin'
     assert.equal(saved.utm_source, 'school');
     assert.equal(load(oauth, 'granted', '', cookie), cookie);
 });
+
+test('signup reports the method once without exposing the dedupe key', () => {
+    const { JSDOM } = require('jsdom');
+    const dom = new JSDOM('<body><script></script></body>', {
+        url: 'https://example.test/login.html', runScripts: 'outside-only',
+    });
+    try {
+        const w = dom.window;
+        w.__RUNTIME_CONFIG__ = { posthogKey: 'test', ga4MeasurementId: 'G-TEST' };
+        w.localStorage.setItem('steliara_consent', 'granted');
+        w.posthog = { __SV: 1, init() {}, capture() {} };
+        w.eval(fs.readFileSync(path.join(__dirname, '../frontend/js/analytics.js'), 'utf8'));
+        const calls = [];
+        w.gtag = (...args) => calls.push(args);
+        for (let i = 0; i < 2; i++) w.AstroAnalytics.signup('email', {}, 'email:test@example.test');
+        assert.deepEqual(calls.map(args => args[1]), ['sign_up', 'trial_start']);
+        assert.equal(calls[0][2].method, 'email');
+        assert.ok(!JSON.stringify(calls).includes('test@example.test'));
+    } finally { dom.window.close(); }
+});

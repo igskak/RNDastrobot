@@ -158,6 +158,15 @@ def window(days: int) -> tuple:
     return (start, end, previous_start, previous_end)
 
 
+def page_groups(rows):
+    """Page-level metrics can count multiple URLs in one SERP. Keep property totals separate."""
+    groups = {"moon": [], "kundli": [], "answers": [], "other": []}
+    for row in rows:
+        prefix = urllib.parse.urlsplit(row["keys"][0]).path.strip("/").split("/")[0]
+        groups.get(prefix, groups["other"]).append(row)
+    return {key: totals(values) for key, values in groups.items()}
+
+
 def collect(token: str, site: str, days: int) -> dict:
     start, end, previous_start, previous_end = window(days)
 
@@ -177,6 +186,8 @@ def collect(token: str, site: str, days: int) -> dict:
     current_days = run(["date"], start, end, limit=1000)
     previous_days = run(["date"], previous_start, previous_end, limit=1000)
 
+    pages = run(["page"], start, end, limit=1000)
+    prior_pages = run(["page"], previous_start, previous_end, limit=1000)
     now, before = totals(current_days), totals(previous_days)
     return {
         "site": site,
@@ -184,6 +195,8 @@ def collect(token: str, site: str, days: int) -> dict:
         "previous_window": {"start": previous_start.isoformat(), "end": previous_end.isoformat()},
         "totals": now,
         "previous_totals": before,
+        "page_groups": page_groups(pages),
+        "previous_page_groups": page_groups(prior_pages),
         "delta": {
             key: round(now[key] - before[key], 4) for key in ("clicks", "impressions", "ctr", "position")
         },
@@ -197,7 +210,7 @@ def collect(token: str, site: str, days: int) -> dict:
         ],
         "top_pages": [
             {"page": row["keys"][0], **{k: row.get(k, 0) for k in ("clicks", "impressions", "position")}}
-            for row in run(["page"], start, end)
+            for row in pages
         ],
         "fresh": {
             "window": {"start": fresh_start.isoformat(), "end": fresh_end.isoformat()},
@@ -237,6 +250,13 @@ def render(report: dict) -> str:
             "reason before assuming it is a ranking problem.",
         ]
         return "\n".join(lines)
+
+    if report.get("page_groups"):
+        lines += ["", "Page groups (URL-level, current vs previous)"]
+        for name, group in report["page_groups"].items():
+            prior = report["previous_page_groups"][name]
+            lines.append(f"  {name}: {group['clicks']} vs {prior['clicks']} clicks, "
+                         f"{group['impressions']} vs {prior['impressions']} impressions")
 
     for label, key, rows in (("Top queries", "query", report["top_queries"]),
                              ("Top pages", "page", report["top_pages"])):

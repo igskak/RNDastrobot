@@ -419,6 +419,7 @@ ${locale === 'en' ? `      <p><a href="#lunations-title">${esc(catalog.lunationP
         <aside class="moon-rail">
 ${lunationTable(catalog, letters, lunations, links)}
 ${toolsCard(locale, catalog)}
+          <p class="card"><a class="workspace-link" href="/astrologer-workspace" hreflang="en">${esc(catalog.site.workspaceLink)}</a></p>
         </aside>
       </div>${copy(page)}${letterExample(catalog, letters, lunations)}${plans(catalog)}${linkCard(ui)}${faqSection(page)}
     </main>`;
@@ -659,7 +660,7 @@ function render(locale, slug, catalogs, letters, lunations, links) {
   ${footer(catalog)}
   <script type="application/json" id="moon-i18n">${JSON.stringify(i18n(catalog)).replace(/</g, '\\u003c')}</script>
   <script src="/js/${script}.js?v=${ASSET_VERSION}${slug === 'index' ? '-letters' : ''}" defer></script>
-${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}-signup" defer></script>\n` : ''}</body>
+${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}-signup-workspace" defer></script>\n` : ''}</body>
 </html>
 `;
 }
@@ -748,7 +749,7 @@ function dataJsonLd(catalog, range) {
     const page = catalog.data;
     return `    <script type="application/ld+json">${JSON.stringify({
         '@context': 'https://schema.org', '@type': 'Dataset', name: page.h1, description: page.description,
-        url: `${ORIGIN}/moon/data`, creator: { '@type': 'Organization', name: catalog.site.brand, url: ORIGIN },
+        url: `${ORIGIN}/moon/data`, license: `${ORIGIN}/moon/data#usage`, creator: { '@type': 'Organization', name: catalog.site.brand, url: ORIGIN },
         temporalCoverage: `${range.start}/${range.end}`, isAccessibleForFree: true, inLanguage: 'en',
         distribution: [
             { '@type': 'DataDownload', encodingFormat: 'text/csv', contentUrl: `${ORIGIN}/moon/lunations.csv` },
@@ -766,7 +767,7 @@ function renderData(catalogs, letters, lunations, range) {
             <tr><td><time datetime="${r.utc}">${r.utc.replace('T', ' ').replace('Z', '')}</time></td><td>${esc(letters.en.kinds[r.phase])}</td><td>${r.longitude.toFixed(4)}°</td><td>${esc(r.sign)} ${r.degree}°</td></tr>`).join('');
     const downloads = page.downloads.map((d) => `<li><a href="${d.href}" download>${esc(d.label)}</a><span>${esc(d.text)}</span></li>`).join('\n          ');
     const sections = page.sections.map((section) => `
-      <section class="copy">
+      <section class="copy"${section.id ? ` id="${esc(section.id)}"` : ''}>
         <h2>${esc(section.h2)}</h2>
         ${section.p.map((text) => `<p>${esc(text)}</p>`).join('\n        ')}
       </section>`).join('');

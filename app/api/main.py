@@ -625,6 +625,13 @@ _KUNDLI_ALTERNATES = {
 # Bumped by hand when the public marketing pages change in substance. AI engines
 # weight recency, and an undated URL loses to a dated one.
 _SITEMAP_LASTMOD = "2026-11-15"
+# Only mark pages whose visible content changed, not every dated lunation.
+_PAGE_LASTMOD = dict.fromkeys(_MOON_INDEX_PATHS | {
+    "/moon/data", "/astroprocessor-uk", "/zet-online", "/zet-online-uk",
+    "/cloud-astrology-software", "/solar-fire-alternative",
+    "/answers/best-astrology-software-for-windows",
+    "/answers/best-astrology-software-for-professional-practice",
+}, "2026-12-25")
 
 
 def _indexable_document_paths() -> frozenset:
@@ -717,7 +724,7 @@ async def sitemap_xml():
         for locale_path in locale_paths:
             entries.append(
                 f"<url><loc>{base}{locale_path}</loc>"
-                f"<lastmod>{_SITEMAP_LASTMOD}</lastmod>"
+                f"<lastmod>{_PAGE_LASTMOD.get(locale_path, _SITEMAP_LASTMOD)}</lastmod>"
                 f"<priority>{priority}</priority>"
                 f"{alternates}</url>"
             )

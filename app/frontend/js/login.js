@@ -1132,7 +1132,7 @@
                 }
                 await response.json().catch(() => ({}));
                 // Registration conversion (email path): PostHog user_signed_up +
-                // GA4 trial_start. The account isn't logged in yet, so this fires
+                // GA4 sign_up and legacy trial_start. The account isn't logged in yet, so this fires
                 // on the anonymous session that holds the ad attribution;
                 // identify() at first login merges it into the person. Deduped
                 // per-email so a re-submit can't double-count.

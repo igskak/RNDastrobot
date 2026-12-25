@@ -633,7 +633,7 @@
             return attributionEventProps();
         },
         // Fire the one-time registration conversion on BOTH sinks:
-        //   PostHog `user_signed_up`  +  GA4 `trial_start` (Google Ads import).
+        //   PostHog user_signed_up and GA4 sign_up. Keep the legacy Ads import separate.
         // Pass dedupeKey to guarantee at-most-once per browser for that key.
         signup: function (method, extraProps, dedupeKey) {
             if (dedupeKey && !markSignupFired(dedupeKey)) return;
@@ -647,6 +647,8 @@
             });
             if (GA4_ID && window.gtag) {
                 safe(function () {
+                    window.gtag('event', 'sign_up', { method: method });
+                    // Legacy Google Ads conversion: same registration, never sum these events.
                     window.gtag('event', 'trial_start', ga4SafeParams(payload));
                 });
             }
