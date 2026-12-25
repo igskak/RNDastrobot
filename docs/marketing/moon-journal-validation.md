@@ -100,7 +100,7 @@ exact, unique visitors cannot be counted by design. Crawlers and empty user agen
 | Event | Sent when | Properties |
 |---|---|---|
 | `moon.page_view` | a /moon page is opened (calculator, letter or lunation date page) | `locale`, `page` (index / letter / lunation), `referrer_host` (host only, or `direct`) |
-| `moon.workspace_click` | first click to the professional workspace per hub page load | `locale`, `page` |
+| `moon.credit_click` | first click on the Steliara footer credit per hub page load | `locale`, `page` |
 | `moon.chart_calculated` | someone presses "Show my moons" | `locale`, `frame` (rising / sun) |
 | `moon.signup_requested` | the confirmation email goes out | `locale`, `frame` |
 | `moon.confirmed` | the address is confirmed | `locale` |

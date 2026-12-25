@@ -626,12 +626,14 @@ _KUNDLI_ALTERNATES = {
 # weight recency, and an undated URL loses to a dated one.
 _SITEMAP_LASTMOD = "2026-11-15"
 # Only mark pages whose visible content changed, not every dated lunation.
-_PAGE_LASTMOD = dict.fromkeys(_MOON_INDEX_PATHS | {
+_PAGE_LASTMOD = dict.fromkeys({
     "/moon/data", "/astroprocessor-uk", "/zet-online", "/zet-online-uk",
     "/cloud-astrology-software", "/solar-fire-alternative",
     "/answers/best-astrology-software-for-windows",
     "/answers/best-astrology-software-for-professional-practice",
-}, "2026-12-25")
+} | {path for path in _MOON_LUNATION_GROUPS if path.startswith(("/moon/fr/", "/moon/it/", "/moon/de/"))},
+    "2026-12-25",
+)
 
 
 def _indexable_document_paths() -> frozenset:

@@ -419,7 +419,6 @@ ${locale === 'en' ? `      <p><a href="#lunations-title">${esc(catalog.lunationP
         <aside class="moon-rail">
 ${lunationTable(catalog, letters, lunations, links)}
 ${toolsCard(locale, catalog)}
-          <p class="card"><a class="workspace-link" href="/astrologer-workspace" hreflang="en">${esc(catalog.site.workspaceLink)}</a></p>
         </aside>
       </div>${copy(page)}${letterExample(catalog, letters, lunations)}${plans(catalog)}${linkCard(ui)}${faqSection(page)}
     </main>`;
@@ -660,7 +659,7 @@ function render(locale, slug, catalogs, letters, lunations, links) {
   ${footer(catalog)}
   <script type="application/json" id="moon-i18n">${JSON.stringify(i18n(catalog)).replace(/</g, '\\u003c')}</script>
   <script src="/js/${script}.js?v=${ASSET_VERSION}${slug === 'index' ? '-letters' : ''}" defer></script>
-${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}-signup-workspace" defer></script>\n` : ''}</body>
+${slug === 'index' ? `  <script src="/js/moon-seen.js?v=${ASSET_VERSION}-signup-credit" defer></script>\n` : ''}</body>
 </html>
 `;
 }

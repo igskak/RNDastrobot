@@ -9,7 +9,6 @@
   "brand": "Steliara",
   "skip": "Aller au contenu",
   "langLabel": "Langue",
-  "workspaceLink": "Tu fais des consultations ? Découvre l’espace de travail pour astrologues (en anglais)",
   "footerNote": "Steliara crée des logiciels pour les astrologues professionnels. Ces pages sur la Lune sont un outil gratuit pour tous.",
   "footerTerms": "Conditions et confidentialité"
  },
@@ -431,7 +430,7 @@
   ],
   "hookTitle": "La même Lune tombe dans une autre maison selon chaque thème",
   "hookText": "Le calendrier lunaire te montre dans quelle maison de ton thème tombe chaque nouvelle et pleine lune, et t'envoie trois questions le jour même. Gratuit, environ cinq minutes à chaque fois.",
-  "hookLink": "Ouvrir le calendrier lunaire"
+  "hookLink": "Voir les lunes dans mon thème natal"
  },
  "tools": {
   "title": "Emporte les dates avec toi",
