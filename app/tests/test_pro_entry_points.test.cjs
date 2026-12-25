@@ -30,3 +30,19 @@ for (const slug of ['astroprocessor', 'zet-online', 'solar-fire-alternative', 'z
         assert.equal(login.querySelectorAll('#practiceChoice [data-practice]').length, 2);
     });
 }
+
+test('Mac readers can reach import through either sign-in or role-based registration', () => {
+    const guide = 'answers/how-to-move-charts-between-astrology-programs';
+    const mac = page('answers/best-astrology-software-for-mac');
+    assert.ok(mac.querySelector(`.cta-band a[href="/${guide}"]`));
+    assert.ok(mac.querySelector('.cta-band a[href="/login.html?mode=register"]'));
+    const { parseAuthRoute, getPostAuthRedirect } = require('../frontend/js/login.js');
+    const doc = page(guide);
+    for (const selector of ['.header-actions .btn-link', '.nav-cta', '.cta-band .btn-primary']) {
+        const url = new URL(doc.querySelector(selector).getAttribute('href'), 'https://www.steliara.com');
+        assert.equal(url.pathname, '/login.html');
+        const route = parseAuthRoute(url.search);
+        assert.equal(route.mode, selector.endsWith('.btn-link') ? '' : 'register');
+        assert.equal(getPostAuthRedirect(route), '/account-settings.html?tab=import');
+    }
+});
