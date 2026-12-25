@@ -224,3 +224,23 @@ test('the usage signal waits for input and counts each Italian calendar or calcu
     assert.equal(beacons.length, 3, 'the subscription click is counted separately and once');
     assert.equal(await beacons[2].blob.text(), JSON.stringify({ event: 'calendar_click', page: 'lunation', locale: 'it' }));
 });
+
+test('the anonymous Steliara footer signal is deduplicated in all languages', () => {
+    for (const locale of ['', 'fr', 'de', 'it', 'pl', 'pt', 'es']) {
+        const file = path.join(pagesDir, locale, 'index.html');
+        const dom = new JSDOM(fs.readFileSync(file, 'utf8'), { runScripts: 'outside-only' });
+        try {
+            const w = dom.window;
+            const link = w.document.querySelector('.site-footer a[href="/"]');
+            assert.equal(link.getAttribute('href'), '/');
+            assert.equal(link.textContent, 'Steliara');
+            const calls = [];
+            w.navigator.sendBeacon = url => { calls.push(url); return true; };
+            w.eval(fs.readFileSync(path.join(appRoot, 'frontend/js/moon-seen.js'), 'utf8'));
+            link.addEventListener('click', e => e.preventDefault());
+            link.click();
+            link.click();
+            assert.deepEqual(calls, ['/api/v1/moon/seen']);
+        } finally { dom.window.close(); }
+    }
+});

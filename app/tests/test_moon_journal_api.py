@@ -506,11 +506,11 @@ def test_letters_and_links_are_counted(env, sent, events, db_factory, client):
 
 def test_moon_page_usage_is_counted_anonymously(client, events):
     browser = {"User-Agent": REAL_BROWSERS[0]}
-    for event, page in (("engaged", "lunation"), ("hook_click", "lunation"), ("calendar_click", "lunation"), ("engaged", "planner"), ("signup_seen", "index")):
+    for event, page in (("engaged", "lunation"), ("hook_click", "lunation"), ("calendar_click", "lunation"), ("engaged", "planner"), ("signup_seen", "index"), ("credit_click", "index")):
         assert client.post("/api/v1/moon/seen", json={"event": event, "page": page, "locale": "de"}, headers=browser).status_code == 204
     assert [(e["event"], e["properties"]["page"]) for e in events] == [
         ("moon.engaged", "lunation"), ("moon.hook_click", "lunation"),
-        ("moon.calendar_click", "lunation"), ("moon.engaged", "planner"), ("moon.signup_seen", "index"),
+        ("moon.calendar_click", "lunation"), ("moon.engaged", "planner"), ("moon.signup_seen", "index"), ("moon.credit_click", "index"),
     ]
     for event in events:
         props = event["properties"]

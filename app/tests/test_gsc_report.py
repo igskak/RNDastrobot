@@ -233,3 +233,10 @@ def test_fresh_data_is_shown_apart_from_the_settled_totals():
     assert "/astroprocessor" in output
     # The settled totals are untouched by the preliminary block.
     assert "158" in output
+
+
+def test_page_groups_keep_calendar_separate_from_product():
+    rows = [{"keys": ["https://www.steliara.com/" + path], "clicks": 1, "impressions": 5}
+            for path in ("moon", "moon/fr", "moonlight", "zet-online", "answers/windows", "kundli")]
+    groups = gsc_report.page_groups(rows)
+    assert {k: v["clicks"] for k, v in groups.items()} == {"moon": 2, "other": 2, "answers": 1, "kundli": 1}

@@ -52,6 +52,7 @@
     document.addEventListener('click', function (event) {
         var target = event.target;
         if (!target || !target.closest) return;
+        if (page === 'index' && target.closest('.site-footer a[href="/"]')) send('credit_click');
         if (target.closest('.hook-link')) send('hook_click');
         if (target.closest('.calendar-subscribe')) send('calendar_click');
     });

@@ -91,7 +91,7 @@ volume; IT, ES and BR are harder and are included because the page costs nothing
 
 ## PostHog dashboard (separate from the astrologer metrics)
 
-The moon pages run without cookies or a consent banner, so they send nothing from the browser.
+The moon pages run without cookies or a consent banner, and use no GA4 tag. After interaction, moon-seen.js sends only event type, page category and language.
 The server sends anonymous events to the same PostHog project as the app (`POSTHOG_PROJECT_API_KEY`,
 write-only token): every event gets a fresh random id, no person profile and no GeoIP, and carries
 only the language and a few non-identifying facts (never an email, birth data or answers). Counts are
@@ -100,6 +100,7 @@ exact, unique visitors cannot be counted by design. Crawlers and empty user agen
 | Event | Sent when | Properties |
 |---|---|---|
 | `moon.page_view` | a /moon page is opened (calculator, letter or lunation date page) | `locale`, `page` (index / letter / lunation), `referrer_host` (host only, or `direct`) |
+| `moon.credit_click` | first click on the Steliara footer credit per hub page load | `locale`, `page` |
 | `moon.chart_calculated` | someone presses "Show my moons" | `locale`, `frame` (rising / sun) |
 | `moon.signup_requested` | the confirmation email goes out | `locale`, `frame` |
 | `moon.confirmed` | the address is confirmed | `locale` |
