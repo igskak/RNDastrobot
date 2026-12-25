@@ -59,22 +59,22 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/answers/best-astrology-software-for-professional-practice": {
-      "body_words": 1552,
-      "bytes": 21109,
+      "body_words": 1605,
+      "bytes": 21476,
       "canonical": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
-      "description_length": 153,
+      "description_length": 154,
       "empty_i18n_nodes": 0,
       "h1": "What is the best astrology software for a professional practice?",
       "hreflang_count": 0,
       "jsonld_blocks": 2,
       "status": 200,
-      "title": "Best Astrology Software for a Professional Practice | Steliara",
-      "title_length": 62,
+      "title": "Best Astrology Software for Professional Astrologers | Steliara",
+      "title_length": 63,
       "x_robots_tag": ""
     },
     "https://www.steliara.com/answers/best-astrology-software-for-windows": {
-      "body_words": 1796,
-      "bytes": 21647,
+      "body_words": 1839,
+      "bytes": 21920,
       "canonical": "https://www.steliara.com/answers/best-astrology-software-for-windows",
       "description_length": 156,
       "empty_i18n_nodes": 0,
@@ -199,8 +199,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/astroprocessor-uk": {
-      "body_words": 2131,
-      "bytes": 45176,
+      "body_words": 2145,
+      "bytes": 45397,
       "canonical": "https://www.steliara.com/astroprocessor-uk",
       "description_length": 144,
       "empty_i18n_nodes": 0,
@@ -213,17 +213,17 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/cloud-astrology-software": {
-      "body_words": 2403,
-      "bytes": 31253,
+      "body_words": 2445,
+      "bytes": 31626,
       "canonical": "https://www.steliara.com/cloud-astrology-software",
-      "description_length": 135,
+      "description_length": 152,
       "empty_i18n_nodes": 0,
       "h1": "Cloud astrology software for client consultations",
       "hreflang_count": 0,
       "jsonld_blocks": 3,
       "status": 200,
-      "title": "Cloud Astrology Software for Astrologers | Steliara",
-      "title_length": 51,
+      "title": "Cloud Astrology Software for Charts and Client Notes | Steliara",
+      "title_length": 63,
       "x_robots_tag": ""
     },
     "https://www.steliara.com/de/": {
@@ -382,7 +382,7 @@
     },
     "https://www.steliara.com/moon": {
       "body_words": 1745,
-      "bytes": 35657,
+      "bytes": 35664,
       "canonical": "https://www.steliara.com/moon",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -396,7 +396,7 @@
     },
     "https://www.steliara.com/moon/data": {
       "body_words": 557,
-      "bytes": 11015,
+      "bytes": 11079,
       "canonical": "https://www.steliara.com/moon/data",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -410,7 +410,7 @@
     },
     "https://www.steliara.com/moon/de": {
       "body_words": 1595,
-      "bytes": 37263,
+      "bytes": 37270,
       "canonical": "https://www.steliara.com/moon/de",
       "description_length": 155,
       "empty_i18n_nodes": 0,
@@ -423,8 +423,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-4-juni-2027": {
-      "body_words": 479,
-      "bytes": 13012,
+      "body_words": 482,
+      "bytes": 13029,
       "canonical": "https://www.steliara.com/moon/de/neumond-4-juni-2027",
       "description_length": 133,
       "empty_i18n_nodes": 0,
@@ -437,8 +437,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-6-februar-2027": {
-      "body_words": 474,
-      "bytes": 13095,
+      "body_words": 477,
+      "bytes": 13112,
       "canonical": "https://www.steliara.com/moon/de/neumond-6-februar-2027",
       "description_length": 137,
       "empty_i18n_nodes": 0,
@@ -451,8 +451,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-6-mai-2027": {
-      "body_words": 478,
-      "bytes": 12938,
+      "body_words": 481,
+      "bytes": 12955,
       "canonical": "https://www.steliara.com/moon/de/neumond-6-mai-2027",
       "description_length": 128,
       "empty_i18n_nodes": 0,
@@ -465,8 +465,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-7-april-2027": {
-      "body_words": 483,
-      "bytes": 13015,
+      "body_words": 486,
+      "bytes": 13032,
       "canonical": "https://www.steliara.com/moon/de/neumond-7-april-2027",
       "description_length": 131,
       "empty_i18n_nodes": 0,
@@ -479,8 +479,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-7-januar-2027": {
-      "body_words": 477,
-      "bytes": 13091,
+      "body_words": 480,
+      "bytes": 13108,
       "canonical": "https://www.steliara.com/moon/de/neumond-7-januar-2027",
       "description_length": 135,
       "empty_i18n_nodes": 0,
@@ -493,8 +493,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-8-marz-2027": {
-      "body_words": 479,
-      "bytes": 12996,
+      "body_words": 482,
+      "bytes": 13013,
       "canonical": "https://www.steliara.com/moon/de/neumond-8-marz-2027",
       "description_length": 130,
       "empty_i18n_nodes": 0,
@@ -507,8 +507,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-9-dezember-2026": {
-      "body_words": 478,
-      "bytes": 13136,
+      "body_words": 481,
+      "bytes": 13153,
       "canonical": "https://www.steliara.com/moon/de/neumond-9-dezember-2026",
       "description_length": 135,
       "empty_i18n_nodes": 0,
@@ -521,8 +521,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/neumond-9-november-2026": {
-      "body_words": 477,
-      "bytes": 12914,
+      "body_words": 480,
+      "bytes": 12931,
       "canonical": "https://www.steliara.com/moon/de/neumond-9-november-2026",
       "description_length": 136,
       "empty_i18n_nodes": 0,
@@ -549,8 +549,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-19-juni-2027": {
-      "body_words": 485,
-      "bytes": 12867,
+      "body_words": 488,
+      "bytes": 12884,
       "canonical": "https://www.steliara.com/moon/de/vollmond-19-juni-2027",
       "description_length": 133,
       "empty_i18n_nodes": 0,
@@ -563,8 +563,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-20-mai-2027": {
-      "body_words": 491,
-      "bytes": 13057,
+      "body_words": 494,
+      "bytes": 13074,
       "canonical": "https://www.steliara.com/moon/de/vollmond-20-mai-2027",
       "description_length": 133,
       "empty_i18n_nodes": 0,
@@ -577,8 +577,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-21-april-2027": {
-      "body_words": 491,
-      "bytes": 13113,
+      "body_words": 494,
+      "bytes": 13130,
       "canonical": "https://www.steliara.com/moon/de/vollmond-21-april-2027",
       "description_length": 134,
       "empty_i18n_nodes": 0,
@@ -591,8 +591,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-21-februar-2027": {
-      "body_words": 496,
-      "bytes": 13225,
+      "body_words": 499,
+      "bytes": 13242,
       "canonical": "https://www.steliara.com/moon/de/vollmond-21-februar-2027",
       "description_length": 136,
       "empty_i18n_nodes": 0,
@@ -605,8 +605,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-22-januar-2027": {
-      "body_words": 489,
-      "bytes": 13137,
+      "body_words": 492,
+      "bytes": 13154,
       "canonical": "https://www.steliara.com/moon/de/vollmond-22-januar-2027",
       "description_length": 131,
       "empty_i18n_nodes": 0,
@@ -619,8 +619,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-22-marz-2027": {
-      "body_words": 489,
-      "bytes": 13080,
+      "body_words": 492,
+      "bytes": 13097,
       "canonical": "https://www.steliara.com/moon/de/vollmond-22-marz-2027",
       "description_length": 130,
       "empty_i18n_nodes": 0,
@@ -633,8 +633,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-24-dezember-2026": {
-      "body_words": 488,
-      "bytes": 13174,
+      "body_words": 491,
+      "bytes": 13191,
       "canonical": "https://www.steliara.com/moon/de/vollmond-24-dezember-2026",
       "description_length": 134,
       "empty_i18n_nodes": 0,
@@ -647,8 +647,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/de/vollmond-24-november-2026": {
-      "body_words": 497,
-      "bytes": 13279,
+      "body_words": 500,
+      "bytes": 13296,
       "canonical": "https://www.steliara.com/moon/de/vollmond-24-november-2026",
       "description_length": 138,
       "empty_i18n_nodes": 0,
@@ -662,7 +662,7 @@
     },
     "https://www.steliara.com/moon/es": {
       "body_words": 1726,
-      "bytes": 36644,
+      "bytes": 36651,
       "canonical": "https://www.steliara.com/moon/es",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -914,7 +914,7 @@
     },
     "https://www.steliara.com/moon/fr": {
       "body_words": 1801,
-      "bytes": 37742,
+      "bytes": 37749,
       "canonical": "https://www.steliara.com/moon/fr",
       "description_length": 159,
       "empty_i18n_nodes": 0,
@@ -927,8 +927,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-4-juin-2027": {
-      "body_words": 536,
-      "bytes": 13259,
+      "body_words": 539,
+      "bytes": 13267,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-4-juin-2027",
       "description_length": 146,
       "empty_i18n_nodes": 0,
@@ -941,8 +941,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-6-fevrier-2027": {
-      "body_words": 538,
-      "bytes": 13349,
+      "body_words": 541,
+      "bytes": 13357,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-6-fevrier-2027",
       "description_length": 149,
       "empty_i18n_nodes": 0,
@@ -955,8 +955,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-6-mai-2027": {
-      "body_words": 545,
-      "bytes": 13218,
+      "body_words": 548,
+      "bytes": 13226,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-6-mai-2027",
       "description_length": 145,
       "empty_i18n_nodes": 0,
@@ -969,8 +969,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-7-avril-2027": {
-      "body_words": 540,
-      "bytes": 13265,
+      "body_words": 543,
+      "bytes": 13273,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-7-avril-2027",
       "description_length": 146,
       "empty_i18n_nodes": 0,
@@ -983,8 +983,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-7-janvier-2027": {
-      "body_words": 547,
-      "bytes": 13388,
+      "body_words": 550,
+      "bytes": 13396,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-7-janvier-2027",
       "description_length": 152,
       "empty_i18n_nodes": 0,
@@ -997,8 +997,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-8-mars-2027": {
-      "body_words": 545,
-      "bytes": 13268,
+      "body_words": 548,
+      "bytes": 13276,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-8-mars-2027",
       "description_length": 147,
       "empty_i18n_nodes": 0,
@@ -1011,8 +1011,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026": {
-      "body_words": 541,
-      "bytes": 13424,
+      "body_words": 544,
+      "bytes": 13432,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026",
       "description_length": 153,
       "empty_i18n_nodes": 0,
@@ -1025,8 +1025,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/nouvelle-lune-9-novembre-2026": {
-      "body_words": 541,
-      "bytes": 13187,
+      "body_words": 544,
+      "bytes": 13195,
       "canonical": "https://www.steliara.com/moon/fr/nouvelle-lune-9-novembre-2026",
       "description_length": 151,
       "empty_i18n_nodes": 0,
@@ -1053,8 +1053,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-19-juin-2027": {
-      "body_words": 554,
-      "bytes": 13154,
+      "body_words": 557,
+      "bytes": 13162,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-19-juin-2027",
       "description_length": 148,
       "empty_i18n_nodes": 0,
@@ -1067,8 +1067,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-20-mai-2027": {
-      "body_words": 562,
-      "bytes": 13370,
+      "body_words": 565,
+      "bytes": 13378,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-20-mai-2027",
       "description_length": 145,
       "empty_i18n_nodes": 0,
@@ -1081,8 +1081,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-21-avril-2027": {
-      "body_words": 562,
-      "bytes": 13426,
+      "body_words": 565,
+      "bytes": 13434,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-21-avril-2027",
       "description_length": 146,
       "empty_i18n_nodes": 0,
@@ -1095,8 +1095,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-21-fevrier-2027": {
-      "body_words": 561,
-      "bytes": 13476,
+      "body_words": 564,
+      "bytes": 13484,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-21-fevrier-2027",
       "description_length": 146,
       "empty_i18n_nodes": 0,
@@ -1109,8 +1109,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-22-janvier-2027": {
-      "body_words": 566,
-      "bytes": 13456,
+      "body_words": 569,
+      "bytes": 13464,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-22-janvier-2027",
       "description_length": 144,
       "empty_i18n_nodes": 0,
@@ -1123,8 +1123,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-22-mars-2027": {
-      "body_words": 559,
-      "bytes": 13348,
+      "body_words": 562,
+      "bytes": 13356,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-22-mars-2027",
       "description_length": 144,
       "empty_i18n_nodes": 0,
@@ -1137,8 +1137,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-24-decembre-2026": {
-      "body_words": 557,
-      "bytes": 13465,
+      "body_words": 560,
+      "bytes": 13473,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-24-decembre-2026",
       "description_length": 147,
       "empty_i18n_nodes": 0,
@@ -1151,8 +1151,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/fr/pleine-lune-24-novembre-2026": {
-      "body_words": 557,
-      "bytes": 13511,
+      "body_words": 560,
+      "bytes": 13519,
       "canonical": "https://www.steliara.com/moon/fr/pleine-lune-24-novembre-2026",
       "description_length": 148,
       "empty_i18n_nodes": 0,
@@ -1278,7 +1278,7 @@
     },
     "https://www.steliara.com/moon/it": {
       "body_words": 1677,
-      "bytes": 36441,
+      "bytes": 36448,
       "canonical": "https://www.steliara.com/moon/it",
       "description_length": 162,
       "empty_i18n_nodes": 0,
@@ -1291,8 +1291,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-4-giugno-2027": {
-      "body_words": 513,
-      "bytes": 12947,
+      "body_words": 516,
+      "bytes": 12956,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-4-giugno-2027",
       "description_length": 134,
       "empty_i18n_nodes": 0,
@@ -1305,8 +1305,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-6-febbraio-2027": {
-      "body_words": 512,
-      "bytes": 13005,
+      "body_words": 515,
+      "bytes": 13014,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-6-febbraio-2027",
       "description_length": 137,
       "empty_i18n_nodes": 0,
@@ -1319,8 +1319,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-6-maggio-2027": {
-      "body_words": 522,
-      "bytes": 12901,
+      "body_words": 525,
+      "bytes": 12910,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-6-maggio-2027",
       "description_length": 131,
       "empty_i18n_nodes": 0,
@@ -1333,8 +1333,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-7-aprile-2027": {
-      "body_words": 518,
-      "bytes": 12938,
+      "body_words": 521,
+      "bytes": 12947,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-7-aprile-2027",
       "description_length": 133,
       "empty_i18n_nodes": 0,
@@ -1347,8 +1347,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-7-gennaio-2027": {
-      "body_words": 521,
-      "bytes": 13048,
+      "body_words": 524,
+      "bytes": 13057,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-7-gennaio-2027",
       "description_length": 138,
       "empty_i18n_nodes": 0,
@@ -1361,8 +1361,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-8-marzo-2027": {
-      "body_words": 521,
-      "bytes": 12925,
+      "body_words": 524,
+      "bytes": 12934,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-8-marzo-2027",
       "description_length": 131,
       "empty_i18n_nodes": 0,
@@ -1375,8 +1375,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-9-dicembre-2026": {
-      "body_words": 528,
-      "bytes": 13282,
+      "body_words": 531,
+      "bytes": 13291,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-9-dicembre-2026",
       "description_length": 139,
       "empty_i18n_nodes": 0,
@@ -1389,8 +1389,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-nuova-9-novembre-2026": {
-      "body_words": 515,
-      "bytes": 12835,
+      "body_words": 518,
+      "bytes": 12844,
       "canonical": "https://www.steliara.com/moon/it/luna-nuova-9-novembre-2026",
       "description_length": 138,
       "empty_i18n_nodes": 0,
@@ -1403,8 +1403,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-19-giugno-2027": {
-      "body_words": 528,
-      "bytes": 12851,
+      "body_words": 531,
+      "bytes": 12860,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-19-giugno-2027",
       "description_length": 138,
       "empty_i18n_nodes": 0,
@@ -1417,8 +1417,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-20-maggio-2027": {
-      "body_words": 535,
-      "bytes": 13078,
+      "body_words": 538,
+      "bytes": 13087,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-20-maggio-2027",
       "description_length": 137,
       "empty_i18n_nodes": 0,
@@ -1431,8 +1431,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-21-aprile-2027": {
-      "body_words": 535,
-      "bytes": 13098,
+      "body_words": 538,
+      "bytes": 13107,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-21-aprile-2027",
       "description_length": 136,
       "empty_i18n_nodes": 0,
@@ -1445,8 +1445,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-21-febbraio-2027": {
-      "body_words": 537,
-      "bytes": 13155,
+      "body_words": 540,
+      "bytes": 13164,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-21-febbraio-2027",
       "description_length": 136,
       "empty_i18n_nodes": 0,
@@ -1459,8 +1459,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-22-gennaio-2027": {
-      "body_words": 539,
-      "bytes": 13114,
+      "body_words": 542,
+      "bytes": 13123,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-22-gennaio-2027",
       "description_length": 133,
       "empty_i18n_nodes": 0,
@@ -1473,8 +1473,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-22-marzo-2027": {
-      "body_words": 528,
-      "bytes": 13027,
+      "body_words": 531,
+      "bytes": 13036,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-22-marzo-2027",
       "description_length": 134,
       "empty_i18n_nodes": 0,
@@ -1487,8 +1487,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026": {
-      "body_words": 542,
-      "bytes": 13320,
+      "body_words": 545,
+      "bytes": 13329,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026",
       "description_length": 135,
       "empty_i18n_nodes": 0,
@@ -1501,8 +1501,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/moon/it/luna-piena-24-novembre-2026": {
-      "body_words": 533,
-      "bytes": 13163,
+      "body_words": 536,
+      "bytes": 13172,
       "canonical": "https://www.steliara.com/moon/it/luna-piena-24-novembre-2026",
       "description_length": 136,
       "empty_i18n_nodes": 0,
@@ -1642,7 +1642,7 @@
     },
     "https://www.steliara.com/moon/pl": {
       "body_words": 1451,
-      "bytes": 37007,
+      "bytes": 37014,
       "canonical": "https://www.steliara.com/moon/pl",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -1908,7 +1908,7 @@
     },
     "https://www.steliara.com/moon/pt": {
       "body_words": 1755,
-      "bytes": 36709,
+      "bytes": 36716,
       "canonical": "https://www.steliara.com/moon/pt",
       "description_length": 157,
       "empty_i18n_nodes": 0,
@@ -2229,17 +2229,17 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/solar-fire-alternative": {
-      "body_words": 2388,
-      "bytes": 31121,
+      "body_words": 2419,
+      "bytes": 31361,
       "canonical": "https://www.steliara.com/solar-fire-alternative",
-      "description_length": 162,
+      "description_length": 154,
       "empty_i18n_nodes": 0,
       "h1": "A Solar Fire alternative that runs in any browser",
       "hreflang_count": 0,
       "jsonld_blocks": 3,
       "status": 200,
-      "title": "Solar Fire Alternative for Mac and Windows | Steliara",
-      "title_length": 53,
+      "title": "Solar Fire Alternative for Mac and Windows — .SFcht Import",
+      "title_length": 58,
       "x_robots_tag": ""
     },
     "https://www.steliara.com/terms.html": {
@@ -2299,8 +2299,8 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/zet-online": {
-      "body_words": 1758,
-      "bytes": 38933,
+      "body_words": 1785,
+      "bytes": 39355,
       "canonical": "https://www.steliara.com/zet-online",
       "description_length": 161,
       "empty_i18n_nodes": 0,
@@ -2313,17 +2313,17 @@
       "x_robots_tag": ""
     },
     "https://www.steliara.com/zet-online-uk": {
-      "body_words": 1740,
-      "bytes": 38780,
+      "body_words": 1775,
+      "bytes": 39168,
       "canonical": "https://www.steliara.com/zet-online-uk",
-      "description_length": 151,
+      "description_length": 130,
       "empty_i18n_nodes": 0,
       "h1": "ZET онлайн і робота з картами у браузері",
       "hreflang_count": 2,
       "jsonld_blocks": 3,
       "status": 200,
-      "title": "ZET онлайн: браузерний астропроцесор | Steliara",
-      "title_length": 47,
+      "title": "ZET онлайн українською — як перенести карти .zbs | Steliara",
+      "title_length": 59,
       "x_robots_tag": ""
     }
   },
