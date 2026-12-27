@@ -1,0 +1,1418 @@
+{
+  "by_day": [
+    {
+      "clicks": 3,
+      "date": "2026-11-27",
+      "impressions": 168,
+      "position": 15.083333333333334
+    },
+    {
+      "clicks": 5,
+      "date": "2026-11-28",
+      "impressions": 180,
+      "position": 12.272222222222222
+    },
+    {
+      "clicks": 0,
+      "date": "2026-11-29",
+      "impressions": 224,
+      "position": 11.482142857142858
+    },
+    {
+      "clicks": 1,
+      "date": "2026-11-30",
+      "impressions": 223,
+      "position": 9.52914798206278
+    },
+    {
+      "clicks": 3,
+      "date": "2026-12-01",
+      "impressions": 174,
+      "position": 11.189655172413794
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-02",
+      "impressions": 251,
+      "position": 16.482071713147413
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-03",
+      "impressions": 249,
+      "position": 16.164658634538153
+    },
+    {
+      "clicks": 5,
+      "date": "2026-12-04",
+      "impressions": 195,
+      "position": 13.056410256410256
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-05",
+      "impressions": 211,
+      "position": 10.981042654028435
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-06",
+      "impressions": 261,
+      "position": 12.505747126436782
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-07",
+      "impressions": 328,
+      "position": 10.326219512195122
+    },
+    {
+      "clicks": 9,
+      "date": "2026-12-08",
+      "impressions": 537,
+      "position": 11.232774674115456
+    },
+    {
+      "clicks": 7,
+      "date": "2026-12-09",
+      "impressions": 569,
+      "position": 10.978910369068542
+    },
+    {
+      "clicks": 5,
+      "date": "2026-12-10",
+      "impressions": 283,
+      "position": 10.448763250883392
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-11",
+      "impressions": 171,
+      "position": 12.456140350877194
+    },
+    {
+      "clicks": 3,
+      "date": "2026-12-12",
+      "impressions": 180,
+      "position": 15.866666666666667
+    },
+    {
+      "clicks": 2,
+      "date": "2026-12-13",
+      "impressions": 210,
+      "position": 15.142857142857142
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-14",
+      "impressions": 192,
+      "position": 14.458333333333334
+    },
+    {
+      "clicks": 9,
+      "date": "2026-12-15",
+      "impressions": 267,
+      "position": 11.812734082397004
+    },
+    {
+      "clicks": 6,
+      "date": "2026-12-16",
+      "impressions": 237,
+      "position": 9.662447257383967
+    },
+    {
+      "clicks": 6,
+      "date": "2026-12-17",
+      "impressions": 197,
+      "position": 7.7969543147208125
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-18",
+      "impressions": 181,
+      "position": 13.508287292817679
+    },
+    {
+      "clicks": 3,
+      "date": "2026-12-19",
+      "impressions": 218,
+      "position": 13.472477064220184
+    },
+    {
+      "clicks": 3,
+      "date": "2026-12-20",
+      "impressions": 257,
+      "position": 12.190661478599221
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-21",
+      "impressions": 277,
+      "position": 13.4043321299639
+    },
+    {
+      "clicks": 6,
+      "date": "2026-12-22",
+      "impressions": 367,
+      "position": 13.316076294277929
+    },
+    {
+      "clicks": 7,
+      "date": "2026-12-23",
+      "impressions": 519,
+      "position": 11.531791907514451
+    },
+    {
+      "clicks": 4,
+      "date": "2026-12-24",
+      "impressions": 577,
+      "position": 13.15424610051993
+    }
+  ],
+  "delta": {
+    "clicks": 54,
+    "ctr": -0.0028,
+    "impressions": 4264,
+    "position": -4.03
+  },
+  "fresh": {
+    "by_day": [
+      {
+        "clicks": 4,
+        "date": "2026-12-21",
+        "impressions": 277,
+        "position": 13.4043321299639
+      },
+      {
+        "clicks": 6,
+        "date": "2026-12-22",
+        "impressions": 367,
+        "position": 13.316076294277929
+      },
+      {
+        "clicks": 7,
+        "date": "2026-12-23",
+        "impressions": 519,
+        "position": 11.531791907514451
+      },
+      {
+        "clicks": 4,
+        "date": "2026-12-24",
+        "impressions": 577,
+        "position": 13.15424610051993
+      },
+      {
+        "clicks": 1,
+        "date": "2026-12-25",
+        "impressions": 190,
+        "position": 13.842105263157896
+      },
+      {
+        "clicks": 1,
+        "date": "2026-12-26",
+        "impressions": 153,
+        "position": 16.104575163398692
+      },
+      {
+        "clicks": 0,
+        "date": "2026-12-27",
+        "impressions": 3,
+        "position": 25
+      }
+    ],
+    "top_pages": [
+      {
+        "clicks": 6,
+        "impressions": 828,
+        "page": "https://www.steliara.com/moon/fr/pleine-lune-24-decembre-2026",
+        "position": 9.704106280193237
+      },
+      {
+        "clicks": 3,
+        "impressions": 42,
+        "page": "https://www.steliara.com/moon/de/vollmond-24-dezember-2026",
+        "position": 8.928571428571429
+      },
+      {
+        "clicks": 3,
+        "impressions": 151,
+        "page": "https://www.steliara.com/moon/pl/pelnia-24-grudnia-2026",
+        "position": 8.801324503311259
+      },
+      {
+        "clicks": 2,
+        "impressions": 44,
+        "page": "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026",
+        "position": 23.886363636363637
+      },
+      {
+        "clicks": 2,
+        "impressions": 17,
+        "page": "https://www.steliara.com/solar-fire-alternative",
+        "position": 15.294117647058824
+      },
+      {
+        "clicks": 1,
+        "impressions": 20,
+        "page": "https://www.steliara.com/astroprocessor",
+        "position": 10.8
+      },
+      {
+        "clicks": 1,
+        "impressions": 13,
+        "page": "https://www.steliara.com/moon/de/vollmond-22-januar-2027",
+        "position": 6.923076923076923
+      },
+      {
+        "clicks": 1,
+        "impressions": 237,
+        "page": "https://www.steliara.com/moon/es/luna-llena-24-de-diciembre-de-2026",
+        "position": 8.721518987341772
+      },
+      {
+        "clicks": 1,
+        "impressions": 31,
+        "page": "https://www.steliara.com/moon/es/luna-nueva-7-de-enero-de-2027",
+        "position": 6.387096774193548
+      },
+      {
+        "clicks": 1,
+        "impressions": 87,
+        "page": "https://www.steliara.com/moon/full-moon-december-23-2026",
+        "position": 10.758620689655173
+      },
+      {
+        "clicks": 1,
+        "impressions": 45,
+        "page": "https://www.steliara.com/moon/it/luna-nuova-7-gennaio-2027",
+        "position": 4.4
+      },
+      {
+        "clicks": 1,
+        "impressions": 79,
+        "page": "https://www.steliara.com/moon/new-moon-january-7-2027",
+        "position": 7.860759493670886
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "page": "https://steliara.com/",
+        "position": 1
+      },
+      {
+        "clicks": 0,
+        "impressions": 8,
+        "page": "https://www.steliara.com/",
+        "position": 5.125
+      },
+      {
+        "clicks": 0,
+        "impressions": 15,
+        "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
+        "position": 35.733333333333334
+      },
+      {
+        "clicks": 0,
+        "impressions": 5,
+        "page": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
+        "position": 47.6
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "page": "https://www.steliara.com/answers/how-astrology-consultation-recordings-are-stored",
+        "position": 11
+      },
+      {
+        "clicks": 0,
+        "impressions": 3,
+        "page": "https://www.steliara.com/answers/how-to-move-charts-between-astrology-programs",
+        "position": 7.666666666666667
+      },
+      {
+        "clicks": 0,
+        "impressions": 9,
+        "page": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
+        "position": 8.11111111111111
+      },
+      {
+        "clicks": 0,
+        "impressions": 2,
+        "page": "https://www.steliara.com/astro-gold-alternative",
+        "position": 8.5
+      },
+      {
+        "clicks": 0,
+        "impressions": 3,
+        "page": "https://www.steliara.com/astroprocessor-uk",
+        "position": 4
+      },
+      {
+        "clicks": 0,
+        "impressions": 29,
+        "page": "https://www.steliara.com/cloud-astrology-software",
+        "position": 41.206896551724135
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "page": "https://www.steliara.com/de/",
+        "position": 7
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "page": "https://www.steliara.com/de/pricing.html",
+        "position": 1
+      },
+      {
+        "clicks": 0,
+        "impressions": 1,
+        "page": "https://www.steliara.com/kundli/dasha-calculator",
+        "position": 87
+      }
+    ],
+    "window": {
+      "end": "2026-12-27",
+      "start": "2026-12-21"
+    }
+  },
+  "page_groups": {
+    "answers": {
+      "clicks": 9,
+      "ctr": 0.0245,
+      "impressions": 367,
+      "position": 12.72
+    },
+    "kundli": {
+      "clicks": 0,
+      "ctr": 0.0,
+      "impressions": 37,
+      "position": 40.24
+    },
+    "moon": {
+      "clicks": 79,
+      "ctr": 0.0124,
+      "impressions": 6354,
+      "position": 11.72
+    },
+    "other": {
+      "clicks": 27,
+      "ctr": 0.0263,
+      "impressions": 1027,
+      "position": 14.78
+    }
+  },
+  "previous_page_groups": {
+    "answers": {
+      "clicks": 2,
+      "ctr": 0.0089,
+      "impressions": 224,
+      "position": 10.58
+    },
+    "kundli": {
+      "clicks": 2,
+      "ctr": 0.0267,
+      "impressions": 75,
+      "position": 41.25
+    },
+    "moon": {
+      "clicks": 31,
+      "ctr": 0.0135,
+      "impressions": 2291,
+      "position": 17.27
+    },
+    "other": {
+      "clicks": 26,
+      "ctr": 0.0288,
+      "impressions": 902,
+      "position": 13.01
+    }
+  },
+  "previous_totals": {
+    "clicks": 61,
+    "ctr": 0.0177,
+    "impressions": 3439,
+    "position": 16.35
+  },
+  "previous_window": {
+    "end": "2026-11-26",
+    "start": "2026-10-30"
+  },
+  "site": "sc-domain:steliara.com",
+  "top_pages": [
+    {
+      "clicks": 27,
+      "impressions": 1196,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-24-decembre-2026",
+      "position": 9.231605351170568
+    },
+    {
+      "clicks": 8,
+      "impressions": 274,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-9-dicembre-2026",
+      "position": 7.989051094890511
+    },
+    {
+      "clicks": 8,
+      "impressions": 268,
+      "page": "https://www.steliara.com/moon/it/luna-piena-24-dicembre-2026",
+      "position": 12.458955223880597
+    },
+    {
+      "clicks": 7,
+      "impressions": 60,
+      "page": "https://www.steliara.com/",
+      "position": 10.35
+    },
+    {
+      "clicks": 6,
+      "impressions": 372,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-9-decembre-2026",
+      "position": 10.204301075268818
+    },
+    {
+      "clicks": 5,
+      "impressions": 119,
+      "page": "https://www.steliara.com/moon/de/vollmond-24-dezember-2026",
+      "position": 7.352941176470588
+    },
+    {
+      "clicks": 5,
+      "impressions": 77,
+      "page": "https://www.steliara.com/zet-online",
+      "position": 8.181818181818182
+    },
+    {
+      "clicks": 4,
+      "impressions": 206,
+      "page": "https://www.steliara.com/moon/new-moon-december-8-2026",
+      "position": 10.995145631067961
+    },
+    {
+      "clicks": 4,
+      "impressions": 318,
+      "page": "https://www.steliara.com/moon/pl/pelnia-24-grudnia-2026",
+      "position": 8.70754716981132
+    },
+    {
+      "clicks": 4,
+      "impressions": 176,
+      "page": "https://www.steliara.com/solar-fire-alternative",
+      "position": 10.227272727272727
+    },
+    {
+      "clicks": 3,
+      "impressions": 135,
+      "page": "https://www.steliara.com/answers/best-astrology-software-for-professional-practice",
+      "position": 11.437037037037037
+    },
+    {
+      "clicks": 3,
+      "impressions": 33,
+      "page": "https://www.steliara.com/answers/what-software-do-professional-astrologers-use",
+      "position": 7.303030303030303
+    },
+    {
+      "clicks": 3,
+      "impressions": 204,
+      "page": "https://www.steliara.com/cloud-astrology-software",
+      "position": 31.475490196078432
+    },
+    {
+      "clicks": 2,
+      "impressions": 145,
+      "page": "https://www.steliara.com/answers/best-astrology-software-for-mac",
+      "position": 16.227586206896554
+    },
+    {
+      "clicks": 2,
+      "impressions": 131,
+      "page": "https://www.steliara.com/astroprocessor",
+      "position": 9.572519083969466
+    },
+    {
+      "clicks": 2,
+      "impressions": 60,
+      "page": "https://www.steliara.com/moon/de",
+      "position": 43.53333333333333
+    },
+    {
+      "clicks": 2,
+      "impressions": 48,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-7-janvier-2027",
+      "position": 10.270833333333334
+    },
+    {
+      "clicks": 2,
+      "impressions": 91,
+      "page": "https://www.steliara.com/moon/pl/now-9-grudnia-2026",
+      "position": 10.12087912087912
+    },
+    {
+      "clicks": 2,
+      "impressions": 68,
+      "page": "https://www.steliara.com/record-astrology-consultations",
+      "position": 14.323529411764707
+    },
+    {
+      "clicks": 1,
+      "impressions": 48,
+      "page": "https://www.steliara.com/answers/how-to-move-charts-between-astrology-programs",
+      "position": 9.229166666666666
+    },
+    {
+      "clicks": 1,
+      "impressions": 38,
+      "page": "https://www.steliara.com/astrologer-workspace",
+      "position": 8.631578947368421
+    },
+    {
+      "clicks": 1,
+      "impressions": 11,
+      "page": "https://www.steliara.com/astroprocessor-uk",
+      "position": 5.454545454545454
+    },
+    {
+      "clicks": 1,
+      "impressions": 246,
+      "page": "https://www.steliara.com/moon/de/neumond-9-dezember-2026",
+      "position": 11.378048780487806
+    },
+    {
+      "clicks": 1,
+      "impressions": 31,
+      "page": "https://www.steliara.com/moon/de/vollmond-22-januar-2027",
+      "position": 6.774193548387097
+    },
+    {
+      "clicks": 1,
+      "impressions": 277,
+      "page": "https://www.steliara.com/moon/es/luna-llena-24-de-diciembre-de-2026",
+      "position": 7.945848375451264
+    },
+    {
+      "clicks": 1,
+      "impressions": 29,
+      "page": "https://www.steliara.com/moon/es/luna-nueva-6-de-febrero-de-2027",
+      "position": 7.517241379310345
+    },
+    {
+      "clicks": 1,
+      "impressions": 100,
+      "page": "https://www.steliara.com/moon/es/luna-nueva-9-de-diciembre-de-2026",
+      "position": 11.4
+    },
+    {
+      "clicks": 1,
+      "impressions": 42,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-21-fevrier-2027",
+      "position": 8.928571428571429
+    },
+    {
+      "clicks": 1,
+      "impressions": 9,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-22-janvier-2027",
+      "position": 7.222222222222222
+    },
+    {
+      "clicks": 1,
+      "impressions": 161,
+      "page": "https://www.steliara.com/moon/full-moon-december-23-2026",
+      "position": 11.490683229813664
+    },
+    {
+      "clicks": 1,
+      "impressions": 58,
+      "page": "https://www.steliara.com/moon/full-moon-january-22-2027",
+      "position": 8.655172413793103
+    },
+    {
+      "clicks": 1,
+      "impressions": 56,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-7-gennaio-2027",
+      "position": 6.357142857142857
+    },
+    {
+      "clicks": 1,
+      "impressions": 122,
+      "page": "https://www.steliara.com/moon/new-moon-january-7-2027",
+      "position": 7.409836065573771
+    },
+    {
+      "clicks": 1,
+      "impressions": 90,
+      "page": "https://www.steliara.com/pricing.html",
+      "position": 11.11111111111111
+    },
+    {
+      "clicks": 1,
+      "impressions": 33,
+      "page": "https://www.steliara.com/ru/",
+      "position": 6.787878787878788
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://steliara.com/",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "page": "https://www.steliara.com/answers/how-astrologers-keep-client-notes",
+      "position": 16.6
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/answers/how-astrology-consultation-recordings-are-stored",
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "impressions": 71,
+      "page": "https://www.steliara.com/astro-gold-alternative",
+      "position": 7.732394366197183
+    },
+    {
+      "clicks": 0,
+      "impressions": 43,
+      "page": "https://www.steliara.com/astrology-practice-management",
+      "position": 25.46511627906977
+    },
+    {
+      "clicks": 0,
+      "impressions": 12,
+      "page": "https://www.steliara.com/de/",
+      "position": 7.25
+    },
+    {
+      "clicks": 0,
+      "impressions": 9,
+      "page": "https://www.steliara.com/de/pricing.html",
+      "position": 12.777777777777779
+    },
+    {
+      "clicks": 0,
+      "impressions": 29,
+      "page": "https://www.steliara.com/kundli/dasha-calculator",
+      "position": 45
+    },
+    {
+      "clicks": 0,
+      "impressions": 8,
+      "page": "https://www.steliara.com/kundli/hi/dasha-calculator",
+      "position": 23
+    },
+    {
+      "clicks": 0,
+      "impressions": 1269,
+      "page": "https://www.steliara.com/moon",
+      "position": 17.876280535855003
+    },
+    {
+      "clicks": 0,
+      "impressions": 80,
+      "page": "https://www.steliara.com/moon/data",
+      "position": 16.5625
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/de/neumond-4-juni-2027",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "page": "https://www.steliara.com/moon/de/neumond-6-februar-2027",
+      "position": 9.8
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/de/neumond-6-mai-2027",
+      "position": 8
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/de/neumond-7-april-2027",
+      "position": 3
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/de/neumond-7-januar-2027",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "impressions": 7,
+      "page": "https://www.steliara.com/moon/de/neumond-8-marz-2027",
+      "position": 6.857142857142857
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "page": "https://www.steliara.com/moon/de/neumond-9-november-2026",
+      "position": 28.2
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
+      "page": "https://www.steliara.com/moon/de/planner",
+      "position": 9.8
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/de/vollmond-19-juni-2027",
+      "position": 9.75
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "page": "https://www.steliara.com/moon/de/vollmond-20-mai-2027",
+      "position": 8.5
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/de/vollmond-21-april-2027",
+      "position": 4.5
+    },
+    {
+      "clicks": 0,
+      "impressions": 7,
+      "page": "https://www.steliara.com/moon/de/vollmond-21-februar-2027",
+      "position": 4.714285714285714
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "page": "https://www.steliara.com/moon/de/vollmond-22-marz-2027",
+      "position": 9.4
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/de/vollmond-24-november-2026",
+      "position": 8
+    },
+    {
+      "clicks": 0,
+      "impressions": 12,
+      "page": "https://www.steliara.com/moon/es",
+      "position": 7.916666666666667
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "page": "https://www.steliara.com/moon/es/luna-llena-19-de-junio-de-2027",
+      "position": 7.866666666666666
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/es/luna-llena-20-de-mayo-de-2027",
+      "position": 4.75
+    },
+    {
+      "clicks": 0,
+      "impressions": 22,
+      "page": "https://www.steliara.com/moon/es/luna-llena-21-de-abril-de-2027",
+      "position": 11.818181818181818
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/es/luna-llena-21-de-febrero-de-2027",
+      "position": 1
+    },
+    {
+      "clicks": 0,
+      "impressions": 26,
+      "page": "https://www.steliara.com/moon/es/luna-llena-22-de-enero-de-2027",
+      "position": 8.26923076923077
+    },
+    {
+      "clicks": 0,
+      "impressions": 7,
+      "page": "https://www.steliara.com/moon/es/luna-llena-24-de-noviembre-de-2026",
+      "position": 19.714285714285715
+    },
+    {
+      "clicks": 0,
+      "impressions": 44,
+      "page": "https://www.steliara.com/moon/es/luna-nueva-7-de-enero-de-2027",
+      "position": 5.931818181818182
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
+      "page": "https://www.steliara.com/moon/es/luna-nueva-8-de-marzo-de-2027",
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "impressions": 13,
+      "page": "https://www.steliara.com/moon/es/planner",
+      "position": 8.461538461538462
+    },
+    {
+      "clicks": 0,
+      "impressions": 6,
+      "page": "https://www.steliara.com/moon/fr",
+      "position": 8
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-4-juin-2027",
+      "position": 2
+    },
+    {
+      "clicks": 0,
+      "impressions": 11,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-6-fevrier-2027",
+      "position": 6.454545454545454
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-6-mai-2027",
+      "position": 10
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-7-avril-2027",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "impressions": 42,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-8-mars-2027",
+      "position": 12.619047619047619
+    },
+    {
+      "clicks": 0,
+      "impressions": 12,
+      "page": "https://www.steliara.com/moon/fr/nouvelle-lune-9-novembre-2026",
+      "position": 49.75
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/fr/planner",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-19-juin-2027",
+      "position": 4.75
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-20-mai-2027",
+      "position": 7.333333333333333
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-21-avril-2027",
+      "position": 4.2
+    },
+    {
+      "clicks": 0,
+      "impressions": 18,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-22-mars-2027",
+      "position": 12
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/fr/pleine-lune-24-novembre-2026",
+      "position": 22
+    },
+    {
+      "clicks": 0,
+      "impressions": 8,
+      "page": "https://www.steliara.com/moon/full-moon-april-20-2027",
+      "position": 7.625
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "page": "https://www.steliara.com/moon/full-moon-february-20-2027",
+      "position": 7.266666666666667
+    },
+    {
+      "clicks": 0,
+      "impressions": 15,
+      "page": "https://www.steliara.com/moon/full-moon-june-18-2027",
+      "position": 5.6
+    },
+    {
+      "clicks": 0,
+      "impressions": 14,
+      "page": "https://www.steliara.com/moon/full-moon-march-22-2027",
+      "position": 7.428571428571429
+    },
+    {
+      "clicks": 0,
+      "impressions": 26,
+      "page": "https://www.steliara.com/moon/full-moon-may-20-2027",
+      "position": 14.384615384615385
+    },
+    {
+      "clicks": 0,
+      "impressions": 17,
+      "page": "https://www.steliara.com/moon/full-moon-november-24-2026",
+      "position": 12.823529411764707
+    },
+    {
+      "clicks": 0,
+      "impressions": 20,
+      "page": "https://www.steliara.com/moon/it",
+      "position": 8.85
+    },
+    {
+      "clicks": 0,
+      "impressions": 36,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-4-giugno-2027",
+      "position": 9.722222222222221
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-6-febbraio-2027",
+      "position": 10.333333333333334
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-6-maggio-2027",
+      "position": 33.666666666666664
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-7-aprile-2027",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "impressions": 53,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-8-marzo-2027",
+      "position": 11.566037735849056
+    },
+    {
+      "clicks": 0,
+      "impressions": 14,
+      "page": "https://www.steliara.com/moon/it/luna-nuova-9-novembre-2026",
+      "position": 27.928571428571427
+    },
+    {
+      "clicks": 0,
+      "impressions": 9,
+      "page": "https://www.steliara.com/moon/it/luna-piena-19-giugno-2027",
+      "position": 6.888888888888889
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
+      "page": "https://www.steliara.com/moon/it/luna-piena-20-maggio-2027",
+      "position": 21.6
+    },
+    {
+      "clicks": 0,
+      "impressions": 14,
+      "page": "https://www.steliara.com/moon/it/luna-piena-21-aprile-2027",
+      "position": 13.571428571428571
+    },
+    {
+      "clicks": 0,
+      "impressions": 19,
+      "page": "https://www.steliara.com/moon/it/luna-piena-21-febbraio-2027",
+      "position": 6.578947368421052
+    },
+    {
+      "clicks": 0,
+      "impressions": 17,
+      "page": "https://www.steliara.com/moon/it/luna-piena-22-gennaio-2027",
+      "position": 8.764705882352942
+    },
+    {
+      "clicks": 0,
+      "impressions": 11,
+      "page": "https://www.steliara.com/moon/it/luna-piena-22-marzo-2027",
+      "position": 5.818181818181818
+    },
+    {
+      "clicks": 0,
+      "impressions": 14,
+      "page": "https://www.steliara.com/moon/it/luna-piena-24-novembre-2026",
+      "position": 36.214285714285715
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "page": "https://www.steliara.com/moon/lunations.csv",
+      "position": 6.5
+    },
+    {
+      "clicks": 0,
+      "impressions": 11,
+      "page": "https://www.steliara.com/moon/new-moon-april-6-2027",
+      "position": 6
+    },
+    {
+      "clicks": 0,
+      "impressions": 30,
+      "page": "https://www.steliara.com/moon/new-moon-february-6-2027",
+      "position": 8.966666666666667
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/new-moon-june-4-2027",
+      "position": 6.5
+    },
+    {
+      "clicks": 0,
+      "impressions": 18,
+      "page": "https://www.steliara.com/moon/new-moon-march-8-2027",
+      "position": 7.444444444444445
+    },
+    {
+      "clicks": 0,
+      "impressions": 7,
+      "page": "https://www.steliara.com/moon/new-moon-may-6-2027",
+      "position": 5.142857142857143
+    },
+    {
+      "clicks": 0,
+      "impressions": 8,
+      "page": "https://www.steliara.com/moon/new-moon-november-9-2026",
+      "position": 8.125
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pl",
+      "position": 6.333333333333333
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/pl/now-6-lutego-2027",
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "impressions": 14,
+      "page": "https://www.steliara.com/moon/pl/now-7-stycznia-2027",
+      "position": 5.785714285714286
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pl/now-8-marca-2027",
+      "position": 5.333333333333333
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/pl/now-9-listopada-2026",
+      "position": 9
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pl/pelnia-19-czerwca-2027",
+      "position": 9
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pl/pelnia-20-maja-2027",
+      "position": 4
+    },
+    {
+      "clicks": 0,
+      "impressions": 10,
+      "page": "https://www.steliara.com/moon/pl/pelnia-22-stycznia-2027",
+      "position": 6.6
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pl/pelnia-24-listopada-2026",
+      "position": 14.666666666666666
+    },
+    {
+      "clicks": 0,
+      "impressions": 5,
+      "page": "https://www.steliara.com/moon/pt",
+      "position": 7.2
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-18-de-junho-de-2027",
+      "position": 15
+    },
+    {
+      "clicks": 0,
+      "impressions": 8,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-20-de-abril-de-2027",
+      "position": 6.75
+    },
+    {
+      "clicks": 0,
+      "impressions": 28,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-20-de-fevereiro-de-2027",
+      "position": 8.714285714285715
+    },
+    {
+      "clicks": 0,
+      "impressions": 18,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-20-de-maio-de-2027",
+      "position": 7.555555555555555
+    },
+    {
+      "clicks": 0,
+      "impressions": 4,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-22-de-janeiro-de-2027",
+      "position": 7.75
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-22-de-marco-de-2027",
+      "position": 3.3333333333333335
+    },
+    {
+      "clicks": 0,
+      "impressions": 43,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-23-de-dezembro-de-2026",
+      "position": 9.906976744186046
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "page": "https://www.steliara.com/moon/pt/lua-cheia-24-de-novembro-de-2026",
+      "position": 4.5
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "page": "https://www.steliara.com/moon/pt/lua-nova-6-de-abril-de-2027",
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pt/lua-nova-6-de-fevereiro-de-2027",
+      "position": 3.3333333333333335
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pt/lua-nova-6-de-maio-de-2027",
+      "position": 5
+    },
+    {
+      "clicks": 0,
+      "impressions": 17,
+      "page": "https://www.steliara.com/moon/pt/lua-nova-7-de-janeiro-de-2027",
+      "position": 4.705882352941177
+    },
+    {
+      "clicks": 0,
+      "impressions": 13,
+      "page": "https://www.steliara.com/moon/pt/lua-nova-8-de-dezembro-de-2026",
+      "position": 10.615384615384615
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/moon/pt/lua-nova-8-de-marco-de-2027",
+      "position": 1.6666666666666665
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "page": "https://www.steliara.com/ru/pricing.html",
+      "position": 5
+    }
+  ],
+  "top_queries": [
+    {
+      "clicks": 2,
+      "impressions": 6,
+      "position": 17.333333333333332,
+      "query": "solar fire x"
+    },
+    {
+      "clicks": 2,
+      "impressions": 12,
+      "position": 4.333333333333334,
+      "query": "zet астропроцессор онлайн"
+    },
+    {
+      "clicks": 1,
+      "impressions": 3,
+      "position": 16.333333333333336,
+      "query": "la lune du 24 décembre 2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 10,
+      "position": 11.8,
+      "query": "luna nuova 9 dicembre 2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 3,
+      "position": 27.666666666666668,
+      "query": "nouvelle lune du 9 décembre 2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 10,
+      "position": 12.4,
+      "query": "pelnia 24 grudnia 2026"
+    },
+    {
+      "clicks": 1,
+      "impressions": 6,
+      "position": 7,
+      "query": "stephilara"
+    },
+    {
+      "clicks": 1,
+      "impressions": 1,
+      "position": 1,
+      "query": "what does studio means"
+    },
+    {
+      "clicks": 1,
+      "impressions": 3,
+      "position": 21.666666666666668,
+      "query": "астропроцессор"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 3,
+      "query": "1 and 2"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "query": "12/23/26 full moon"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 11,
+      "query": "22 mars 2027"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 9,
+      "query": "23 december full moon"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10.333333333333334,
+      "query": "24 décembre 2026 pleine lune"
+    },
+    {
+      "clicks": 0,
+      "impressions": 3,
+      "position": 10.333333333333334,
+      "query": "24 décembre lune"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 10,
+      "query": "24 grudnia pelnia ksiezyca"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 29,
+      "query": "24 novembre luna piena"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 6,
+      "query": "2hen is the next full moon"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 18,
+      "query": "9. dezember 2026"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 51,
+      "query": "aktueller vollmond"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 4,
+      "query": "android"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 97,
+      "query": "aralık dolunay ne zaman"
+    },
+    {
+      "clicks": 0,
+      "impressions": 2,
+      "position": 11.5,
+      "query": "astro gold"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 34,
+      "query": "astro processor"
+    },
+    {
+      "clicks": 0,
+      "impressions": 1,
+      "position": 7,
+      "query": "astrologer studio"
+    }
+  ],
+  "totals": {
+    "clicks": 115,
+    "ctr": 0.0149,
+    "impressions": 7703,
+    "position": 12.32
+  },
+  "window": {
+    "days": 28,
+    "end": "2026-12-24",
+    "start": "2026-11-27"
+  }
+}
