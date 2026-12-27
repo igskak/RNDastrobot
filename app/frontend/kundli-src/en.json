@@ -134,6 +134,7 @@
     "placeSearching": "Searching places...",
     "placeNone": "No place found. Choose a time zone below instead.",
     "timezone": "Time zone",
+    "checkTimezone": "Check the time zone for the birthplace, then calculate again.",
     "timezoneFromPlace": "Set from the place you chose.",
     "first": "First person (traditionally the groom)",
     "second": "Second person (traditionally the bride)",

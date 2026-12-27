@@ -181,3 +181,42 @@ test('matching page asks for two people and posts both', async () => {
     assert.equal(body.bride.time, null);
     assert.match(doc.getElementById('result').textContent, /27 out of 36/);
 });
+
+for (const scenario of ['resolved', 'manual', 'failed']) {
+    test('Kundli waits for a selected birthplace before calculating: ' + scenario, async () => {
+        let resolveZone;
+        const posts = [];
+        const dom = makeDom('dasha-calculator.html', (url, init) => {
+            if (url.includes('/autocomplete?')) return json(200, { results: [{ source_id: 'test', display_name: 'Kathmandu' }] });
+            if (url.includes('/timezone?')) return new Promise(resolve => { resolveZone = resolve; });
+            if (url.endsWith('/dasha')) posts.push(JSON.parse(init.body).birth);
+            return url.endsWith('/config') ? json(200, { paid_enabled: false }) : json(200, dashaResponse);
+        });
+        try {
+            const doc = dom.window.document;
+            const place = doc.getElementById('p1-place');
+            const zone = doc.getElementById('p1-tz');
+            place.value = 'Kathmandu';
+            place.dispatchEvent(new dom.window.Event('input'));
+            await new Promise(resolve => setTimeout(resolve, 300));
+            doc.querySelector('#p1-places [role=option]').dispatchEvent(new dom.window.MouseEvent('mousedown'));
+            fill(dom);
+            assert.equal(posts.length, 0);
+            if (scenario === 'manual') {
+                zone.selectedIndex = 1;
+                zone.dispatchEvent(new dom.window.Event('change'));
+            }
+            const original = zone.value;
+            resolveZone(scenario === 'failed' ? json(503, {}) : json(200, { timezone: 'Asia/Kathmandu' }));
+            await tick();
+            if (scenario !== 'resolved') {
+                assert.equal(posts.length, 0);
+                assert.equal(zone.value, original);
+                assert.ok(doc.getElementById('form-error').textContent);
+                fill(dom);
+                await tick();
+            }
+            assert.deepEqual(posts.map(item => item.timezone), [scenario === 'resolved' ? 'Asia/Kathmandu' : original]);
+        } finally { dom.window.close(); }
+    });
+}
