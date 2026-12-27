@@ -84,6 +84,16 @@
         var tzHint = root.querySelector('.hint[aria-live]');
         var timer = null;
         var sequence = 0;
+        var zoneRequest = null;
+        var zonePending = null;
+
+        function cancelZone() {
+            if (zoneRequest) zoneRequest.abort();
+            zoneRequest = null;
+            zonePending = null;
+            tzHint.textContent = '';
+        }
+        tzSelect.addEventListener('change', cancelZone);
         var active = -1;
         var items = [];
 
@@ -117,13 +127,31 @@
         }
 
         function choose(item) {
+            cancelZone();
+            clearTimeout(timer);
+            sequence++;
             placeInput.value = item.display_name || item.short_name || '';
             hide();
             if (!item.source_id) return;
-            fetch('/api/v1/places/timezone?source_id=' + encodeURIComponent(item.source_id))
+            var request = new AbortController();
+            zoneRequest = request;
+            var timeout = setTimeout(function () { request.abort(); }, 8000);
+            zonePending = fetch('/api/v1/places/timezone?source_id=' + encodeURIComponent(item.source_id), { signal: request.signal })
                 .then(function (response) { return response.json(); })
-                .then(function (data) { setTimezone(data && data.timezone); })
-                .catch(function () { /* the manual time zone stays in charge */ });
+                .then(function (data) {
+                    if (zoneRequest !== request) return false;
+                    if (!data || !data.timezone) throw new Error(t('checkTimezone'));
+                    setTimezone(data.timezone);
+                    return true;
+                })
+                .catch(function () {
+                    if (zoneRequest === request) tzHint.textContent = t('checkTimezone');
+                    return false;
+                })
+                .finally(function () {
+                    clearTimeout(timeout);
+                    if (zoneRequest === request) zoneRequest = zonePending = null;
+                });
         }
 
         function render(results) {
@@ -155,9 +183,12 @@
         }
 
         placeInput.addEventListener('input', function () {
+            cancelZone();
+            sequence++;
+            hide();
             clearTimeout(timer);
             var query = placeInput.value.trim();
-            if (query.length < 2) { sequence++; hide(); return; }
+            if (query.length < 2) return;
             timer = setTimeout(function () { search(query); }, 250);
         });
         placeInput.addEventListener('blur', function () { setTimeout(hide, 120); });
@@ -170,6 +201,7 @@
         });
 
         return {
+            pendingZone: function () { return zonePending; },
             valid: function () { return Boolean(dateInput.value); },
             focusFirstInvalid: function () { if (!dateInput.value) dateInput.focus(); },
             placeLabel: function () { return placeInput.value.trim().slice(0, 200) || null; },
@@ -298,6 +330,17 @@
         if (invalid.length) {
             showMessage(formError, t('required'));
             people[invalid[0]].focusFirstInvalid();
+            return;
+        }
+        if (submit.disabled) return;
+        var pending = Object.keys(people).map(function (key) { return people[key].pendingZone(); }).filter(Boolean);
+        if (pending.length) {
+            busy(true);
+            Promise.all(pending).then(function (resolved) {
+                busy(false);
+                if (resolved.every(Boolean)) form.requestSubmit();
+                else showMessage(formError, t('checkTimezone'));
+            });
             return;
         }
         var payload;
